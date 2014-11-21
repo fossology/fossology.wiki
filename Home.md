@@ -3,7 +3,7 @@ There are many ways to contribute to FOSSology. If you are a developer and want 
 
 ## Components
 1. v2.0
-  * Download Source from Sourceforge
+  * Download Source
 2. User Interface
 3. UI Architecture Overview
   * Tagging (new in 1.3)
