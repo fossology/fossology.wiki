@@ -39,7 +39,7 @@ There are many ways to contribute to FOSSology. If you are a developer and want 
   * [[Maintenance Agent]] (new in 2.4.0)
   * [[Mimetype Agent]]
   * [[Buckets]]
-  * [[How To Write Agents & Plugins - A Series of Tutorials]]
+  * [[Writing Agents & Plugins]]
   * [[Programming for the Job Queue]]
   * [[How to query an agent for version]]
 8. Plugins
