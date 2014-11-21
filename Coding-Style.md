@@ -174,5 +174,4 @@ function GetUploadtreeResult($upload_fk, $lft="", $rgt="")
 </pre>
 
 ##  Internationalization
-
-[[i18n#step_2_-_separate_message_text_from_code | Internationalization]]
+[Internationalization] (/fossology/fossology/wiki/i18N-Internationalization)
