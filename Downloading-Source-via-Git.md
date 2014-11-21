@@ -1,4 +1,3 @@
-#Download Source from Git
 Clone the latest fossology project to your local machine:
 `git clone git@github.com:fossology/fossology.git`
 
