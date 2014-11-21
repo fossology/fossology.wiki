@@ -34,8 +34,8 @@ If the copyright agent isn't finding a copyright that you know is present in a f
 
 **Change copyright.dic**
 
-This is the best choice if the copyright agent is missing an entire class of copyrights. If there is some word that whenever it is seen, the agent should look for a name match nearby then simply add it to this file. Run a "make install" on the directory and restart the scheduler. Then run the copyright agent on the files again. See [Useful SQL ](http://www.fossology.org/projects/fossology/wiki/UsefulSQL_)for a method to delete the results for a particular upload.
+This is the best choice if the copyright agent is missing an entire class of copyrights. If there is some word that whenever it is seen, the agent should look for a name match nearby then simply add it to this file. Run a "make install" on the directory and restart the scheduler. Then run the copyright agent on the files again. See [[Useful SQL]] for a method to delete the results for a particular upload.
 
 **Change names.dic**
 
-This is the best choice when there is a specific person that you are looking for. If you know that a piece of code has an author, but the copyright agent is unable to find any statements relating them, add that name to the names.dic file. As with changes to the copyright.dic file, simply run a "make install" and restart the scheduler. Then run the copyright agent on the files again. See [Useful SQL ](http://www.fossology.org/projects/fossology/wiki/UsefulSQL_)for a method to delete the results for a particular upload.
+This is the best choice when there is a specific person that you are looking for. If you know that a piece of code has an author, but the copyright agent is unable to find any statements relating them, add that name to the names.dic file. As with changes to the copyright.dic file, simply run a "make install" and restart the scheduler. Then run the copyright agent on the files again. See [[Useful SQL]] for a method to delete the results for a particular upload.
