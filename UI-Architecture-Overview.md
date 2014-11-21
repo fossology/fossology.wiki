@@ -374,6 +374,7 @@ for($i=0; $i < $Max; $i++)
     $P->State  PLUGIN_STATE_INVALID;
   }
 }
+```
 
 The auth Output() function has two states:
 
