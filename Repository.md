@@ -20,7 +20,9 @@ Some notes about filenames:
 
 Since the repository can store hundreds of thousands of files, we want a quick way to organize the contents. The selected method is based on octets. For example, the file
 
+```
 ffe1cd8dd6b0b4c031262402ab0375ee876b17cb.732fe0681bc974f1075c4bee147c91f8.4232
+```
 
 is stored in the directory "/ff/e1/cd/".
 
@@ -70,17 +72,14 @@ fossology.conf contains some information relevant to repository configuration. T
 
 For example:
 
+```
 host1[] = test 00 7f
-
 host2[] = test 80 af
-
 host3[] = test b000 b080
-
 host1[] = gold 00 7f
-
 host2[] = gold 80 ff
-
 host4[] = * 00 ff
+```
 
 In this example, the 'test' file (file type = "test") "b081cd8dd6b0b4c031262402ab0375ee876b17cb.732fe0681bc974f1075c4bee147c91f8.4232" would be stored on host4, but the same filename would be on host2's 'gold' repository.
 
