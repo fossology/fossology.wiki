@@ -132,15 +132,11 @@ If the locale that you want to translate for is not available, refer to your dis
 
 ###  Extract strings
 
-<pre>
-cd ~/fossology/trunk/fossology/ui
-</pre>
+    cd ~/fossology/trunk/fossology/ui
  
 Prepare the folder to store your translation
 
-<pre>
-mkdir -p locale/de_DE/LC_MESSAGES
-</pre>
+    mkdir -p locale/de_DE/LC_MESSAGES
  
 
 The directory 'locale' should already exist or you are in the wrong working directory. Now collect all translatable strings to the new directory. xgettext does not support recursion, thus we use find to dive into the subdirectories.
