@@ -36,7 +36,7 @@ There are many ways to contribute to FOSSology. If you are a developer and want 
   * [[technical description of monk]]
   * [[Copyright]]
   * [[Package Agent]]
-  * [[Maintenance Agent new in 2.4.0]]
+  * [[Maintenance Agent]] (new in 2.4.0)
   * [[Mimetype Agent]]
   * [[Buckets]]
   * [[How To Write Agents & Plugins - A Series of Tutorials]]
