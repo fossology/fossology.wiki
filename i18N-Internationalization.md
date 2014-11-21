@@ -12,24 +12,20 @@ Separate text in UI to facilitate i18N (Step 2)
 ##  Step 1 - install gettext-library
 
 This will define the _() function used to do the string translation.
-<pre>
-<?php
-require_once('i18n.php');
-echo _('hello world');
-?>
-</pre>
+    <?php
+    require_once('i18n.php');
+    echo _('hello world');
+    ?>
 
 Then the translatable strings are extracted and stored in a separate file (po-file).
 
 In the po-file, which is setup for each supported language, the translated strings are added.
 
-<pre>
-# this is messages.po in locale/de_DE/LC_MESSAGES
+    # this is messages.po in locale/de_DE/LC_MESSAGES
 
-msgid "hello world"
+    msgid "hello world"
 
-msgstr "hallo welt"
-</pre>
+    msgstr "hallo welt"
 
 
 For performance reasons, this file is converted into a binary form (mo-file), and also stored in the same directory, fossology/ui/locale/de_DE/LC_MESSAGES.
@@ -38,14 +34,12 @@ by using 'required_once', to identify the wanted locale-setting.
 
 The lines to be added contain the gettext-specifics
 
-<pre>
-// this is i18n.php
-[some code to determine locale and encoding]
-setlocale(LC_MESSAGES, $locale);
-bindtextdomain($domain, './locale');
-bind_textdomain_codeset($domain, $encoding);
-textdomain($domain);
-</pre>
+    // this is i18n.php
+    [some code to determine locale and encoding]
+    setlocale(LC_MESSAGES, $locale);
+    bindtextdomain($domain, './locale');
+    bind_textdomain_codeset($domain, $encoding);
+    textdomain($domain);
 
 
 ##  Step 2 - separate message text from code
@@ -56,68 +50,52 @@ To make it clear what is being translated, the translated string should be separ
 
 Separate text for readability.
 
-<pre>
-$V.= displayMessage("Scheduling of re-analysis failed, return code: $rc");
-</code>
+    $V.= displayMessage("Scheduling of re-analysis failed, return code: $rc");
+
 should be written as:
-<code>
-$msg = "Scheduling of re-analysis failed, return code: ";
-$V.= displayMessage($msg.$rc);
-</pre>
+
+    $msg = "Scheduling of re-analysis failed, return code: ";
+    $V.= displayMessage($msg.$rc);
 
 In the final step, this is run through gettext to perform the translation.
 
-<pre>
-
-$msg = _("Scheduling of re-analysis failed, return code: ");
-$V.= displayMessage($msg.$rc);
-</pre>
+    $msg = _("Scheduling of re-analysis failed, return code: ");
+    $V.= displayMessage($msg.$rc);
 
 ###  Example 2
 
 Translate text not tags.
 
-<pre>
-$VH .= "<tr><th width='15%'>Count</th>";
-</pre>
+    $VH .= "<tr><th width='15%'>Count</th>";
 
 should be
 
-<pre>
-$text = _("Count");
-$VH .= "<tr><th width='15%'>$text</th>";
-</pre>
+    $text = _("Count");
+    $VH .= "<tr><th width='15%'>$text</th>";
 
 ###  Example 3
 
 Substitution characters may be in translated string.
 
-<pre>
-printf( "<small>Elapsed time: %.2f seconds</small>", $Time);
-</pre>
+    printf( "<small>Elapsed time: %.2f seconds</small>", $Time);
 
 Should be written as
 
-<pre>
-$text = _("Elapsed time: %.2f seconds");
-printf( "<small>$text</small>", $Time);
-</pre>
+    $text = _("Elapsed time: %.2f seconds");
+    printf( "<small>$text</small>", $Time);
 
 
-##  Notes
+##  Notes  
+ We should provide a 'translators manual' that can be understood by non-technical users. Perhaps we can transfer the translation to an extra sub-project, so that translation can progress independently from major FO-releases? But that should done later, after the concept was firmly established.
+ This creates a new install dependency on the PHP-gettext library.  It would be good to failover to no translations if the library is not found.  In php we can test for the existence of the required functions and use stubs if they don't exist.
+ It's always a good idea to have a sort of testpage, where any user can navigate to, to find out which locale is set. Because many users might not be aware of the actual locale setting they use.
 
-# We should provide a 'translators manual' that can be understood by non-technical users. Perhaps we can transfer the translation to an extra sub-project, so that translation can progress independently from major FO-releases? But that should done later, after the concept was firmly established.
-# This creates a new install dependency on the PHP-gettext library.  It would be good to failover to no translations if the library is not found.  In php we can test for the existence of the required functions and use stubs if they don't exist.
-# It's always a good idea to have a sort of testpage, where any user can navigate to, to find out which locale is set. Because many users might not be aware of the actual locale setting they use.
+    Hello Fossology-user,
 
-<pre>
-Hello Fossology-user,
-
-Your current locale is set to 'ES'. To set it to another
-language, please consult <reference>.
-FOSSology currently has translations for the following
-locales: ...
-</pre>
+    Your current locale is set to 'ES'. To set it to another
+    language, please consult <reference>.
+    FOSSology currently has translations for the following
+    locales: ...
 
 The above should be translated to the current locale. 
 
@@ -135,24 +113,20 @@ This tutorial will use the barebones commands that are available in any decent L
 As root, install the packages for gettext, gettext-support for PHP.
 
  
-<pre>
-apt-get install gettext gettext-php
-</pre>
+    apt-get install gettext gettext-php
  
 
 The gettext package contains xgettext - which is required to extract the prepared strings from the PHP-sources - and msgfmt - which will compile the message catalogue into a binary form.
 
 Before you get started make sure you are working on the latest version in the source tree.
-<pre>
-svn update
-</pre>
+
+    svn update
 
 ###  Determine locale
 
 To find out the proper abbreviation for the language which you wish to provide.  Run
-<pre>
-locale -a
-</pre> 
+
+    locale -a
 
 If the locale that you want to translate for is not available, refer to your distributions' i18n-documentation. There is a plethora of pages about language specific topics, some of them are authoritative, like RFCs, IANA and W3c-recommendations. Let's assume, that you select de_DE. Actually you don't want de_DE, because I already provided this one ;-)
 
