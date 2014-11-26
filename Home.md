@@ -58,7 +58,7 @@ There are many ways to contribute to FOSSology. If you are a developer and want 
   * [[Tips on customizing Help, Welcome and Default screens]]
   * [[debian_metadata Ideas for extracting Debian package metadata]]
   * [[debian_extended_analysis Ideas for extended analysis of Debian related files]]
-  * [[Preliminary thoughts on REST API]]
+  * Preliminary thoughts on [[REST API]]
   * [[Composer]]
   * [[Namespaces]]
   * [[Autoloading]]
