@@ -33,6 +33,7 @@ There are many ways to contribute to FOSSology. If you are a developer and want 
   * [[HACKING]]
   * [[Nomos]]
   * [[Monk]]
+  * [[MonkBulk]]
   * [[technical description of monk]]
   * [[Copyright]]
   * [[Package Agent]]
