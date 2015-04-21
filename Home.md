@@ -10,6 +10,7 @@ There are many ways to contribute to FOSSology. If you are a developer and want 
 ## Components
 1. v2.0
 2. [[Download Source via Git]]
+2.5 [[Documentation Generation]]
 3. User Interface
   * [[UI Architecture Overview]]
   * [[Tagging]] (new in 1.3)
@@ -20,7 +21,6 @@ There are many ways to contribute to FOSSology. If you are a developer and want 
   * [[Scheduler 2.0]]
 5. [[Repository]]
 6. [[Database]]
-  * [[SchemaSpy]] (HP internal)
   * [[fossology-gold the master database schema]]
   * [[License Ref Table]]
   * [[Helpful sql for v 1.2]]
