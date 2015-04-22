@@ -5,10 +5,9 @@ If you'd like to help this effort, please populate the red links on this page wi
 ***
 
 # FOSSology Developer Documentation
-There are many ways to contribute to FOSSology. If you are a developer and want to submit code, start by discussing what you want to do on our developer mailing list fossology-devel@fossology.org. Submit your patches there. Once we know you a little better and trust your patches, we will give you commit access. You must agree with our licensing choice. All code is under GPL-v2. If you want your copyright to appear in the code, put it in your patch.
+There are many ways to contribute to FOSSology. If you are a developer and want to submit code, start by discussing what you want to do on our developer mailing list fossology-devel@fossology.org. Submit your patches there or as a pull request. Once we know you a little better and trust your patches, we will give you commit access. You must agree with our licensing choice. All code is under GPL-v2. If you want your copyright to appear in the code, put it in your patch.
 
 ## Components
-1. v2.0
 2. [[Download Source via Git]]
 2. [[Documentation Generation]]
 3. User Interface
