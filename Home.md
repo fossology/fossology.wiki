@@ -51,9 +51,6 @@ There are many ways to contribute to FOSSology. If you are a developer and want 
 11. Miscellaneous
   * [[Global System Configuration Variables]]
   * [[File Locations]]
-  * [[Tips on customizing Help, Welcome and Default screens]]
-  * [[debian_metadata Ideas for extracting Debian package metadata]]
-  * [[debian_extended_analysis Ideas for extended analysis of Debian related files]]
   * Preliminary thoughts on [[REST API]]
   * [[Composer]]
   * [[Namespaces]]
@@ -64,7 +61,6 @@ There are many ways to contribute to FOSSology. If you are a developer and want 
 
 The following may no longer be relevant:
 * [[Known Security Risks]]
-* [[Symbolic Alignment Matrix White Paper]]
 * [[Mining Freshmeat]]
 * [[Mining Fedora]]
 * [[Interesting Ideas, Leads, Articles]]
