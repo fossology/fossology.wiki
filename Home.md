@@ -15,7 +15,7 @@ There are many ways to contribute to FOSSology. If you are a developer and want 
   * [[Tagging]] (new in 1.3)
   * [[Access Control]] (new in 1.3)
   * [[Permissions and Groups]] (New in v 2.2)
-4. [[Job Scheduler |Scheduler-2.0]]
+4. [[Job Scheduler |Job-Scheduler]]
 5. [[Repository]]
 6. [[Database]]
   * [[fossology-gold the master database schema]]
