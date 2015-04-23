@@ -46,10 +46,8 @@ There are many ways to contribute to FOSSology. If you are a developer and want 
   * [[Reporting bugs]]
   * [[Coding Style]]
   * [[Git basic commands]]
-  * [[svn branching]]
 10. Tests
   * [[Test coverage]]
-  * [[Test machines]] (HP internal)
 11. Miscellaneous
   * [[Global System Configuration Variables]]
   * [[File Locations]]
