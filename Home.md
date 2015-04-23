@@ -58,9 +58,9 @@ There are many ways to contribute to FOSSology. If you are a developer and want 
   * [[DbManager-c]]
   * [[Dependency injection]]
   * [[Changelog for the monk Update]]
+  * [[Known Security Risks]]
 
 The following may no longer be relevant:
-* [[Known Security Risks]]
 * [[Mining Freshmeat]]
 * [[Mining Fedora]]
 * [[Interesting Ideas, Leads, Articles]]
