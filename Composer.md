@@ -2,7 +2,8 @@
 
 Composer is a tool for dependency management in PHP. It allows you to declare the dependent libraries your project needs and it will install them in your project for you.
 
-Please have a look at the "Composer Documentation":https://getcomposer.org/doc/
+Please have a look at the "Composer Documentation":https://getcomposer.org/doc/  
+This nice article on [[What is PHP Composer |http://culttt.com/2013/01/07/what-is-php-composer]] will give you a quick overview.
 
 ## How does it work?
 
