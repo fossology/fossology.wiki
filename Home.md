@@ -60,11 +60,6 @@ There are many ways to contribute to FOSSology. If you are a developer and want 
   * [[Changelog for the monk Update]]
   * [[Known Security Risks]]
 
-The following may no longer be relevant:
-* [[Mining Freshmeat]]
-* [[Mining Fedora]]
-* [[Interesting Ideas, Leads, Articles]]
-
 ## Testing Documentation
 If you are a developer of FOSSology or want to do some testing for the project see the Testing FOSSology area of this wiki.
 
