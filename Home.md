@@ -70,7 +70,7 @@ This documents the nuts and bolts of producing a FOSSology release.
 
 [[Release Process]]
 
-[[Release Testing - Document the minimum tests necessary to pass before releasing]]
+[[Release Testing]] - Document the minimum tests necessary to pass before releasing
 
 [[How to create a new release]]
 
