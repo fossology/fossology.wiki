@@ -78,8 +78,4 @@ This documents the nuts and bolts of producing a FOSSology release.
 
 [[FOSSology Debian Package Process]]
 
-[[Building FOSSology on ubuntu]]
-
-[[FOSSology RPM Package Process]]
-
 [[Tag and Create packages for new release]]
