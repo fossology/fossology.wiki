@@ -79,6 +79,15 @@ git commit  (commit changes to local repo)
 git push  (merge to remote repo, e.g. FOSSology master repo)
 </pre>
 
+You can see what will be pushed with:
+
+```
+git diff --stat --cached origin/master
+
+Remove the --stat if you want to see the actual code diffs.
+diff --numstat will show full paths.
+```
+
 Some shortcuts are:
 * git commit -am "my commit message"    _Adds to staging index, commits and uses inline message_
 * git commit -a && git push    _Adds to staging, commits, and pushes to remote_
