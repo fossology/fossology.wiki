@@ -68,14 +68,9 @@ If you just want to run the tests or learn about them see the Running FOSSology 
 ## Release Documentation
 This documents the nuts and bolts of producing a FOSSology release.
 
-[[Release Process]]
-
-[[Release Testing]] - Document the minimum tests necessary to pass before releasing
-
-[[How to create a new release]]
-
-[[Building Fossology using pbuilder]]
-
-[[FOSSology Debian Package Process]]
-
-[[Tag and Create packages for new release]]
+  * [[Release Process]]
+  * [[Release Testing]] - Document the minimum tests necessary to pass before releasing
+  * [[How to create a new release]]
+  * [[Building Fossology using pbuilder]]
+  * [[FOSSology Debian Package Process]]
+  * [[Tag and Create packages for new release]]
