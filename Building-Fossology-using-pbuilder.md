@@ -7,11 +7,11 @@ These are instructions for building a release package.
 ## Instructions for automated Building packages
 
 1. Building Test packages
-  * Run runBuild_v2.0.php –V $version -t
+  * Run [[runBuild_v2.0.php|https://github.com/fossology/fossology/blob/master/utils/runBuild_v2.0.php]] –V $version -t
   * All test packages generated under http://fobuild.fc.hp.com/fossology/$version/testing/$date/
 
 2. Building Release packages
-  * Use the script under [[build@fobuild.fc.hp.com:~/runBuild_v2.0.php|https://github.com/fossology/fossology/blob/master/utils/runBuild_v2.0.php]]
+  * Use the script under build@fobuild.fc.hp.com:~/[[runBuild_v2.0.php|https://github.com/fossology/fossology/blob/master/utils/runBuild_v2.0.php]]
 
   * Commit all new $version conf files, using 2.0.0 as an example
     > cd to /home/build/pb/fossology/pbconf  
