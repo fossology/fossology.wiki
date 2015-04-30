@@ -1,4 +1,4 @@
-# Building Fossology using pbuilder
+# Building Fossology using [[project builder| http://www.project-builder.org/]]
 
 These are instructions for building a release package.
 
