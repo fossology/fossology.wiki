@@ -64,8 +64,9 @@ There are many ways to contribute to FOSSology. If you are a developer and want 
 If you are a developer of FOSSology or want to do some testing for the project see the Testing FOSSology area of this wiki.
 
 If you just want to run the tests or learn about them see the Running FOSSology Tests area of the wiki.
-
-## Release Documentation
+  * [[Testing FOSSology]]
+  * [[FOSSology Automation]]
+## Release Documentation]]
 This documents the nuts and bolts of producing a FOSSology release.
 
   * [[Release Process]]
