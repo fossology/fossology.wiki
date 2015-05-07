@@ -23,34 +23,17 @@ The FOSSology team uses several types of tests to achieve its software quality g
 
 | Type | Description | Characteristics | Used in Developer Sandbox? | Incorporated into CI? | Frequency | 
 | ---  | --- | --- | ---  | --- | --- | --- | --- |
-| [[Testing_FOSSology#16-Unit-Testing|Unit tests]] | Unit tests ensure that a code unit meets its design and behaves as intended. | - Focused on testing the code unit (the atomic piece of code) in isolation, not the interactions with other code, with as few dependencies as possible
-- Should test all possible inputs (valid and invalid), functions, and error cases of the code unit
-- Do not depend on external systems to be installed/set up 
-- Standalone, can be run within a sandbox 
-- Are fast and easy to run through "push-button" automation
-- Developers should ensure all unit tests (old and new) pass in their sandbox before checking in code
-- Are the basis of measuring code coverage | Yes | Yes | Every Commit |
-| [[Testing_FOSSology#17-Functional-Testing|Functional tests]] | Ensure that a set of code units work together correctly.  | - Focus on testing the interaction of several units together, not just one unit; typically, they test specific features or code paths 
-- There is no * * user interaction; the tests are automated, repeatable, and/or scripted
-- Are more involved, they usually take longer than unit tests to run
-- Run both in and out of sandbox; external systems such as database connections and repo may be required to be installed/set up
-- From the command line, they test all CLI options and invalid data
-- Tests are wrapped by and interact with the test harness | Yes | Yes | Multiple times per day, not every commit | 
-| [[Automation Testing Packaging and Installation Tests|Packaging and Installation tests]] | Ensure the evolving code can always be packaged and installed for both source and package installs and on all supported platforms. | - Tests the packaging and installation processes for both package- and source-installs
-- Includes installation and testing across all supported platforms using VMs
-- Depends on external systems to be set up 
-- Tests the installed version of FOSSology outside a sandbox using the functional tests | No | Yes | Daily |
-| [[Testing_FOSSology#18-System-Testing|System tests]] | Ensures that the system behaves correctly from the "user level"; final method of testing before release. | - Prep for "release", trying to catch defects not found in the above areas 
-- Focus on manually exercising the system via documented intructions in ways that users typically do 
-- Are the basis of ensuring that user features behave as expected
-- Focus at user level for (1) installation (2) UI (3) analysis
-- Tested within "deployment" environment with complete system dependencies installed | No | No | Every iteration or release |
-|_\6. Important Areas of Future Focus |
+| [[Testing_FOSSology#16-Unit-Testing|Unit tests]] | Unit tests ensure that a code unit meets its design and behaves as intended. | - Focused on testing the code unit (the atomic piece of code) in isolation, not the interactions with other code, with as few dependencies as possible  <br> - Should test all possible inputs (valid and invalid), functions, and error cases of the code unit <br> - Do not depend on external systems to be installed/set up <br> - Standalone, can be run within a sandbox <br> - Are fast and easy to run through "push-button" automation <br> - Developers should ensure all unit tests (old and new) pass in their sandbox before checking in code - Are the basis of measuring code coverage | Yes | Yes | Every Commit |
+| [[Testing_FOSSology#17-Functional-Testing|Functional tests]] | Ensure that a set of code units work together correctly.  | - Focus on testing the interaction of several units together, not just one unit; typically, they test specific features or code paths <br> - There is no user interaction; the tests are automated, repeatable, and/or scripted <br> - Are more involved, they usually take longer than unit tests to run <br> - Run both in and out of sandbox; external systems such as database connections and repo may be required to be installed/set up <br> - From the command line, they test all CLI options and invalid data <br> - Tests are wrapped by and interact with the test harness | Yes | Yes | Multiple times per day, not every commit | 
+| [[Automation Testing Packaging and Installation Tests|Packaging and Installation tests]] | Ensure the evolving code can always be packaged and installed for both source and package installs and on all supported platforms. | - Tests the packaging and installation processes for both package- and source-installs <br> - Includes installation and testing across all supported platforms using VMs <br> - Depends on external systems to be set up  <br> - Tests the installed version of FOSSology outside a sandbox using the functional tests | No | Yes | Daily |
+| [[Testing_FOSSology#18-System-Testing|System tests]] | Ensures that the system behaves correctly from the "user level"; final method of testing before release. | - Prep for "release", trying to catch defects not found in the above areas <br> - Focus on manually exercising the system via documented intructions in ways that users typically do <br> - Are the basis of ensuring that user features behave as expected <br> - Focus at user level for (1) installation (2) UI (3) analysis <br> - Tested within "deployment" environment with complete system dependencies installed | No | No | Every iteration or release |
+
+**Important Areas of Future Focus**
+
+| Type | Description | Characteristics | Used in Developer Sandbox? | Incorporated into CI? | Frequency | 
+| ---  | --- | --- | ---  | --- | --- | --- | --- |
 | [[Automation Testing Environment and Configuration|Environmental/Configuration tests]] | Ensure configuration/environment is set up correctly. | TBD | No | Yes | Daily |
-| [[Automation Testing Performance and Load|Performance/Load tests]] | Ensures adequate FOSSology performance | - Stress tests attempt to load the system up and ensure it can perform adequately.
-- DB performance testing identifies areas for improvement through code/query/schema re-factoring. 
-- Apache HTTP server performance
-- UI usability & response time | No | TBD| Regularly | 
+| [[Automation Testing Performance and Load|Performance/Load tests]] | Ensures adequate FOSSology performance | - Stress tests attempt to load the system up and ensure it can perform adequately. <br> - DB performance testing identifies areas for improvement through code/query/schema re-factoring.  <br> - Apache HTTP server performance <b> - UI usability & response time | No | TBD| Regularly | 
 | [[Automation Testing Cluster|Cluster tests]] | Ensures FOSSology can be successfully installed and configured as a cluster. Validates the scheduler/agent communications in a cluster. | TBD | No | TBD | TBD |
 | [[Automation Testing Migration|Migration tests]] | Ensures FOSSology can be successfully migrated from one version to another. | TBD | No | TBD | TBD |
 
