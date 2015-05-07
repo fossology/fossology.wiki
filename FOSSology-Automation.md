@@ -19,9 +19,10 @@ Testing occurs not only to make sure the mainstream use cases function appropria
 
 The FOSSology team uses several types of tests to achieve its software quality goals.  The continuous integration (CI) environment exercises all these tests, except manual system tests, on a regular basis.  
 
-table{border:1px solid black}.
-|_.Type |_.Description |_.Characteristics |_.Used in Developer Sandbox? |_.Incorporated into CI? |_.Frequency |
-|_\6. Key Areas of Focus |
+**key Areas of Focus**
+
+| Type | Description | Characteristics | Used in Developer Sandbox? | Incorporated into CI? | Frequency | 
+| ---  | --- | --- | ---  | --- | --- | --- | --- |
 | [[Testing_FOSSology#16-Unit-Testing|Unit tests]] | Unit tests ensure that a code unit meets its design and behaves as intended. | - Focused on testing the code unit (the atomic piece of code) in isolation, not the interactions with other code, with as few dependencies as possible
 - Should test all possible inputs (valid and invalid), functions, and error cases of the code unit
 - Do not depend on external systems to be installed/set up 
@@ -30,7 +31,7 @@ table{border:1px solid black}.
 - Developers should ensure all unit tests (old and new) pass in their sandbox before checking in code
 - Are the basis of measuring code coverage | Yes | Yes | Every Commit |
 | [[Testing_FOSSology#17-Functional-Testing|Functional tests]] | Ensure that a set of code units work together correctly.  | - Focus on testing the interaction of several units together, not just one unit; typically, they test specific features or code paths 
-- There is no user interaction; the tests are automated, repeatable, and/or scripted
+- There is no * * user interaction; the tests are automated, repeatable, and/or scripted
 - Are more involved, they usually take longer than unit tests to run
 - Run both in and out of sandbox; external systems such as database connections and repo may be required to be installed/set up
 - From the command line, they test all CLI options and invalid data
