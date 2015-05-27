@@ -273,6 +273,25 @@ Delete a branch (-d synonomous with --delete):
 git branch -d mybranch
 </pre>
 
+##  Testing pull requests
+
+Fetch the pull request into a new branch to test.  The pull request id is the number in the pull request title.  It looks like \#123.  
+
+```
+# Fetch pull request 123 into mytestbranch
+git fetch origin pull/123/head:mytestbranch
+
+# Switch to the new branch
+git checkout mytestbranch
+
+# test
+# to push the new branch back to origin
+git push origin mytestbranch
+
+# to switch back to branch master
+git checkout master
+```
+
 ###  Putting current branch in PS1
 
 When working with branches it is helpful to be aware of what branch you are working in.  This script 
