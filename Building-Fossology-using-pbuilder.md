@@ -17,7 +17,7 @@ These are instructions for building a release package.
     > cd to /home/build/pb/fossology/pbconf  
     > check out new code  
     > edit the following in the ...pbconf/tags/2.0.0/fossology.pb file:  
-    > Change 'pburl fossology =' with new svn url  
+    > Change 'pburl fossology =' with new git url  
     > Change projver fossology = trunk to projver fossology = 2.0.0  
     > Change testver fossology = true to false.   
     > Change fossology/deb/changelog  
@@ -94,7 +94,7 @@ larrys_away is now known as larrys
     >vepath default = /home/mock  
     >  
     >\#fossology project URL of its pbconf  
-    >pbconfurl fossology = svn+https://fossology.svn.sourceforge.net/svnroot/fossolog  
+    >pbconfurl fossology = git+https://github.com/fossology/fossology.git
     >\#pbconfurl fossology = $ENV{'HOME'}/pb/projects/fossology/pbconf  
 
   * b.	Get the prepared VM at fobuild.fc.hp.com:/home/build/vm/. Create a new directory to host these VMs.
@@ -131,13 +131,13 @@ After run this command will generate $HOME/pb/projects/fossology/pbconf/2.0.0/ d
 
   > build@fobuild.fc.hp.com:~$ cd $HOME/pb/projects/fossology/pbconf/2.0.0/  
   > build@fobuild.fc.hp.com:~/pb/projects/fossology/pbconf/2.0.0$ rm -rf *  
-Check out all files from https://fossology.svn.sourceforge.net/svnroot/fossology/tags/fossology-2.0.0/packaging/   
+Check out all files from https://github.com/fossology/fossology/tree/master/packaging/
 To $HOME/pb/projects/fossology/pbconf/2.0.0/  
   3. Edit **fossology.pb** file under **$HOME/pb/projects/fossology/pbconf/2.0.0/** with new VERSION  
 
   > projver fossology = VERSION  
-  > pburl fossology = svn+https://fossology.svn.sourceforge.net/svnroot/fossology/trunk/  
-  4. Generate all source and spec file for different distro  
+  > pburl fossology = git+https://github.com/fossology/fossology.git
+  4. Generate all source and spec file for  different distro  
 
   > build@fobuild.fc.hp.com:~$ pb -p fossology -r 2.0.0 sbx2build  
   5. Build Packagess use all VMs  
@@ -145,3 +145,30 @@ To $HOME/pb/projects/fossology/pbconf/2.0.0/
   > build@fobuild.fc.hp.com:~$ pb -p fossology -r 2.0.0 -m debian-6.0-i386 launchvm  
   > build@fobuild.fc.hp.com:~$ pb -p fossology -r 2.0.0 -m debian-6.0-i386 setupvm  
   > build@fobuild.fc.hp.com:~$ pb -p fossology -r 2.0.0 -m debian-6.0-i386 build2vm  
+
+## Create packages in RMs use project-builder
+
+project-builder support to create packages in RMs, RM means Remote Machine, and could be a physical or Virtual one, which should pre-exist. (There are no detail documents introduce how to create packages in RMs, following instruction is my testing steps.)
+
+  1. Add conf part into pbrc file
+
+  > rmtype fossology = ssh   
+  > rmlogin fossology = root   
+  > rmport fossology = 22   
+  > rmlist fossology = rhel-6-i386,debian-6-i386   
+  > rmpath fossology = localhost   
+  > rmtmout fossology = 10  
+  > rmhost rhel-6-i386 = fo-centos-6-32.fc.hp.com   
+  > rmhost debian-6-i386 = fo-debian-squeeze32.fc.hp.com   
+
+  NOTE: rmhost list all the physical machine or virtual machine hostname connect with rmlist you want to build
+
+  2. Setup the physical or virtual machine
+
+  > a. Install project-builder on them   
+  > b. setup machine `[build@fobuild ~]$ pb -p fossology -r 2.0.0 setuprm -P 22  `   
+  > c. Install build package dependencies 
+
+  3. Build packages on RMs
+
+  > [build@fobuild ~]$ pb -p fossology -r 2.0.0 build2rm -P 22 
