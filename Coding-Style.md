@@ -84,7 +84,7 @@ There are many other useful doxygen commands, including:
   \li  
   \n  
 
-===== Copyright =====
+## Copyright
 Each source file should have a copyright notice.  For HP developers, this looks like
 
     /***************************************************************
