@@ -34,6 +34,7 @@ There are many ways to contribute to FOSSology. If you are a developer and want 
   * [[Monk]]
   * [[MonkBulk]]
   * [[Copyright]]
+  * [[ECC]], export control and customs as an extension to Copyright
   * [[Package Agent]]
   * [[Maintenance Agent]] (new in 2.4.0)
   * [[Mimetype Agent]]
