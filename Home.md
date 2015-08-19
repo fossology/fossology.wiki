@@ -58,7 +58,7 @@ There are many ways to contribute to FOSSology. If you are a developer and want 
   * [[Namespaces]]
   * [[Autoloading]]
   * [[Dependency injection]]
-  * [[Changelog for the monk Update]]
+  * [[PHP Object Baseclass]]
   * [[Known Security Risks]]
   * [[Twig]]
 
