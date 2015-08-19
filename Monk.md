@@ -1,4 +1,4 @@
-The monk license scanner is a fulltext license scanner searching for any license text contained in the license-ref table.
+The monk license scanner is a full text license scanner searching for any license text contained in the license-ref table.
 
 In addition to the detected license it produces a full diff output to see differences of the texts if the match is not 100%.
 
@@ -6,19 +6,19 @@ monk is a full text license scanner.
 
 Its purpose is to look for occurrences of reference license texts in the given files.
 
-## SCHEDULER MODE
+## Scheduler Mode
 
-When started by the fossology scheduler, monk tries to match files in the fossology repo.
+When started by the Fossology scheduler, monk tries to match files in the Fossology repo.
 
-The result is written in the database and can be accessed from the fossology web interface.
+The result is written in the database and can be accessed from the Fossology web interface.
 
-## CLI MODE
+## CLI Mode
 
 When run in command line mode it expects filenames as arguments and tries to match them against all the licenses, it then prints a line for each found file/license pair.
 
 Note that this mode still requires a connection to the regular fossology database, as it needs to retrieve all the license reference texts.
 
-To change the path of the database configuration file use the -c option to point to your local fossology installation (by default in /usr/local/etc/fossology/ or as configured at compilation).
+To change the path of the database configuration file use the -c option to point to your local Fossology installation (by default in /usr/local/etc/fossology/ or as configured at compilation).
 
 At the time of this writing monk supports the following options:
 
@@ -43,7 +43,7 @@ find /directory/to/scan/ -type f -exec /path/to/fossology/monk/agent/monk '{}' +
 
 When monk scans a file it compares it with all the reference text contained in the fossology database.
 
-The comparison is done word-by-word, ignoring all whitespace between each word.
+The comparison is done word-by-word, ignoring all white space between each word.
 
 ```
 "this is a sentence" = "this  is a <tab>  sentence" 
@@ -144,11 +144,11 @@ Note that whitespace is counted, but is ignored in the comparison. So this means
 
 Since April there is a filtering of overlapping text match results
 
-monk/agent/match.c:73 finds all matches i nthe database
+monk/agent/match.c:73 finds all matches in the database
 
-monk/agent/match.c:57 filtering and dropping of submatches
+monk/agent/match.c:57 filtering and dropping of sub matches
 
-monk/agent/match.c:291 find a supermatch by comapring two of these
+monk/agent/match.c:291 find a super match by comparing two of these
 
 Example (every single character is a token):
 
@@ -166,7 +166,7 @@ rankMA= 8/12 > 3/5 = rankMB *not* considered.
 
 Therefore a match smaller can still exists (although it might be superfluous).
 
-Note anopther example on the ranking. 
+Note another example on the ranking. 
 
 Another example, but without tokens e and x would result in:
 
@@ -176,4 +176,68 @@ As done in the bSAM ranking, the Jaccard could have a convex function where the 
 
 rankMA° = 9 * (8/10)^t > 3 * (3/3)^t = rankMB° for t=4.
 
-These changes are under construction and might change.
+These changes are under construction and might change w.r.t parameterization.
+
+## Monk Workflow
+
+These is a summary of the steps followed by monk when looking for licenses.
+
+#### Database connection
+
+Monk establishes a database connection through fo_scheduler_connect_dbMan(), this (as usual for other agents) also handles the initiation of the scheduler interface protocol if appropriate (--scheduler_start cli option).
+
+#### License tokenizing
+
+all the available license reference text are read from license_ref and tokenized.
+They are then stored in an array of [struct_License].
+From this point on the array is read-only and reused for each scanned file.
+
+#### File scanning 
+
+filenames are read from the command line (CLI mode) or from the database using the uploadId provided by the scheduler.
+In this phase monk runs with multiple threads, each taking care of a file at a time and trying to match it using the shared array of licenses.
+
+#### File contents tokenization
+
+the contents of the file are tokenized to an array of tokens.
+
+#### Match finding
+
+each thread loops over the licenses and compares its reference text with the file tokens.
+Either all the license tokens are contiguously found inside the file ('full match') or there are some differences.
+
+#### Diff finding
+
+The process starts when the first token of the license in found in a position inside the file, from there on tokens are compared.
+Every time that monk finds a difference between the text and the reference it tries to find the next series of tokens that is again equal.
+The two parameters monk.h:MAX_ALLOWED_DIFF_LENGTH and monk.h:MIN_TRAILING_MATCHES govern this process.
+The former is the maximum number of tokens that can be jumped on either side (combined) before monk decides that the current match is negative and tries with the next one.
+The latter is the minimum number of consecutive equal tokens needed to decide that the current difference finishes there, so monk can continue trying to match the following tokens.
+
+If the last token of the license is found it declares the match positive and it is saved for the next stage.
+If the end of the file is not reached a new match is tried starting from one token after the first of the current attempt.
+
+#### Matches ranking
+
+Each diff match is classified according to the Jaccard Index: rank = #{matched} / (#{added} + #{removed} + #{matched})
+Full matches have all the same rank, higher than that of any diff match.
+
+Matches with a rank lower than monk.h:MIN_ALLOWED_RANK will be automatically discarded.
+
+#### Matches filtering
+During the previous scan phase all the positive matches were collected inside an array.
+When matches with all the reference license have been tried, the array is analyzed and monk decides which results are important and which match must be discarded.
+
+The rule for deciding the matches to keep is:
+for each pair of matches which are contained one in the other, only that with the bigger rank is kept.
+
+This is the strategy to obtain a group of matches with this property:
+* divide the matches in ordered groups in which the first element contains all the other matches in the same group.
+* for each group: if the match with the biggest rank is the first, keep only the first, otherwise discard the first and recursively analyze the current group.
+
+#### Print/save result
+
+In scheduler mode results are saved in the database. Each match is saved in license_file and the primary key is used to link this information to the information about the differences, which is saved in the highlight table.
+The database scheme used to store this information is described in the database model documentation. // TODO cross-link
+
+In command line mode the results are printed to stdout, according to the format described in the user documentation.
