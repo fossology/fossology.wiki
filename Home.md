@@ -45,6 +45,7 @@ There are many ways to contribute to FOSSology. If you are a developer and want 
   * [[File Comparing and Diff type plugins]]
 9. Process
   * [[Reporting bugs]]
+  * [[Definition of Done]]
   * [[Coding Style]]
   * [[Git basic commands]]
 10. Tests
