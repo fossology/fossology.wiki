@@ -26,7 +26,7 @@ sudo service apache2 restart
 ```
 From now on the apache server will send requests with activated Debug-Cookie or referrign information to the  10.0.2.2:9000. The IP 10.0.2.2 is the IP of the host system on which the IDE actually runs.
 
-### XDebug-Cookie setzen
+### Setting XDebug-Cookie
 
 For this some extensions for multiple browsers are available. For Firefox for example "The easiest XDebug 2.0".
 
