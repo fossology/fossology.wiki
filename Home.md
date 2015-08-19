@@ -57,7 +57,6 @@ There are many ways to contribute to FOSSology. If you are a developer and want 
   * [[Composer]]
   * [[Namespaces]]
   * [[Autoloading]]
-
   * [[Dependency injection]]
   * [[Changelog for the monk Update]]
   * [[Known Security Risks]]
