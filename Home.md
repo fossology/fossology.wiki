@@ -23,7 +23,8 @@ There are many ways to contribute to FOSSology. If you are a developer and want 
   * [[License Ref Table]]
   * [[Helpful sql for v 1.2]]
   * [[Useful SQL]]
-  * [[DbManager]] (New in v2.6)
+  * [[DbManager]] for PHP
+  * [[DbManager-c]], for the C-Agents
 7. Agents
   * [[FOSSology Agents]]
   * [[How To Create An Agent]]
@@ -56,7 +57,7 @@ There are many ways to contribute to FOSSology. If you are a developer and want 
   * [[Composer]]
   * [[Namespaces]]
   * [[Autoloading]]
-  * [[DbManager-c]]
+
   * [[Dependency injection]]
   * [[Changelog for the monk Update]]
   * [[Known Security Risks]]
