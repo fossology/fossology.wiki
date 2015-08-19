@@ -50,6 +50,7 @@ There are many ways to contribute to FOSSology. If you are a developer and want 
   * [[Git basic commands]]
 10. Tests
   * [[Test coverage]]
+  * [[Install Fossology on a Jenkins Server]]
 11. Miscellaneous
   * [[Global System Configuration Variables]]
   * [[File Locations]]
