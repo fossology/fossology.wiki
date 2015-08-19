@@ -85,7 +85,7 @@ There are many other useful doxygen commands, including:
   \n  
 
 ## Copyright
-Each source file should have a copyright notice.  For HP developers, this looks like
+Each source file should have a GPL 2.0+ license header copyright notice.  For HP developers, this looks like
 
     /***************************************************************
     Copyright (C) 2008-2010 Hewlett-Packard Development Company, L.P.
@@ -104,7 +104,26 @@ Each source file should have a copyright notice.  For HP developers, this looks 
     51 Franklin Street, Fifth Floor, Boston, MA  02110-1301, USA.
     ***************************************************************/
 
-And don't forget to update the year when a file is modified.
+Please do not forget to update the year when a file is modified. If you feel like the license and copyright in the beginning of each file is too much - maybe also because a config file is not suitable for 'licensing'), please use that header:
+
+<pre style="white-space: pre-wrap; 
+white-space: -moz-pre-wrap; 
+white-space: -pre-wrap; 
+white-space: -o-pre-wrap; 
+word-wrap: break-word;">
+
+# properties file of the fossology xy agent
+# Copyright Siemens AG 2015, some.person@siemens.com
+#
+# Copying and distribution of this file, with or without modification,
+# are permitted in any medium without royalty provided the copyright
+# notice and this notice are preserved.  This file is offered as-is,
+# without any warranty.
+#
+# Description: this amazing file hold the information about
+</pre>
+
+After some time of using Fossology you will understand that explicit licensing in files are such a great help!
 
 ##  Comments
 
