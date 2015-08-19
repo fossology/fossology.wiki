@@ -60,6 +60,7 @@ There are many ways to contribute to FOSSology. If you are a developer and want 
   * [[Dependency injection]]
   * [[PHP Object Baseclass]]
   * [[Known Security Risks]]
+  * [[PHP Debugging with Apache]]
   * [[Twig]]
 
 ## Testing Documentation
