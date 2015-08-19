@@ -32,7 +32,6 @@ There are many ways to contribute to FOSSology. If you are a developer and want 
   * [[Nomos]]
   * [[Monk]]
   * [[MonkBulk]]
-  * [[technical description of monk]]
   * [[Copyright]]
   * [[Package Agent]]
   * [[Maintenance Agent]] (new in 2.4.0)
