@@ -1,6 +1,8 @@
-#  Coding Style
+## Basic Coding Style
 
-##  Match braces
+Below are the very basic coding style conventions, if you prefer the concise, quick way.
+
+####  Match braces
 
 Align braces in same column.
 
@@ -18,12 +20,12 @@ Align braces in same column.
 
 This is a general rule for braces.  It applies to switch statements, blocks under if statements, function blocks, ...
 
-##  Tabs
+#### Tabs
 
 * Don't insert tabs into the source file.  
 * Set your editor to translate a tab into two spaces.
 
-##  Indent Offset
+#### Indent Offset
 
 Use two spaces as indent offset.
 
@@ -47,7 +49,7 @@ Use two spaces as indent offset.
             }
     }
 
-##  Local Function Names
+#### Local Function Names
 
 Don't use an underscore to denote local functions.
 
@@ -57,7 +59,7 @@ Don't use an underscore to denote local functions.
 
     void  _entry_print(void* to_print, FILE* ostr)
 
-##  Doxygen
+####  Doxygen
 
 The source documentation is embedded in the code and parsed by doxygen.  Use "Doxygen commands.":http://www.stack.nl/~dimitri/doxygen/commands.html A typical doc header looks like:
 
@@ -84,7 +86,63 @@ There are many other useful doxygen commands, including:
   \li  
   \n  
 
-## Copyright
+####  Comments
+
+Comments are good.  Use them.
+When commenting a variable, indent the comment starting on the same line
+
+    struct regex_file_struct
+    {
+      int      ftype1;          /* 1=filename, 2=license 
+                                 * 3=bucket, 4=tag       */
+      char    *regex1;          /* regex1 string         */
+      regex_t  compRegex1;
+    };
+
+**NOT**
+
+    struct regex_file_struct
+    {
+      /* 1=filename, 2=license */
+      int      ftype1;
+      /* regex1 string */
+      char    *regex1;
+      regex_t  compRegex1;
+    };
+####  SQL 
+
+The current code base has sql scattered in each file that executes a sql statement.  The problem with this is that we sometimes have multiple statements to accomplish the same task.  Sometimes both versions work correctly and sometimes they don't.  I propose that we start a /ui/common/common-sql.php to define common functions to return results.  For example, one common function is to get all the non-artifact uploadtree records in an upload or subtree.  
+
+    function GetUploadtreeResult($upload_fk, $lft="", $rgt="")
+    {
+      global $PG_CONN;
+
+      if (empty($upload_fk)) return NULL;
+
+      /* Missing $lft or $rgt means to return results for the
+       * whole upload instead of a subtree 
+       */
+      if (empty($lft) || (empty($rgt)))
+        $LftRgtCondition = "";
+      else
+        $LftRgtCondition = "and lft>'$lft'  and rgt<'$rgt'";
+
+      $sql = "select uploadtree_pk, ufile_name, lft, rgt from uploadtree 
+                where upload_fk='$upload_fk' 
+                  $LftRgtCondition
+                  and ((ufile_mode & (1<<28)) = 0)";
+        $outerresult = pg_query($PG_CONN, $sql);
+        DBCheckResult($outerresult, $sql, __FILE__, __LINE__);
+      return $outerresult;
+    }
+
+####  Internationalization
+
+[Internationalization] (/fossology/fossology/wiki/i18N-Internationalization)
+
+
+## Default License and File Headers
+
 Each source file should have a GPL 2.0+ license header copyright notice.  For HP developers, this looks like
 
     /***************************************************************
@@ -125,56 +183,3 @@ word-wrap: break-word;">
 
 After some time of using Fossology you will understand that explicit licensing in files are such a great help!
 
-##  Comments
-
-Comments are good.  Use them.
-When commenting a variable, indent the comment starting on the same line
-
-    struct regex_file_struct
-    {
-      int      ftype1;          /* 1=filename, 2=license 
-                                 * 3=bucket, 4=tag       */
-      char    *regex1;          /* regex1 string         */
-      regex_t  compRegex1;
-    };
-
-**NOT**
-
-    struct regex_file_struct
-    {
-      /* 1=filename, 2=license */
-      int      ftype1;
-      /* regex1 string */
-      char    *regex1;
-      regex_t  compRegex1;
-    };
-
-##  SQL 
-
-The current code base has sql scattered in each file that executes a sql statement.  The problem with this is that we sometimes have multiple statements to accomplish the same task.  Sometimes both versions work correctly and sometimes they don't.  I propose that we start a /ui/common/common-sql.php to define common functions to return results.  For example, one common function is to get all the non-artifact uploadtree records in an upload or subtree.  
-
-    function GetUploadtreeResult($upload_fk, $lft="", $rgt="")
-    {
-      global $PG_CONN;
-
-      if (empty($upload_fk)) return NULL;
-
-      /* Missing $lft or $rgt means to return results for the
-       * whole upload instead of a subtree 
-       */
-      if (empty($lft) || (empty($rgt)))
-        $LftRgtCondition = "";
-      else
-        $LftRgtCondition = "and lft>'$lft'  and rgt<'$rgt'";
-
-      $sql = "select uploadtree_pk, ufile_name, lft, rgt from uploadtree 
-                where upload_fk='$upload_fk' 
-                  $LftRgtCondition
-                  and ((ufile_mode & (1<<28)) = 0)";
-        $outerresult = pg_query($PG_CONN, $sql);
-        DBCheckResult($outerresult, $sql, __FILE__, __LINE__);
-      return $outerresult;
-    }
-
-##  Internationalization
-[Internationalization] (/fossology/fossology/wiki/i18N-Internationalization)
