@@ -139,3 +139,41 @@ Note that whitespace is counted, but is ignored in the comparison. So this means
   M+             =  are added
   s[6167]        =  at position 6167 in the reference license
 ```
+
+### Text Overlap
+
+Since April there is a filtering of overlapping text match results
+
+monk/agent/match.c:73 finds all matches i nthe database
+
+monk/agent/match.c:57 filtering and dropping of submatches
+
+monk/agent/match.c:291 find a supermatch by comapring two of these
+
+Example (every single character is a token):
+
+* Text = abcdefghij
+* License A = abcdxfyhij
+* License B = cdxf
+* Match MA = abcdefghij
+* Match MB = cdef
+
+So the Match MA contains Match MB, but MA is <100%.
+The licenses do not fulfil  monk/agent/match.c:280 licensesCanNotOverlap-Condition, because License A contains the License B.
+
+So, for this example, the ranking is not considered:
+rankMA= 8/12 > 3/5 = rankMB *not* considered.
+
+Therefore a match smaller can still exists (although it might be superfluous).
+
+Note anopther example on the ranking. 
+
+Another example, but without tokens e and x would result in:
+
+rankMA'=8/10<3/3=rankMB'. 
+
+As done in the bSAM ranking, the Jaccard could have a convex function where the result is multiplied with the length of the mathcing area - so longer matches get more weight than shorter matches.  For example:
+
+rankMA° = 9 * (8/10)^t > 3 * (3/3)^t = rankMB° for t=4.
+
+These changes are under construction and might change.
