@@ -49,6 +49,7 @@ There are many ways to contribute to FOSSology. If you are a developer and want 
   * [[Definition of Done]]
   * [[Coding Style]]
   * [[Git basic commands]]
+  * [Chris Beam's Intro on Git Comments](http://chris.beams.io/posts/git-commit/)
 10. Tests
   * [[Test coverage]]
   * [[Install Fossology on a Jenkins Server]]
