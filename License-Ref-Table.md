@@ -101,3 +101,18 @@ The main downside of the Monk agent is that it compares full license texts as fo
 In order to enhance the functionality of Monk, also license texts can be added by providing a CSV file. At admin user rights, the Licenses item in the admin menu has two sub menu entries that allow for import and export of licenses. The import gives you the ability to add more license texts to the server system so Monk is considering more texts. The export functionality has two purposes: First, it gives you the opportunity to migrate the set of licenses from one Fossology server to another. And second, it provides you with an example how the CSV file format looks like. Find attached one example.
 
 The downside taking the text fro license.ref is that some texts there (see "Public domain" or "GPL") will not lead to useful matches, because they do not represent a license text. However, such texts are very rare, so it appears tolerable at the moment.
+
+### Example of File for Import
+
+```
+'shortname','fullname','text','parent_shortname','report_shortname','url','notes','source','risk'
+'Apache-2.0-header','Apache 2.0 License Header','Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or ','Apache-2.0','Apache-2.0','http://www.apache.org/licenses/LICENSE-2.0','manual import',,5
+'MIT','MIT License','Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, m','MIT','MIT','http://opensource.org/licenses/MIT','manual import',,0
+```
