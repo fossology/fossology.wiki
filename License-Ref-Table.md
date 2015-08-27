@@ -85,6 +85,24 @@ What about the original bSAM license agent? The idea of having a single license 
   </tr>
 </table>
 
+### New columns since 2.6
+
+The data model / table schema for the 2.6 was extended with the following columns to add more functionality. The following three columns were added:
+
+<table>
+  <tr>
+    <td>risk</td>
+    <td>Risk is a number value that allows you to score the business risk of a license for your own purpose in the Fossology server. By default no score is set (or set to 0). The score can be set when importing licenses, while then, the risk value will be set for data sets already present. The risk value can be also set for existing licenses in the edit view for a particular license.</td>
+  </tr>
+  <tr>
+    <td>report_shortname</td>
+    <td>In case a liceseref entry exists that not refer to an actual license (for example Apache-2.0-header or zlib-possibility), this attribute can be set to adjust the license name in reporting. In the given example, a license short name 'Apache-2.0-header' could have the report_shortname 'Apache-2.0' in order to close the gab between matching a different text to the reference license text while pointing to the license.</td>
+  </tr>
+  <tr>
+    <td>parent_shortname</td>
+    <td>Different license texts can exist that adhere to the same type, for example, BSD-3 variations may be different in copyright holder / author names, but the same w.r.t. license terms. If two agents would recognize different variants of the same license at the same time, auto decisions do not work. This column attribute allows to set a license short id for the decider in order to do auto decisions when two or more agents have found the same license.</td>
+  </tr>
+</table>
 ### Monk Agent
 
 The Monk agent uses the texts in this table to test for matching with text found in the files. 
