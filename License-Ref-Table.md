@@ -1,4 +1,6 @@
-License detection agents like bSAM and F1 match the text in a file with the text of a reference license to determine which license(s) match and which are the best matches. Think of this as a sophisticated diff(1). A reference license can be the full license text, for example, the gpl v2 complete text, or it can be text that declares the license, for example "This is under GPL v2". In each of this case, there would be two license_ref records, one for each text used by the analysis agent as a reference. The nomos license agent does not use reference licenses. This agent works with heuristics, typically expressed by regular expressions but could also involve procedural logic, for example, if regular expression B has a match and text C does not appear in the file, then report the license as "license A". Even though this agent does not use this table in the analysis, it still must refer to a license_ref table when it records its results in the database. The reason for this is so that license reports can use the same logic regardless of which agent was used. This common method to identify licenses through the license_ref table also means that it is possible to compare the results of different analysis agents.
+License detection agents like bSAM, Monk and F1 match the text in a file with the text of a reference license to determine which license(s) match and which are the best matches. Think of this as a sophisticated diff(1). A reference license can be the full license text, for example, the gpl v2 complete text, or it can be text that declares the license, for example "This is under GPL v2". In each of this case, there would be two license_ref records, one for each text used by the analysis agent as a reference.
+
+The nomos license agent does not use reference licenses. This agent works with heuristics, typically expressed by regular expressions but could also involve procedural logic, for example, if regular expression B has a match and text C does not appear in the file, then report the license as "license A". Even though this agent does not use this table in the analysis, it still must refer to a license_ref table when it records its results in the database. The reason for this is so that license reports can use the same logic regardless of which agent was used. This common method to identify licenses through the license_ref table also means that it is possible to compare the results of different analysis agents.
 
 When a license agent determines a license, it must know which license_ref record is to be used to report the license (the license_file table shows which licenses (license_ref records) were found in which file. In the case of nomos, after it determines which license(s) are in a file, it looks up that license by name (rf_shortname) and records the file and the found license_ref primary key (rf_pk) in the license_file table. In the case of F1, it knows which reference license it used to make the match and records that rf_pk in license_file. Note that since nomos and F1 use completely different methods to determine a license, they each have their own license_ref records. However, these records share common rf_shortnames. So they may refer to different license_ref records, but you can still compare their output via the shortnames. For this reason, shared shortnames must be applied to every new license agent.
 
@@ -82,3 +84,20 @@ What about the original bSAM license agent? The idea of having a single license 
     <td>FUTURE: True if this license is a "Good" Fedora license</td>
   </tr>
 </table>
+
+### Monk Agent
+
+The Monk agent uses the texts in this table to test for matching with text found in the files. 
+Monk agent text matching has the goal to add more confidence to a license match found by Nomos (which is based on special terms plus regular expressions). In fact, if the Monk agent determines a 100% match, then, the user of Fossology can be sure that the entire license text has been found in the file, which helps to determine the concluded license. In turn, variations of license text can be determined when Monk is reporting a partial match. 
+
+As an additional help, Monk provides also highlight information about the matched text portions, the added text portions found in the file and the missing text portions from the reference license text (from the licenseref table).
+
+### License Headers versus License Texts
+
+The main downside of the Monk agent is that it compares full license texts as found in the licenseref table. As such, common headers, as they are defined for the GPL or Apache licenses are not matched, while 100% matches would be helpful also for defined license headers. licenseref table does not contain headers be default. However, they can be imported with the CSV-based file import.
+
+### Import and export of licenses
+
+In order to enhance the functionality of Monk, also license texts can be added by providing a CSV file. At admin user rights, the Licenses item in the admin menu has two sub menu entries that allow for import and export of licenses. The import gives you the ability to add more license texts to the server system so Monk is considering more texts. The export functionality has two purposes: First, it gives you the opportunity to migrate the set of licenses from one Fossology server to another. And second, it provides you with an example how the CSV file format looks like. Find attached one example.
+
+The downside taking the text fro license.ref is that some texts there (see "Public domain" or "GPL") will not lead to useful matches, because they do not represent a license text. However, such texts are very rare, so it appears tolerable at the moment.
