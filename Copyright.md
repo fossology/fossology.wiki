@@ -62,20 +62,6 @@ A section of the second dictionary used by the copyright agent:
 
 ... hartzel haruko harv harvard harvey harville harvison harwell harwerth harwilll harwood hasan ...
 
-## Command Line
-
-Copyright can be run from the command line:
-
-```
-./copyright -c file1.c -c file2.c 
-```
-
-The output is formatted like this:
-
-```
-file1.c :: [start_byte:end_byte:statement] 'text of statement' [start_byte:end_byte:url] 'text of url' file2.c :: [start_byte:end_byte:url] 'text of url' [start_byte:end_byte:email] 'text of email'
-```
-
 ## Copyright doesn't find a specific copyright?
 
 If the copyright agent isn't finding a copyright that you know is present in a file, there are a couple simple changes that can be made to the dictionaries to cause it to find your copyright.
