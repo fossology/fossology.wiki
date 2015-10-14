@@ -20,7 +20,7 @@ You can use the copyright agent for two main use cases:
 
 * For example, you could search for contributors from France to identify a bunch of French people, then you could check the top level domain of the found e-mail addresses on screen. See the screenshot as example also using the filter function in the upper left of each table.
 
-[[img/2015-10-15 00_16_50-Copyright_Email_URL_Author Browser.png]]
+![blablagithubdoesnotwork](img/2015-10-15 00_16_50-Copyright_Email_URL_Author Browser.png)
 
 * Edit the copyright statements for generation of a readme-/notice-file for your distribution or a SPDX file (or maybe a Debian copyright file for a package in future). You need to know that the listed copyright statements are there in a black list basis:
  * all statements you see will land in a report
