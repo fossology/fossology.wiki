@@ -78,6 +78,7 @@ If you just want to run the tests or learn about them see the Running FOSSology 
 
 This documents the nuts and bolts of producing a FOSSology release.
 
+  * [[Release Notes]] (from 1.3 onwards)
   * [[Release Process]]
   * [[Release Testing]] - Document the minimum tests necessary to pass before releasing
   * [[How to create a new release]]
