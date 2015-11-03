@@ -4,8 +4,9 @@ If you'd like to help this effort, please populate the red links on this page wi
 
 ***
 
-# FOSSology Developer Documentation
-There are many ways to contribute to FOSSology. If you are a developer and want to submit code, start by discussing what you want to do on our developer mailing list fossology-devel@fossology.org. Submit your patches there or as a pull request. Once we know you a little better and trust your patches, we will give you commit access. You must agree with our licensing choice. All code is under GPL-v2. If you want your copyright to appear in the code, put it in your patch.
+## FOSSology Developer Documentation
+
+There are many ways to contribute to FOSSology. If you are a developer and want to submit code, start by discussing what you want to do on our developer mailing list fossology-devel@fossology.org. Submit your patches there or as a pull request. Once we know you a little better and trust your patches, we will give you commit access. You must agree with our licensing choice. All code is under GPL-2.0. If you want your copyright to appear in the code, put it in your patch.
 
 ## Components
 2. [[Download Source via Git]]
@@ -72,7 +73,9 @@ If you are a developer of FOSSology or want to do some testing for the project s
 If you just want to run the tests or learn about them see the Running FOSSology Tests area of the wiki.
   * [[Testing FOSSology]]
   * [[FOSSology Automation]]
-## Release Documentation]]
+
+## [[Release Documentation]]
+
 This documents the nuts and bolts of producing a FOSSology release.
 
   * [[Release Process]]
