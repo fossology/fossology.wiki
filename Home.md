@@ -74,7 +74,7 @@ If you just want to run the tests or learn about them see the Running FOSSology 
   * [[Testing FOSSology]]
   * [[FOSSology Automation]]
 
-## [[Release Documentation]]
+## Release Documentation
 
 This documents the nuts and bolts of producing a FOSSology release.
 
