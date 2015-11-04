@@ -1,6 +1,6 @@
 This page maintains the FOSSology Project release notes, from the most recent release back to release 1.3.0.
 
-### 3.0.0 Released November Xth, 2015
+### 3.0.0 Released November 5th, 2015
 
 * Correction of wildcard handling with the wget agent
 * Correction of log file path settings in PHP test suite
