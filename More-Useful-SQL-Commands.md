@@ -1,6 +1,6 @@
 These are examples of SQL statements you might find handy. Don't forget to substitute real values for the example values given. For example, if the query says "upload_fk=456", you need to replace 456 with your upload value.
 
-# Delete copyright records for an upload
+### Delete copyright records for an upload
 
 ```SQL
 delete from copyright where pfile_fk in 
@@ -9,7 +9,7 @@ delete from copyright where pfile_fk in
 
 Warning copyright results are on pfiles (the physical file reference in the database). So if you delete a copyright result for pfile 123 in upload 456, AND another upload (789) refers to pfile 123, then if you delete the results for 456, and do a copyright report on upload 789 you will see all the 789 copyrights with the results for pfile 123 omitted. This is a known problem that is solved in newer agents (nomos, buckets at this v 1.2 time).
 
-# Delete nomos license records for an upload
+### Delete nomos license records for an upload
 
 ```SQL
 delete from license_file where pfile_fk in 
