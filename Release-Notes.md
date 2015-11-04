@@ -12,8 +12,8 @@ This page maintains the FOSSology Project release notes, from the most recent re
 Feature | Brief Explanation
 --- | ---
 New folder navigation | Jquery based table UI for downloads including sorting and filtering with more handling attributes per upload 
-New license UI for editing concluded licenses | Instead of having a separate UI for license conclusion, now a single file view license UI allows for efficient license situation review: highlighted texts and selected licenses are moving together to one view now.
-Resue of license decisions | At uploading a new file, a user can select existing uploads for reusing already applied license decisions, if the file hash is the same
+New license UI for editing concluded licenses | Instead of providing a separate UI for license conclusion, now a single file view license UI allows for efficient license situation review: highlighted texts and selected licenses are moving together to one view now.
+Re-use of license decisions | At uploading a new file, a user can select existing uploads for reusing already applied license decisions, if the file hash is the same
 Bulk assignment of license decisions based on text phrases | When identifying a phrase hinting to particular license (e.g. "license info can be found in readme"), the user can define this text as search string and assign a license decision to every matching file.
 Auto-decision of the Monk and Nomos scanner find the same license in the same same text area | If both scanners find the same license by short name, then a license decision can be applied automatically
 Adding Ninka as optional scanner | At upload or at scheduling jobs, the user can run Ninka scanner with FOSSology as third license scanner
@@ -28,12 +28,12 @@ SPDX 2.0 file generation | Based on the scan results and concluded licenses, SPD
 Issue No. | Issue Title | Resolution
 --- | --- | ---
 508 | Copyright agent fails to show copyrights without license information | Corrected filter value
-492 | Correcting SPDX-non compliant LicenseRefs | Fossology license refs contained so characters like single quotes which are not SPDX compliant
-490 | Missing (report) chace for license overview | Fixed performance issue with seperate new view in PHP
-479 | Correcting Nomos Segmentation fault | That was an issue also shown in testing
-472 | Adding escaping to license texts in SPDX output | If a license contais super wired text, the generated extracted texts could contains also these non-UTF-8 characters. As such, the SPDX was invalid.
+492 | Correcting SPDX-non compliant LicenseRefs | FOSSology license refs contained so characters like single quotes which are not SPDX compliant
+490 | Missing (report) cache for license overview | Fixed performance issue with separate new view in PHP
+479 | Correcting Nomos Segmentation fault | That was an issue also shown in testing, corrected
+472 | Adding escaping to license texts in SPDX output | If a license contains super wired text, the generated extracted texts could contains also these non-UTF-8 characters. As such, the SPDX was invalid.
 469 | Adding tooltip to the priority of the browse menu | In order to explain the user what the green and blue arrows in the priority column mean
-467 | Adding header content of main broswe table view | In order to tell the user which the current folder is that is displayed
+467 | Adding header content of main table in the browse view | In order to tell the user which the current folder is that is displayed
 465 | using wget_agent can modify files | Fixed an incompatibility with the wget call
 404 | Error when load the license browse page | Fixed error in migration script
 401 | At fo_nomos_license_list.php using --user instead of --username | Fixed by corrected commit
@@ -43,21 +43,21 @@ Issue No. | Issue Title | Resolution
 366 | Incomplete scheduler error message  | Loggin missing columns
 364 | At large number of jobs - performance problem | Correcting the SQL query to be a dimension faster
 362 | Allow install to skip version (to skip versions at updates) | Changed the fossinit.php accordingly
-360 | MIT and University of Illinois Open Source licenses not detected | added
+360 | MIT and University of Illinois Open Source licenses not detected | Added licenses
 359 | Remove hardcoded path in wget_agent | Fixed / removed hardcoced path
 355 | Password in DBConnection string is printed to Fossology log when connection attempt fails | Password is roved from connection info map before printed to log
-352 | Copyright agent using uploadtree: is it better now? | Ran analyses on copyright precisions which confirmed copyright performnace
-350 | License not found | Not really licenses, but some license referneces where not found, but they are found now with correction to the Nomos
+352 | Copyright agent using uploadtree: is it better now? | Ran analyses on copyright precisions which confirmed copyright performance
+350 | License not found | Not really licenses, but some license references where not found, but they are found now with correction to the Nomos
 349 | cp2foss fails to upload a directory using '*' option  | Corrected the use of wild cards
-347 | Copyright agent 2.5.0: support copyright symbol  | Copyright symbol in UTF-8 is uspported
+347 | Copyright agent 2.5.0: support copyright symbol  | Copyright symbol in UTF-8 is supported
 345 | copyright agent 2.5.0: non-ASCII symbols | Changed copyright agent does cover also non-ASCII symbols
 339 | A read only user can find none public files | Corrected access rights
 335 | Scanner dependency: Monk agent rescan link not shown (needed for new licenses) | Adding manual setting to allow for enabling monk rescans
-323 | Completely remove bsam | Removed BSAM project and UI references from codebase
+323 | Completely remove BSAM | Removed BSAM sub-project and UI references from codebase
 282 | Need License Admin Documentation | Added documentation to the fossology.org wiki
-264 | Nomos missing unidentified license ("Tapjoy") | Corrected and nmos finds it now
+264 | Nomos missing unidentified license ("Tapjoy") | Corrected and Nomos finds it now
 259 | Documentation fix for copyright agent | Corrected documentation of the copyright agent
-251 | On Maintenance page, be able to check all checkboxs one time | Corrected issue
+251 | On Maintenance page, be able to check all checkboxes one time | Corrected issue
 218 | Edit users forgets users agent selections | Corrected issue
 213 | Copyright - missed after long year string, for example ten years in a row | Corrected issue
 212 | Moving an upload folder fails (circle protection) | Corrected issue
@@ -68,7 +68,7 @@ Issue No. | Issue Title | Resolution
 Issue No. | Issue Title | Resolution
 --- | --- | ---
 342 | Show Jobs - add estimated completion date/time | New completion time column was added (ETA)
-319 | Tooltips for UI elements | Added tooltips machenism and text for many UI elements
+319 | Tooltips for UI elements | Added tooltips mechanism and text for many UI elements
 224 | At listing of copyrights - add text filter | Added a filter field - comes with the new jquery UI
 214 | Create survey & solicit fossology users to respond to questions about fossology usage | yeay: http://www.fossology.org/projects/fossology/wiki/WhoUsesFOSSology
 
@@ -82,10 +82,10 @@ Issue No. | Issue Title | Resolution
 338 | License browser regression - schedule link | Checked that link is there
 318 | Scaling performance issues | Checked that large files seem to work with tables (also referring to #490)
 216 | ‘(c)' is recognized as a copyright signature wrongly | Retested with current version and does not seem to be a serious problem since false positives have been reduced
-247 | The maintagent - add feature to remove failed uploads  | Closed because user can remove uploads also with the organise uploadds feature
-238 | Browser tab interferencewhen using fossology | Changes in the PHP UI do not show this issue anymore
+247 | The maintagent - add feature to remove failed uploads  | Closed because user can remove uploads also with the menu item for organising uploads
+238 | Browser tab interference when using FOSSology | Changes in the PHP UI do not show this issue anymore
 225 | Folder selection fails in Edit Uploaded File Properties | Retested and current version does not show issue anymore
-219 | New regex scanner module | There is on new module in the form of the all-new copyright agent (in c++) which is also generalised and thus extansible for new applications
+219 | New regex scanner module | There is on new module in the form of the all-new copyright agent (in c++) which is also generalised and thus extensible for new applications
 215 | Flag license as possibly proprietary | Closed without modification because it needs to be solved with commercial license options
 180 | Push continuous integration information to fossology.org | Is going to be moved to TLF
 26 | View License Audit Link confusing with Edit concluded license  | Covered with changes in the UI anyways
