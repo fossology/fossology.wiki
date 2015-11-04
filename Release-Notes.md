@@ -1,6 +1,8 @@
 This page maintains the FOSSology Project release notes, from the most recent release back to release 1.3.0.
 
-### 2.6.2 General release Jan 15, 2015
+
+
+### 2.6.2 Released Jan 15, 2015
 
 * No changes from 2.6.2-RC1
 
@@ -189,7 +191,7 @@ No new major fossology functionality.  This is primarily a bug fix release.  The
   * "Special" characters are now acceptable as part of the license reference text.
   * Clicking on "Show" for a specific license now shows files only (not containers).
 
-#### Known Issues in 2.1.0
+#### Known Issues
 
 *Installation/Upgrade Issues*
 
@@ -277,14 +279,14 @@ No new major fossology functionality.  This is primarily a bug fix release.  The
   * Nomos and Buckets reports can be filtered by tag.
   * New agents can rescan files.
 
-#### "Issues fixed in 2.0":http://www.fossology.org/projects/fossology/issues?set_filter=1&f%5B%5D=status_id&op%5Bstatus_id%5D=%3D&v%5Bstatus_id%5D%5B%5D=27&f%5B%5D=fixed_version_id&op%5Bfixed_version_id%5D=%3D&v%5Bfixed_version_id%5D%5B%5D=3&f%5B%5D=&c%5B%5D=tracker&c%5B%5D=status&c%5B%5D=priority&c%5B%5D=subject&c%5B%5D=assigned_to&c%5B%5D=author&c%5B%5D=category&c%5B%5D=fixed_version&c%5B%5D=created_on&group_by=status
+#### "Issues fixed in 2.0": (link outdated)
 
 #### "Known Issues in 2.0":http://www.fossology.org/projects/fossology/issues?set_filter=1
-
 
 #### Known Install Issues
 
 Note for Rhel6 packages: FOSSology depends on the package php-process, which is not available from the default RHEL repository. You can download a copy from:
+
  http://fossology.org/rpms/epel/testing/6/i386/php-process5.3.2-6.el6_0.1.i686.rpm
 
  http://fossology.org/rpms/epel/testing/6/x86_64/php-process-5.3.2-6.el6_0.1.x86_64.rpm 
@@ -326,7 +328,6 @@ FOSSology uses a new combined configuration file, called **fossology.conf**. The
 
 must be migrated into fossology.conf. After their data is migrated, these files can be removed. Do not remove Db.conf.
 
-
 * For details on installing FOSSology, see "FOSSology2.0 Install and Upgrades":http://www.fossology.org/projects/fossology/wiki/Install_2_0*
 
 ##### Unofficial FOSSology packages
@@ -366,16 +367,11 @@ http://fossology.org/releases/2.0.0/Ubuntu/ 11.04 contrib
 
 http://fossology.org/releases/2.0.0/Ubuntu/ 11.10 contrib
 
-### 1.4.1
-
-Date: July 2011
+### 1.4.1 Released July 2011
 
   * Bug Fix release
 
-### 1.4.0 
-
-Date: April 2011
-
+### 1.4.0 Released April 2011
 
   * [[compare:licensediff|New Comparison tool]]. This allows one to focus on the differences between two file trees. For example, you might want to compare two versions of a package to see what licenses changed.
   * A new [[altui:alternateui|simplified User Interface]] AND the option to assign the “Simplified” or “Original” UI on a per user basis.  The Simplified UI is now the default for new users.
@@ -387,19 +383,13 @@ Date: April 2011
   * Bugs addressed in this release: "1.4.0 Defect List":http://bugs.linux-foundation.org/buglist.cgi?query_format=advanced&bug_status=NEW&bug_status=ASSIGNED&bug_status=REOPENED&bug_status=RESOLVED&bug_status=VERIFIED&bug_status=CLOSED&target_milestone=1.3.1&target_milestone=1.4&product=FOSSology
   * If you have created bucket files or scripts, then you need to move your bucketpool directory from DATADIR to PROJECTSTATEDIR.  Admins can see where these locations are from the main menu Help > Debug > Global Variables.  If you don't use buckets, or all your buckets are by regexes in the database, then you can ignore this.
 
-### 1.3.0 
-
-Date: January 2011
-
+### 1.3.0 Released January 2011
 
 *New!* FOSSology generated Ubuntu debs for Karmic, Lucid and Maverick.
 
-
 The 'supported distros' matrix can be found [[download#supported_distro_s|here]].
 
-
 New features and fixes in 1.3.0 include:
-
 
   * Groups.  Implemented user groups inside of fossology as an indirect but critical requirement for 1.3 because tagging (the real 1.3 requirement) is dependent on having groups to administer tag permission.
   * File Tagging.  The ability to attach a tag (short (max 32 character) tag, plus a long text) to a file or container.
