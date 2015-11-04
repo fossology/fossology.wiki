@@ -69,10 +69,10 @@ Infrastructure for the application is comprised by the database, the Web server,
 ### User Interface
 
 * [[UI Architecture Overview]]
-* [[Tagging]] (new in 1.3)
-* [[Access Control]] (new in 1.3)
-* [[Permissions and Groups]] (New in 2.2)
-* [[License Browser filter]] (New in 2.6)
+* [[Tagging]]
+* [[Access Control]]
+* [[Permissions and Groups]]
+* [[License Browser filter]]
 
 ### Testing
 
