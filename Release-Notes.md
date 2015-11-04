@@ -1,7 +1,6 @@
 This page maintains the FOSSology Project release notes, from the most recent release back to release 1.3.0.
 
 
-
 ### 2.6.2 Released Jan 15, 2015
 
 * No changes from 2.6.2-RC1
@@ -26,7 +25,7 @@ This is the same as 2.6.0-RC1 but with a performance fix that effected large dat
 * fo_copyright_list can now list files that contain a copyright, or list files that do not contain a copyright.
 * fo_license_list has new options to exclude licenses (or directories)
 * Many new licenses added
-* Old bugs fixed, new ones added. see our "issue tracker":http://www.fossology.org/projects/fossology/issues?c%5B%5D=tracker&c%5B%5D=status&c%5B%5D=cf_9&c%5B%5D=subject&c%5B%5D=assigned_to&c%5B%5D=cf_33&c%5B%5D=updated_on&c%5B%5D=category&c%5B%5D=fixed_version&c%5B%5D=author&c%5B%5D=done_ratio&f%5B%5D=fixed_version_id&f%5B%5D=&group_by=priority&op%5Bfixed_version_id%5D=%3D&per_page=500&set_filter=1&v%5Bfixed_version_id%5D%5B%5D=75
+* Old bugs fixed, new ones added. see our "issue tracker": (link outdated)
 
 ### 2.5.0 Released April 9, 2014
 
@@ -78,7 +77,7 @@ License scanner updates:
 * Add ClearSilver license
 * Add LGPL-2.1+-KDE-exception
 
-All the issues can be seen in our "issue tracker":http://www.fossology.org/projects/fossology/issues
+All the issues can be seen in our "issue tracker": (link outdated)
 
 ### 2.4.0 Released Jan. 15, 2014
 
@@ -108,7 +107,7 @@ All the issues can be seen in our "issue tracker":http://www.fossology.org/proje
 * Admin's can now see the entire job queue, not just their own jobs
 * The stand alone nomos license scanner is now installed in package install
 * Fixed issue where unpack failure would return success
-* All the issues can be seen in our "issue tracker":http://www.fossology.org/projects/fossology/issues?set_filter=1&f[]=status_id&op[status_id]=c&v[status_id][]=3&f[]=fixed_version_id&op[fixed_version_id]=%3D&v[fixed_version_id][]=63&f[]=&c[]=tracker&c[]=status&c[]=cf_9&c[]=subject&c[]=assigned_to&c[]=cf_33&c[]=updated_on&c[]=category&c[]=cf_15&c[]=fixed_version&c[]=author&c[]=done_ratio&group_by=priority 
+* All the issues can be seen in our "issue tracker": (link outdated)
 
 ### 2.3.0 Released September 26, 2013
 
@@ -136,7 +135,7 @@ No issues were found so 2.3.0-rc1 becomes 2.3.0 general release
 
 #### Known Issues
 
-* All issues are documented in our "issue tracker":http://www.fossology.org/projects/fossology/issues
+* All issues are documented in our "issue tracker": (link outdated)
 
 ### 2.2.0 Released June 28, 2013
 
@@ -159,15 +158,14 @@ No issues were found so 2.3.0-rc1 becomes 2.3.0 general release
 
 #### Issues Fixed
 
-* "70+ bugs fixed":http://www.fossology.org/projects/fossology/issues?c%5B%5D=tracker&c%5B%5D=status&c%5B%5D=cf_9&c%5B%5D=cf_21&c%5B%5D=subject&c%5B%5D=assigned_to&c%5B%5D=cf_33&c%5B%5D=updated_on&c%5B%5D=category&c%5B%5D=cf_15&c%5B%5D=fixed_version&c%5B%5D=author&c%5B%5D=done_ratio&f%5B%5D=status_id&f%5B%5D=fixed_version_id&f%5B%5D=&group_by=priority&op%5Bfixed_version_id%5D=%3D&op%5Bstatus_id%5D=c&page=1&set_filter=1&sort=tracker%2Cpriority%2Ccf_9&v%5Bfixed_version_id%5D%5B%5D=45&v%5Bstatus_id%5D%5B%5D=3 
+* "70+ bugs fixed": (link outdated)
 
-#### Known Issues in 2.2.0-rc2
+#### Known Issues
 
 * Copyright missed after long string of years
 * Container search returning non-containers
 * Upload from server using wildcards is not working
-
-* Other known issues are documented in our "issue tracker":http://www.fossology.org/projects/fossology/issues
+* Other known issues are documented in our "issue tracker": (link outdated)
 
 ### 2.1.1 Released December 18, 2012 
 
@@ -195,7 +193,7 @@ No new major fossology functionality.  This is primarily a bug fix release.  The
 
 *Installation/Upgrade Issues*
 
-* Other known issues are documented in our "issue tracker":http://www.fossology.org/projects/fossology/issues?set_filter=1
+* Other known issues are documented in our "issue tracker": (...)
 
 ### 2.1.0 Released October 19, 2012
 
@@ -261,7 +259,7 @@ No new major fossology functionality.  This is primarily a bug fix release.  The
 
   * Note: Consult your operating system documentation or a security export before making changes to your system's firewall configuration
 
-  * Other known issues with 2.1.0 are documented in our "issue tracker":http://www.fossology.org/projects/fossology/issues?set_filter=1
+  * Other known issues with 2.1.0 are documented in our "issue tracker": (link outdated)
 
 ### 2.0.0 Released June 6, 2012
 
@@ -281,7 +279,7 @@ No new major fossology functionality.  This is primarily a bug fix release.  The
 
 #### "Issues fixed in 2.0": (link outdated)
 
-#### "Known Issues in 2.0":http://www.fossology.org/projects/fossology/issues?set_filter=1
+#### "Known Issues in 2.0": (link outdated)
 
 #### Known Install Issues
 
@@ -328,13 +326,13 @@ FOSSology uses a new combined configuration file, called **fossology.conf**. The
 
 must be migrated into fossology.conf. After their data is migrated, these files can be removed. Do not remove Db.conf.
 
-* For details on installing FOSSology, see "FOSSology2.0 Install and Upgrades":http://www.fossology.org/projects/fossology/wiki/Install_2_0*
+* For details on installing FOSSology, see "FOSSology2.0 Install and Upgrades": http://www.fossology.org/projects/fossology/wiki/Install_2_0*
 
 ##### Unofficial FOSSology packages
 
 Unofficial install packages for RHEL, Fedora, Debian and Ubuntu (32 and 64 bit) are now available for download from:
 
-"FOSSology 2.0.0":http://www.fossology.org/releases/2.0.0/
+FOSSology 2.0.0":http://www.fossology.org/releases/2.0.0/
 
 Use the lines below to edit the baseurl in the fossology.repo file:
 
