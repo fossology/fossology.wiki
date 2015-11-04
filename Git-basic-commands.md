@@ -1,6 +1,4 @@
-#  Git Basic Commands
-
-This quick reference guide assumes you are already familiar with basic git concepts.
+The FOSSology project was originally using SVN. At some point it was transferred to Github. This quick reference guide assumes you are already familiar with basic git concepts but could help with the transition.
 
 ##  Git Installation
 
