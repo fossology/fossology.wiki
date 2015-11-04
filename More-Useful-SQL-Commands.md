@@ -20,6 +20,9 @@ The same warning above for copyrights also apply to nomos results. However, this
 
 Sometimes you don't actually want to delete the records, you just want to rescan without breaking any previous reports. To do this, you need to add a new nomos record in the agent table, remember to update the version. Then reschedule the nomos agent. In v 1.2 the user interface to reschedule an agent was not updated to account for agents like nomos that can keep multiple revisions of results. So you can't simply hit the reset link in Show Job Queue. You have to delete the job, then use Jobs > Agents to schedule a new job.
 
+Delete bucket records for an upload 
+
 ```SQL
-Delete bucket records for an upload delete from bucket_ars where upload_fk=97; delete from bucket_file where pfile_fk in (select distinct(pfile_fk) as pf from uploadtree where upload_fk=97); delete from bucket_container where uploadtree_fk in (select uploadtree_pk from uploadtree where upload_fk=97);
+delete from bucket_ars where upload_fk=97; 
+delete from bucket_file where pfile_fk in (select distinct(pfile_fk) as pf from uploadtree where upload_fk=97); delete from bucket_container where uploadtree_fk in (select uploadtree_pk from uploadtree where upload_fk=97);
 ```
