@@ -24,5 +24,8 @@ Delete bucket records for an upload
 
 ```SQL
 delete from bucket_ars where upload_fk=97; 
-delete from bucket_file where pfile_fk in (select distinct(pfile_fk) as pf from uploadtree where upload_fk=97); delete from bucket_container where uploadtree_fk in (select uploadtree_pk from uploadtree where upload_fk=97);
+
+delete from bucket_file where pfile_fk in (select distinct(pfile_fk) as pf from uploadtree where upload_fk=97); 
+
+delete from bucket_container where uploadtree_fk in (select uploadtree_pk from uploadtree where upload_fk=97);
 ```
