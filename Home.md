@@ -36,7 +36,7 @@ Infrastructure for the application is comprised by the database, the Web server,
 * [[fossology-gold the master database schema]]
 * [[License Ref Table]]
 * [[Useful SQL Commands for Buckets]]
-* [[Useful SQL]]
+* [[More Useful SQL Commands]]
 * [[DbManager]] for PHP
 * [[DbManager-c]], for the C-Agents
 
