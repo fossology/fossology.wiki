@@ -23,6 +23,74 @@ License import and export using a CSV interface | Using CSV formatted files, lic
 Adding readme / copying file generation  | Concluded licenses and copyright statements are written into a text file that is information for the distribution.
 SPDX 2.0 file generation | Based on the scan results and concluded licenses, SPDX 2.0 XML format is generated (passes verification tool)
 
+#### Issues: Corrections
+
+Issue No. | Issue Title | Resolution
+--- | --- | ---
+508 | Copyright agent fails to show copyrights without license information | Corrected filter value
+492 | Correcting SPDX-non compliant LicenseRefs | Fossology license refs contained so characters like single quotes which are not SPDX compliant
+490 | Missing (report) chace for license overview | Fixed performance issue with seperate new view in PHP
+479 | Correcting Nomos Segmentation fault | That was an issue also shown in testing
+472 | Adding escaping to license texts in SPDX output | If a license contais super wired text, the generated extracted texts could contains also these non-UTF-8 characters. As such, the SPDX was invalid.
+469 | Adding tooltip to the priority of the browse menu | In order to explain the user what the green and blue arrows in the priority column mean
+467 | Adding header content of main broswe table view | In order to tell the user which the current folder is that is displayed
+465 | using wget_agent can modify files | Fixed an incompatibility with the wget call
+404 | Error when load the license browse page | Fixed error in migration script
+401 | At fo_nomos_license_list.php using --user instead of --username | Fixed by corrected commit
+400 | Upload from File page cannot select folder | Corrected the according FolderDAO (data access object)
+392 | Error when run cli cp2foss script | Corrected wrong function call
+384 | Dashboard failure in 2.6.2 | Was a compatibility issue between different postgresql versions, solved for 9.2 and 9.3 now
+366 | Incomplete scheduler error message  | Loggin missing columns
+364 | At large number of jobs - performance problem | Correcting the SQL query to be a dimension faster
+362 | Allow install to skip version (to skip versions at updates) | Changed the fossinit.php accordingly
+360 | MIT and University of Illinois Open Source licenses not detected | added
+359 | Remove hardcoded path in wget_agent | Fixed / removed hardcoced path
+355 | Password in DBConnection string is printed to Fossology log when connection attempt fails | Password is roved from connection info map before printed to log
+352 | Copyright agent using uploadtree: is it better now? | Ran analyses on copyright precisions which confirmed copyright performnace
+350 | License not found | Not really licenses, but some license referneces where not found, but they are found now with correction to the Nomos
+349 | cp2foss fails to upload a directory using '*' option  | Corrected the use of wild cards
+347 | Copyright agent 2.5.0: support copyright symbol  | Copyright symbol in UTF-8 is uspported
+345 | copyright agent 2.5.0: non-ASCII symbols | Changed copyright agent does cover also non-ASCII symbols
+339 | A read only user can find none public files | Corrected access rights
+335 | Scanner dependency: Monk agent rescan link not shown (needed for new licenses) | Adding manual setting to allow for enabling monk rescans
+323 | Completely remove bsam | Removed BSAM project and UI references from codebase
+282 | Need License Admin Documentation | Added documentation to the fossology.org wiki
+264 | Nomos missing unidentified license ("Tapjoy") | Corrected and nmos finds it now
+259 | Documentation fix for copyright agent | Corrected documentation of the copyright agent
+251 | On Maintenance page, be able to check all checkboxs one time | Corrected issue
+218 | Edit users forgets users agent selections | Corrected issue
+213 | Copyright - missed after long year string, for example ten years in a row | Corrected issue
+212 | Moving an upload folder fails (circle protection) | Corrected issue
+24 | Migration issue with table license_file_audit  | Corrected issue
+
+#### Issues: Enhancements
+
+Issue No. | Issue Title | Resolution
+--- | --- | ---
+342 | Show Jobs - add estimated completion date/time | New completion time column was added (ETA)
+319 | Tooltips for UI elements | Added tooltips machenism and text for many UI elements
+224 | At listing of copyrights - add text filter | Added a filter field - comes with the new jquery UI
+214 | Create survey & solicit fossology users to respond to questions about fossology usage | yeay: http://www.fossology.org/projects/fossology/wiki/WhoUsesFOSSology
+
+#### Issues: Closed w/o Particular Commit
+
+Issue No. | Issue Title | Resolution
+--- | --- | ---
+474 | copyright browser file path misplaced | Indeed, but UI needs major correction anyways, unchanged
+388 | Major Nomos Regression with AGPL | Checked that license finding is acceptable
+387 | Both Monk and Nomos appear to miss PostgreSQL License | Checked that license are found with reference file
+338 | License browser regression - schedule link | Checked that link is there
+318 | Scaling performance issues | Checked that large files seem to work with tables (also referring to #490)
+216 | ‘(c)' is recognized as a copyright signature wrongly | Retested with current version and does not seem to be a serious problem since false positives have been reduced
+247 | The maintagent - add feature to remove failed uploads  | Closed because user can remove uploads also with the organise uploadds feature
+238 | Browser tab interferencewhen using fossology | Changes in the PHP UI do not show this issue anymore
+225 | Folder selection fails in Edit Uploaded File Properties | Retested and current version does not show issue anymore
+219 | New regex scanner module | There is on new module in the form of the all-new copyright agent (in c++) which is also generalised and thus extansible for new applications
+215 | Flag license as possibly proprietary | Closed without modification because it needs to be solved with commercial license options
+180 | Push continuous integration information to fossology.org | Is going to be moved to TLF
+26 | View License Audit Link confusing with Edit concluded license  | Covered with changes in the UI anyways
+25 | Pull SPDX module into master branch | Closed, because SPDX module was there
+
 ### 2.6.2 Released Jan 15, 2015
 
 * No changes from 2.6.2-RC1
