@@ -1,5 +1,27 @@
 This page maintains the FOSSology Project release notes, from the most recent release back to release 1.3.0.
 
+### 3.0.0 Released November Xth, 2015
+
+* Correction of wildcard handling with the wget agent
+* Correction of log file path settings in PHP test suite
+
+### 3.0.0-RC1 Released October 25th, 2015
+
+#### New Features
+
+Feature | Brief Explanation
+--- | ---
+New folder navigation | Jquery based table Ui of downloads including sorting and filtering with more handling attributes per upload 
+New license Ui for editing of the conluded license | Instead of having a separate Ui for license conclusion, now a single file view licese UI allows for efficient license sitation review on a single file basis: highlighted texts and selected licenses are moving together to one view now.
+Resue of license decsions | At uploading a new file, a user can select existing uploads for reusing already applied license decisions, if the file hash is the same
+Bulk assignment of license decisions based on text phrases | When identifying a phrase hinting to particular license (e.g. "license info can be found in readme"), the user can define this text as search string and assign a license decision to every matching file.
+Auto-decision of the Monk and Nomos scanner find the same license in the same same text area | If both scanners find the same license by short name, then a license decision can be applied automatically
+Adding Ninka as optional scanner | At upload or at sheduling jobs, the user can run Ninka scanner with Fossology as third license scanner
+New Ui for editing copyrights | Separate display for URL, E-Mails, copyright statements and authorship notes
+Adding the concept of candidate licenses, to let users add licenses as candidates for the system | New licenses must be added carefully to the server database. However, in order not to stop a user a reviewing an upload, candiate licenses can be registered for addition to the server by the server admin
+License import and export using a CSV interface | Using CSV formatted files, licenses with the reference texts can be imported and exportet to the Fossology server
+Adding readme / copying file generation  | Determined licenses and copyright statements are written into a text file that is information for the distribution.
+SPDX 2.0 file generation | Based on the license conclusion feature, SPDX 2.0 XMl format is generated (passes verfication tool)
 
 ### 2.6.2 Released Jan 15, 2015
 
