@@ -1,3 +1,5 @@
+(note that this page requires updating since it has references to the Redmine wiki)
+
 # 1 FOSSology Testing Overview
 
   [[FOSSology_system_testing_2.6.2|FOSSology Test Plan]]
