@@ -17,8 +17,8 @@ There are many ways to contribute to FOSSology. If you are a developer and want 
 Infrastructure for the application is comprised by the database, the Web server, the PHP environment etc.
 
 * [[Global System Configuration Variables]]
-* [[File Locations]]
-* [[Repository]], where FOSSology stores uploads and files.
+* [[File Locations]] and folder locations of the FOSSology server application.
+* [[Repository]], where FOSSology stores uploads.
 
 ##### PHP  
 
