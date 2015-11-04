@@ -1,10 +1,10 @@
 This page maintains the FOSSology Project release notes, from the most recent release back to release 1.3.0.
-h4. test
-h2. 2.6.2 General release Jan 15, 2015
+
+## 2.6.2 General release Jan 15, 2015
 
 * No changes from 2.6.2-RC1
 
-h2. 2.6.2-RC1 Released Jan 6, 2015
+## 2.6.2-RC1 Released Jan 6, 2015
 
 * Performance enhancements for large uploads
 * Several license scanner updates
@@ -12,11 +12,11 @@ h2. 2.6.2-RC1 Released Jan 6, 2015
 * Moved source from SourceForge to Github
 * License Browser fixes
 
-h2. 2.6.1 Released Oct 10, 2014
+## 2.6.1 Released Oct 10, 2014
 
 This is the same as 2.6.0-RC1 but with a performance fix that effected large databases.
 
-h2. 2.6.0-RC1 Released September 15, 2014
+## 2.6.0-RC1 Released September 15, 2014
 
 * monk.  This is a new license scanner contributed by our friends at Siemens and TNGTech.  Monk looks for complete licenses (as defined in the database) and reports the percentage match (see also License highlighting below).
 * License highlighting.  Now when you view a license you can see exactly what was added or removed from a license.  This works especially well with monk since monk scans for complete licenses (stored in the fossology database).  But it also works to show you what snippet nomos matched to identify a license.
@@ -26,12 +26,12 @@ h2. 2.6.0-RC1 Released September 15, 2014
 * Many new licenses added
 * Old bugs fixed, new ones added. see our "issue tracker":http://www.fossology.org/projects/fossology/issues?c%5B%5D=tracker&c%5B%5D=status&c%5B%5D=cf_9&c%5B%5D=subject&c%5B%5D=assigned_to&c%5B%5D=cf_33&c%5B%5D=updated_on&c%5B%5D=category&c%5B%5D=fixed_version&c%5B%5D=author&c%5B%5D=done_ratio&f%5B%5D=fixed_version_id&f%5B%5D=&group_by=priority&op%5Bfixed_version_id%5D=%3D&per_page=500&set_filter=1&v%5Bfixed_version_id%5D%5B%5D=75
 
-h2. 2.5.0 Released April 9, 2014
+## 2.5.0 Released April 9, 2014
 
 See the RC1 notes below for what changed.
 *If you are upgrading an RPM system* make sure you follow the [[Sysadmin_Documentation|System administration documentation]].  There was a serious bug in our previous rpm packages that can delete your existing repository.  So please follow the updated upgrade instructions.  Debian/Ubuntu systems are not effected by this.
 
-h2. 2.5.0-RC1 Released March 26, 2014
+## 2.5.0-RC1 Released March 26, 2014
 
 h3. NOTICE
 * Be aware that the only supported upgrade path is a sequential one 2.0 > 2.1 > 2.2 > 2.3 > 2.4 > 2.5.
@@ -78,7 +78,7 @@ License scanner updates:
 All the issues can be seen in our "issue tracker":http://www.fossology.org/projects/fossology/issues
 
 
-h2. 2.4.0 Released Jan. 15, 2014
+## 2.4.0 Released Jan. 15, 2014
 
 h3. NOTICE
 
@@ -108,11 +108,11 @@ h3. Issues Addressed
 * Fixed issue where unpack failure would return success
 * All the issues can be seen in our "issue tracker":http://www.fossology.org/projects/fossology/issues?set_filter=1&f[]=status_id&op[status_id]=c&v[status_id][]=3&f[]=fixed_version_id&op[fixed_version_id]=%3D&v[fixed_version_id][]=63&f[]=&c[]=tracker&c[]=status&c[]=cf_9&c[]=subject&c[]=assigned_to&c[]=cf_33&c[]=updated_on&c[]=category&c[]=cf_15&c[]=fixed_version&c[]=author&c[]=done_ratio&group_by=priority 
 
-h2. 2.3.0 Released September 26, 2013
+## 2.3.0 Released September 26, 2013
 
 No issues were found so 2.3.0-rc1 becomes 2.3.0 general release
 
-h2. 2.3.0-rc1 Released September 12, 2013
+## 2.3.0-rc1 Released September 12, 2013
 
 h3. New Features
 
@@ -137,15 +137,15 @@ h3. Known Issues
 
 * All issues are documented in our "issue tracker":http://www.fossology.org/projects/fossology/issues
 
-h2. 2.2.0 Released June 28, 2013
+## 2.2.0 Released June 28, 2013
 
 * rc3 becomes the 2.2.0 official release!
 
-h2. 2.2.0-rc3 Released June 25, 2013
+## 2.2.0-rc3 Released June 25, 2013
 
 * Features and issues are the same as rc2.  This iteration was mostly to allow the inclusion of a migration script to prevent duplicate license names.
 
-h2. 2.2.0-rc2 Released May 13, 2013
+## 2.2.0-rc2 Released May 13, 2013
 
 h3. New Features
 
@@ -169,7 +169,7 @@ h3. Known Issues in 2.2.0-rc2
 
 * Other known issues are documented in our "issue tracker":http://www.fossology.org/projects/fossology/issues
 
-h2. 2.1.1 Released December 18, 2012 
+## 2.1.1 Released December 18, 2012 
 
 h3. New Features
 
@@ -198,7 +198,7 @@ h3. Known Issues in 2.1.0
 * Other known issues are documented in our "issue tracker":http://www.fossology.org/projects/fossology/issues?set_filter=1
 
 
-h2. 2.1.0 Released October 19, 2012
+## 2.1.0 Released October 19, 2012
 
 h3. New Features
 
@@ -265,7 +265,7 @@ h3. Known Issues in 2.1.0
   * Other known issues with 2.1.0 are documented in our "issue tracker":http://www.fossology.org/projects/fossology/issues?set_filter=1
 
 
-h2. 2.0.0 Released June 6, 2012
+## 2.0.0 Released June 6, 2012
 
 h3. New Features
 
@@ -286,7 +286,7 @@ h3. "Issues fixed in 2.0":http://www.fossology.org/projects/fossology/issues?set
 h3. "Known Issues in 2.0":http://www.fossology.org/projects/fossology/issues?set_filter=1
 
 
-h2. Known Install Issues
+## Known Install Issues
 
 # Note for Rhel6 packages: FOSSology depends on the package php-process, which is not available from the default RHEL repository. You can download a copy from:
  http://fossology.org/rpms/epel/testing/6/i386/php-process5.3.2-6.el6_0.1.i686.rpm
@@ -298,7 +298,7 @@ h2. Known Install Issues
 # The apache configuration may need to be modified (remove the old 1.x.x configuration from sites-available/default).  FOSSology now configures apache to use fossology.
 # The baseurl in the fossology.repo file for Fedora and RHEL releases is **incorrect**.  After fossology installation the above file should be edited to use one of the URL's below.
 
-h2. Install Steps
+## Install Steps
 
 h3. New Installs
 
@@ -330,7 +330,7 @@ must be migrated into fossology.conf. After their data is migrated, these files 
 
 *For details on installing FOSSology, see "FOSSology2.0 Install and Upgrades":http://www.fossology.org/projects/fossology/wiki/Install_2_0*
 
-h2. Unofficial FOSSology packages
+## Unofficial FOSSology packages
 
 Unofficial install packages for RHEL, Fedora, Debian and Ubuntu (32 and 64 bit) are now available for download from:
 
@@ -370,12 +370,12 @@ http://fossology.org/releases/2.0.0/Ubuntu/ 11.10 contrib
 
 
 
-h2. 1.4.1
+## 1.4.1
 Date: July 2011
 
   * Bug Fix release
 
-h2. 1.4.0 
+## 1.4.0 
 
 Date: April 2011
 
@@ -390,7 +390,7 @@ Date: April 2011
   * Bugs addressed in this release: "1.4.0 Defect List":http://bugs.linux-foundation.org/buglist.cgi?query_format=advanced&bug_status=NEW&bug_status=ASSIGNED&bug_status=REOPENED&bug_status=RESOLVED&bug_status=VERIFIED&bug_status=CLOSED&target_milestone=1.3.1&target_milestone=1.4&product=FOSSology
   * If you have created bucket files or scripts, then you need to move your bucketpool directory from DATADIR to PROJECTSTATEDIR.  Admins can see where these locations are from the main menu Help > Debug > Global Variables.  If you don't use buckets, or all your buckets are by regexes in the database, then you can ignore this.
 
-h2. 1.3.0 
+## 1.3.0 
 
 Date: January 2011
 
