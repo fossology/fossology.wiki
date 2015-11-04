@@ -19,9 +19,8 @@ Infrastructure for the application is comprised by the database, the Web server,
 * [[Global System Configuration Variables]]
 * [[File Locations]]
 * [[Repository]], where FOSSology stores uploads and files.
-* [[REST API]], preliminary thoughts. 
 
-#### PHP  
+##### PHP  
 
 * [[Composer]]
 * [[Namespaces]]
@@ -31,7 +30,7 @@ Infrastructure for the application is comprised by the database, the Web server,
 * [[PHP Debugging with Apache]]
 * [[Twig]]
 
-#### Database
+##### Database
 
 * [[Database]], the general setup.
 * [[fossology-gold the master database schema]]
@@ -43,7 +42,7 @@ Infrastructure for the application is comprised by the database, the Web server,
 
 ### Agents and Jobs
 
-#### General 
+##### General 
 
 * [[Job Scheduler |Job-Scheduler]]
 * [[FOSSology Agents]]
@@ -55,7 +54,7 @@ Infrastructure for the application is comprised by the database, the Web server,
 * [[File Comparing and Diff type plugins]]
 * [[HACKING]]
 
-#### Particular Agent Documentation
+##### Particular Agent Documentation
 
 * [[Nomos]], a license scanner based in regular expressions.
 * [[Monk]], a license scanner based on text comparison.
@@ -96,6 +95,7 @@ This documents the nuts and bolts of producing a FOSSology release.
 * [[FOSSology Debian Package Process]]
 * [[Tag and Create packages for new release]]
 
-## Administration
+### Notice
 
 * [[Known Security Risks]]
+* [[REST API]], preliminary thoughts. 
