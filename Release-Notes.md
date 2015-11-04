@@ -1,10 +1,10 @@
 This page maintains the FOSSology Project release notes, from the most recent release back to release 1.3.0.
 
-## 2.6.2 General release Jan 15, 2015
+### 2.6.2 General release Jan 15, 2015
 
 * No changes from 2.6.2-RC1
 
-## 2.6.2-RC1 Released Jan 6, 2015
+### 2.6.2-RC1 Released Jan 6, 2015
 
 * Performance enhancements for large uploads
 * Several license scanner updates
@@ -12,11 +12,11 @@ This page maintains the FOSSology Project release notes, from the most recent re
 * Moved source from SourceForge to Github
 * License Browser fixes
 
-## 2.6.1 Released Oct 10, 2014
+### 2.6.1 Released Oct 10, 2014
 
 This is the same as 2.6.0-RC1 but with a performance fix that effected large databases.
 
-## 2.6.0-RC1 Released September 15, 2014
+### 2.6.0-RC1 Released September 15, 2014
 
 * monk.  This is a new license scanner contributed by our friends at Siemens and TNGTech.  Monk looks for complete licenses (as defined in the database) and reports the percentage match (see also License highlighting below).
 * License highlighting.  Now when you view a license you can see exactly what was added or removed from a license.  This works especially well with monk since monk scans for complete licenses (stored in the fossology database).  But it also works to show you what snippet nomos matched to identify a license.
@@ -26,19 +26,20 @@ This is the same as 2.6.0-RC1 but with a performance fix that effected large dat
 * Many new licenses added
 * Old bugs fixed, new ones added. see our "issue tracker":http://www.fossology.org/projects/fossology/issues?c%5B%5D=tracker&c%5B%5D=status&c%5B%5D=cf_9&c%5B%5D=subject&c%5B%5D=assigned_to&c%5B%5D=cf_33&c%5B%5D=updated_on&c%5B%5D=category&c%5B%5D=fixed_version&c%5B%5D=author&c%5B%5D=done_ratio&f%5B%5D=fixed_version_id&f%5B%5D=&group_by=priority&op%5Bfixed_version_id%5D=%3D&per_page=500&set_filter=1&v%5Bfixed_version_id%5D%5B%5D=75
 
-## 2.5.0 Released April 9, 2014
+### 2.5.0 Released April 9, 2014
 
 See the RC1 notes below for what changed.
 *If you are upgrading an RPM system* make sure you follow the [[Sysadmin_Documentation|System administration documentation]].  There was a serious bug in our previous rpm packages that can delete your existing repository.  So please follow the updated upgrade instructions.  Debian/Ubuntu systems are not effected by this.
 
-## 2.5.0-RC1 Released March 26, 2014
+### 2.5.0-RC1 Released March 26, 2014
 
-h3. NOTICE
+#### NOTICE
+
 * Be aware that the only supported upgrade path is a sequential one 2.0 > 2.1 > 2.2 > 2.3 > 2.4 > 2.5.
 * If you run into any upgrade errors, for example with the copyright table, please let us know.
 * Many thanks to all of you who submitted bugs, patches and suggestions.  FOSSology is for everyone, please help make it better.
 
-h3. What Changed
+#### What Changed
 
 * Switched source code repository to GIT (but still on SourceForge)
 * Fixed unpack failure when archive asks for password
@@ -77,16 +78,15 @@ License scanner updates:
 
 All the issues can be seen in our "issue tracker":http://www.fossology.org/projects/fossology/issues
 
+### 2.4.0 Released Jan. 15, 2014
 
-## 2.4.0 Released Jan. 15, 2014
-
-h3. NOTICE
+#### NOTICE
 
 * Be aware that the database migration step can take a very long time.  During the upgrade it will look like it is stuck after printing "Update reference licenses".  For example, a 31 GB database (based on pg_dumpall output size) can take an hour.  The smaller the database, the faster this will go.
 * The system user fossy home directory has been moved to /home.  If you have a fossology cluster configured, you will need to reestablish your ssh keys.
 * For the CentOS 6.4 later system, the postgresql database needs to be installed separately and the command "service postgresql initdb" needs to be executed before install the packages.
 
-h3. New Features
+#### New Features
 
 *  New Dashboard. (Admin > Dashboard).  It's now fast and contains more useful information.
 *  FOSSology Admin now has a link to see all jobs, not just their own.
@@ -96,7 +96,7 @@ h3. New Features
 *  There is a new Maintenance agent (Admin > Maintenance).  It can clean up some past database inconsistencies as well as run vacuum and analyze for you.  This will be further enhanced in the next release to do even more checking, upload expirations, and more.  As per all our features, let us know if you have any suggestions for improvement.  I want to reiterate the importance of running "vacuum analyze" on a postgres database.  This can make a very large performance improvement.  This is why postgres has autovacuum and autoanalyze daemons.  If you can't set those up, you can run the maintenance agent to do the vacuum analyze in the GUI, or through a cron job.  Admin > Dashboard will show you the last time vacuum and analyze have been run.
 *  Added column sort options to license and copyright browsers
 
-h3. Issues Addressed
+#### Issues Addressed
 
 * "Freeze column" in compare browsers now works as expected.
 * Affero false positives fixed.
@@ -108,20 +108,19 @@ h3. Issues Addressed
 * Fixed issue where unpack failure would return success
 * All the issues can be seen in our "issue tracker":http://www.fossology.org/projects/fossology/issues?set_filter=1&f[]=status_id&op[status_id]=c&v[status_id][]=3&f[]=fixed_version_id&op[fixed_version_id]=%3D&v[fixed_version_id][]=63&f[]=&c[]=tracker&c[]=status&c[]=cf_9&c[]=subject&c[]=assigned_to&c[]=cf_33&c[]=updated_on&c[]=category&c[]=cf_15&c[]=fixed_version&c[]=author&c[]=done_ratio&group_by=priority 
 
-## 2.3.0 Released September 26, 2013
+### 2.3.0 Released September 26, 2013
 
 No issues were found so 2.3.0-rc1 becomes 2.3.0 general release
 
-## 2.3.0-rc1 Released September 12, 2013
+### 2.3.0-rc1 Released September 12, 2013
 
-h3. New Features
+#### New Features
 
 * 2.3.0 contains a version of the license scanner (nomos) that can be built and run without installing the rest of fossology.
 * Search now includes license and copyright filters
 * You can now upload directly from GIT and subversion
 
-
-h3. Issues Addressed
+#### Issues Addressed
 
 * Many license scanner updates
 * Fixes for RHEL/Fedora dependencies installation
@@ -131,23 +130,23 @@ h3. Issues Addressed
 * Folder properties can now be changed for other than the Software Repository folder.
 * Agents can now accept a -v option to return their version number.
 * apt-get purge now works correctly
-* "see all 100+ issues addressed":http://www.fossology.org/projects/fossology/issues?c[]=tracker&c[]=status&c[]=cf_9&c[]=subject&c[]=assigned_to&c[]=cf_33&c[]=updated_on&c[]=category&c[]=cf_15&c[]=fixed_version&c[]=author&c[]=done_ratio&f[]=status_id&f[]=fixed_version_id&f[]=&group_by=priority&op[fixed_version_id]=%3D&op[status_id]=c&per_page=500&set_filter=1&v[fixed_version_id][]=57&v[status_id][]=3
+* "see all 100+ issues addressed":(link outdated)
 
-h3. Known Issues
+#### Known Issues
 
 * All issues are documented in our "issue tracker":http://www.fossology.org/projects/fossology/issues
 
-## 2.2.0 Released June 28, 2013
+### 2.2.0 Released June 28, 2013
 
 * rc3 becomes the 2.2.0 official release!
 
-## 2.2.0-rc3 Released June 25, 2013
+### 2.2.0-rc3 Released June 25, 2013
 
 * Features and issues are the same as rc2.  This iteration was mostly to allow the inclusion of a migration script to prevent duplicate license names.
 
-## 2.2.0-rc2 Released May 13, 2013
+### 2.2.0-rc2 Released May 13, 2013
 
-h3. New Features
+#### New Features
 
 * Stronger Group and User Permissions scheme per this spec: http://www.fossology.org/projects/fossology/wiki/Perms .  The upshot of this is, to browse a file you need three things: A) the user needs to have READ access or better to fossology, and B) the user has to be in a group that has read permission for the file (upload).
 * Ability to view the full text of a license while browsing license results.
@@ -156,12 +155,11 @@ h3. New Features
 * Completion of changing license names to conform to SPDX names. (This may require you to reexamine your bucket definitions.)
 * New licenses added that were found in SPDX but not FOSSology.
 
-
-h3. Issues Fixed
+#### Issues Fixed
 
 * "70+ bugs fixed":http://www.fossology.org/projects/fossology/issues?c%5B%5D=tracker&c%5B%5D=status&c%5B%5D=cf_9&c%5B%5D=cf_21&c%5B%5D=subject&c%5B%5D=assigned_to&c%5B%5D=cf_33&c%5B%5D=updated_on&c%5B%5D=category&c%5B%5D=cf_15&c%5B%5D=fixed_version&c%5B%5D=author&c%5B%5D=done_ratio&f%5B%5D=status_id&f%5B%5D=fixed_version_id&f%5B%5D=&group_by=priority&op%5Bfixed_version_id%5D=%3D&op%5Bstatus_id%5D=c&page=1&set_filter=1&sort=tracker%2Cpriority%2Ccf_9&v%5Bfixed_version_id%5D%5B%5D=45&v%5Bstatus_id%5D%5B%5D=3 
 
-h3. Known Issues in 2.2.0-rc2
+#### Known Issues in 2.2.0-rc2
 
 * Copyright missed after long string of years
 * Container search returning non-containers
@@ -169,9 +167,9 @@ h3. Known Issues in 2.2.0-rc2
 
 * Other known issues are documented in our "issue tracker":http://www.fossology.org/projects/fossology/issues
 
-## 2.1.1 Released December 18, 2012 
+### 2.1.1 Released December 18, 2012 
 
-h3. New Features
+#### New Features
 
 No new major fossology functionality.  This is primarily a bug fix release.  The 2.1.1 release has had minimal testing to verify the bugs addressed below.  We do not recommend upgrading unless you +must+ have one or more of the bug fixes below.  The next release and major testing cycle (2.2.0) is scheduled for March.
 
@@ -179,7 +177,7 @@ No new major fossology functionality.  This is primarily a bug fix release.  The
   * Ability to choose from multiple report versions for the same upload.
   * Automated package creation & testing.  
 
-h3. Issues Fixed
+#### Issues Fixed
 
   * Nomos license additions and corrections. 
   * Improved syntax checking for fossology config files.
@@ -191,16 +189,15 @@ h3. Issues Fixed
   * "Special" characters are now acceptable as part of the license reference text.
   * Clicking on "Show" for a specific license now shows files only (not containers).
 
-h3. Known Issues in 2.1.0
+#### Known Issues in 2.1.0
 
 *Installation/Upgrade Issues*
 
 * Other known issues are documented in our "issue tracker":http://www.fossology.org/projects/fossology/issues?set_filter=1
 
+### 2.1.0 Released October 19, 2012
 
-## 2.1.0 Released October 19, 2012
-
-h3. New Features
+#### New Features
 
   * You can now correct the nomos scanner if it misidentified a license.
   * There are two new command line utilities to get a license and copyright list (fo_nomos_License_list and fo_copyright_list).
@@ -208,7 +205,7 @@ h3. New Features
   * Upload from Server can now select the server on a FOSSology cluster.
   * There is a new document on how to interpret log files (http://www.fossology.org/projects/fossology/wiki/How_to_Interpret_the_log_files)
 
-h3. Issues Fixed
+#### Issues Fixed
 
   * Serious scheduler performance problem if you were running glib < v2.32.
   * Scheduler crash if log file wasn't being initialized correctly.
@@ -239,7 +236,7 @@ h3. Issues Fixed
   * fo-cleanold missed deleting some files when you installed from source.
   * email notification failed when wget-agent failed.
 
-h3. Known Issues in 2.1.0
+#### Known Issues in 2.1.0
 
 *Installation/Upgrade Issues*
 
@@ -264,10 +261,9 @@ h3. Known Issues in 2.1.0
 
   * Other known issues with 2.1.0 are documented in our "issue tracker":http://www.fossology.org/projects/fossology/issues?set_filter=1
 
+### 2.0.0 Released June 6, 2012
 
-## 2.0.0 Released June 6, 2012
-
-h3. New Features
+#### New Features
 
   * The scheduler has been redesigned and reimplemented to improve robustness.
   * Modular agents.  Agents can now have their own release stream.
@@ -281,41 +277,44 @@ h3. New Features
   * Nomos and Buckets reports can be filtered by tag.
   * New agents can rescan files.
 
-h3. "Issues fixed in 2.0":http://www.fossology.org/projects/fossology/issues?set_filter=1&f%5B%5D=status_id&op%5Bstatus_id%5D=%3D&v%5Bstatus_id%5D%5B%5D=27&f%5B%5D=fixed_version_id&op%5Bfixed_version_id%5D=%3D&v%5Bfixed_version_id%5D%5B%5D=3&f%5B%5D=&c%5B%5D=tracker&c%5B%5D=status&c%5B%5D=priority&c%5B%5D=subject&c%5B%5D=assigned_to&c%5B%5D=author&c%5B%5D=category&c%5B%5D=fixed_version&c%5B%5D=created_on&group_by=status
+#### "Issues fixed in 2.0":http://www.fossology.org/projects/fossology/issues?set_filter=1&f%5B%5D=status_id&op%5Bstatus_id%5D=%3D&v%5Bstatus_id%5D%5B%5D=27&f%5B%5D=fixed_version_id&op%5Bfixed_version_id%5D=%3D&v%5Bfixed_version_id%5D%5B%5D=3&f%5B%5D=&c%5B%5D=tracker&c%5B%5D=status&c%5B%5D=priority&c%5B%5D=subject&c%5B%5D=assigned_to&c%5B%5D=author&c%5B%5D=category&c%5B%5D=fixed_version&c%5B%5D=created_on&group_by=status
 
-h3. "Known Issues in 2.0":http://www.fossology.org/projects/fossology/issues?set_filter=1
+#### "Known Issues in 2.0":http://www.fossology.org/projects/fossology/issues?set_filter=1
 
 
-## Known Install Issues
+#### Known Install Issues
 
-# Note for Rhel6 packages: FOSSology depends on the package php-process, which is not available from the default RHEL repository. You can download a copy from:
+Note for Rhel6 packages: FOSSology depends on the package php-process, which is not available from the default RHEL repository. You can download a copy from:
  http://fossology.org/rpms/epel/testing/6/i386/php-process5.3.2-6.el6_0.1.i686.rpm
 
  http://fossology.org/rpms/epel/testing/6/x86_64/php-process-5.3.2-6.el6_0.1.x86_64.rpm 
 
  Or apply this update: https://rhn.redhat.com/errata/RHSA-2011-0195.html
-# If this is an upgrade, the proper way to upgrade FOSSology is to use @apt-get|yum update; apt-get|yum install fossology@ after changing the sources.list file.  Using __apt-get upgrade fossology__ **will not work.** See +Recommended steps for upgrading+ below.
-# The apache configuration may need to be modified (remove the old 1.x.x configuration from sites-available/default).  FOSSology now configures apache to use fossology.
-# The baseurl in the fossology.repo file for Fedora and RHEL releases is **incorrect**.  After fossology installation the above file should be edited to use one of the URL's below.
 
-## Install Steps
+If this is an upgrade, the proper way to upgrade FOSSology is to use @apt-get|yum update; apt-get|yum install fossology@ after changing the sources.list file.  Using __apt-get upgrade fossology__ **will not work.** See +Recommended steps for upgrading+ below.
 
-h3. New Installs
+The apache configuration may need to be modified (remove the old 1.x.x configuration from sites-available/default).  FOSSology now configures apache to use fossology.
 
-# Configure apt or yum with one of the url's below.
-# Read the INSTALL document for configuration of postgresql, php5 and apache/httpd. http://fossology.svn.sourceforge.net/viewvc/fossology/branches/fossology2.0/fossology/install/INSTALL
-# After the system is configured, install fossology.
-# Restart apache/httpd and postgresql
+The baseurl in the fossology.repo file for Fedora and RHEL releases is **incorrect**.  After fossology installation the above file should be edited to use one of the URL's below.
 
-h3. Recommended steps for upgrading
+#### Install Steps
 
-# Change sources.list or the baseurl in the fossology.repo file (see below)
-# Debian/Ubuntu: apt-get update; apt-get install fossology
+##### New Installs
+
+* Configure apt or yum with one of the url's below.
+* Read the INSTALL document for configuration of postgresql, php5 and apache/httpd. http://fossology.svn.sourceforge.net/viewvc/fossology/branches/fossology2.0/fossology/install/INSTALL
+* After the system is configured, install fossology.
+* Restart apache/httpd and postgresql
+
+#### Recommended steps for upgrading
+
+* Change sources.list or the baseurl in the fossology.repo file (see below)
+* Debian/Ubuntu: apt-get update; apt-get install fossology
    RHEL/Fedora: yum update; yum install fossology
-# Shut down the scheduler: /etc/init.d/fossology stop
-# Make adjustments in the apache2/httpd configuration as needed.
-# Restart apache/http and postgresql so the new configurations take affect.
-# Start the fossology scheduler: /etc/init.d/fossology start
+* Shut down the scheduler: /etc/init.d/fossology stop
+* Make adjustments in the apache2/httpd configuration as needed.
+* Restart apache/http and postgresql so the new configurations take affect.
+* Start the fossology scheduler: /etc/init.d/fossology start
 
 FOSSology uses a new combined configuration file, called **fossology.conf**. Therefore the configuration data in:
 
@@ -328,9 +327,9 @@ FOSSology uses a new combined configuration file, called **fossology.conf**. The
 must be migrated into fossology.conf. After their data is migrated, these files can be removed. Do not remove Db.conf.
 
 
-*For details on installing FOSSology, see "FOSSology2.0 Install and Upgrades":http://www.fossology.org/projects/fossology/wiki/Install_2_0*
+* For details on installing FOSSology, see "FOSSology2.0 Install and Upgrades":http://www.fossology.org/projects/fossology/wiki/Install_2_0*
 
-## Unofficial FOSSology packages
+##### Unofficial FOSSology packages
 
 Unofficial install packages for RHEL, Fedora, Debian and Ubuntu (32 and 64 bit) are now available for download from:
 
@@ -338,22 +337,22 @@ Unofficial install packages for RHEL, Fedora, Debian and Ubuntu (32 and 64 bit) 
 
 Use the lines below to edit the baseurl in the fossology.repo file:
 
-h3. RHEL/Centos:
+##### RHEL/Centos:
 
 http://www.fossology.org/releases/2.0.0/RHEL/6/
 
-h3. Fedora 15:
+##### Fedora 15:
 
 http://fossology.org/releases/2.0.0/Fedora/15/
 
 
 Use the lines below to edit the /etc/apt/sources.list file:
 
-h3. Debian:
+##### Debian:
 
 http://fossology.org/releases/2.0.0/Debian/ 6.0 contrib
 
-h3. Ubuntu:
+##### Ubuntu:
 
 10.04.3:
 
@@ -367,15 +366,13 @@ http://fossology.org/releases/2.0.0/Ubuntu/ 11.04 contrib
 
 http://fossology.org/releases/2.0.0/Ubuntu/ 11.10 contrib
 
+### 1.4.1
 
-
-
-## 1.4.1
 Date: July 2011
 
   * Bug Fix release
 
-## 1.4.0 
+### 1.4.0 
 
 Date: April 2011
 
@@ -390,7 +387,7 @@ Date: April 2011
   * Bugs addressed in this release: "1.4.0 Defect List":http://bugs.linux-foundation.org/buglist.cgi?query_format=advanced&bug_status=NEW&bug_status=ASSIGNED&bug_status=REOPENED&bug_status=RESOLVED&bug_status=VERIFIED&bug_status=CLOSED&target_milestone=1.3.1&target_milestone=1.4&product=FOSSology
   * If you have created bucket files or scripts, then you need to move your bucketpool directory from DATADIR to PROJECTSTATEDIR.  Admins can see where these locations are from the main menu Help > Debug > Global Variables.  If you don't use buckets, or all your buckets are by regexes in the database, then you can ignore this.
 
-## 1.3.0 
+### 1.3.0 
 
 Date: January 2011
 
@@ -410,16 +407,16 @@ New features and fixes in 1.3.0 include:
   * Fixed a cp2foss authentication bug that prevented bucket agent from getting scheduled.
   * fixed unpack defects and made some improvements.
 
-h3. Last Release for bsam agent 
+#### Last Release for bsam agent 
 
 After the 1.3.0 release the bsam and spec file agents will be removed from the product.  Existing bsam analysis will still be able to be viewed, but no new analysis by the bsam agent will be available.  The nomos agent is much faster and more accurate.  Users are encouraged to use the nomos license agent and to rescan their existing bsam uploads with nomos.
 
-h3. Known Issues in 1.3.0 
+#### Known Issues in 1.3.0 
 
   * Details for outstanding non-critical bugs can be found at our "bug tracking site":http://bugs.linux-foundation.org/buglist.cgi?query_format=advanced&bug_severity=major&bug_severity=normal&bug_severity=minor&bug_severity=trivial&bug_status=UNCONFIRMED&bug_status=NEW&bug_status=ASSIGNED&bug_status=REOPENED&product=FOSSology.
   * When upgrading from the previous version, you'll have to manually update the /etc/fossology/Scheduler.conf file to 
-  # delete entries for pkgmettagetta
-  # modify the entry for the copyright agent.  The copyright line in Scheduler.conf should look something like this (where <agent_hostname> should be replace with the actual hostname):
+  * delete entries for pkgmettagetta
+  * modify the entry for the copyright agent.  The copyright line in Scheduler.conf should look something like this (where <agent_hostname> should be replace with the actual hostname):
 
 
   agent=copyright host=<agent_hostname> | /usr/bin/ssh fossy@<agent_hostname> "/usr/lib/fossology/agents/copyright"
