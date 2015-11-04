@@ -1,12 +1,12 @@
 The definition of done helps to set a common understanding for solving a ticket.
 
-#### Definition of done policy
+### Definition of done policy
 
 * Review points should involve one person from another angle (not just the person you were sitting together with anyways)
 * Limit items in review to 5, try to coordinate via the mailinglist
 * Open review items requires mailing list
 
-#### Definition of done items
+### Definition of done items
 
 * File headers in file OK
  * GPLv2 License (see code style)
