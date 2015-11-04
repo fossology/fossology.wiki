@@ -81,7 +81,7 @@ If you just want to run the tests or learn about them see the Running FOSSology 
 * [[FOSSology Test Automation]]
 * [[PhpUnit Test Coverage]]
 * [[Install Fossology on a Jenkins Server]]
-* [[Testing FOSSology]]
+* [[Testing FOSSology]] _(to be migrated)_
 
 ### Releasing
 
