@@ -10,7 +10,7 @@ The FOSSology development team is proud to announce the **FOSSology 3.0** releas
 * **Re-use of license decisions**: At uploading a new file, a user can select existing uploads for reusing already applied license decisions, if the file hash is the same
 * **Bulk assignment of license decisions based on text phrases**: When identifying a phrase hinting to particular license (e.g. "license info can be found in readme"), the user can define this text as search string and assign a license decision to every matching file.
 
-#### Scan Technology
+#### Agents
 * **Auto-decision of the Monk and Nomos scanner find the same license in the same same text area**: If both scanners find the same license by short name, then a license decision can be applied automatically
 * **Adding Ninka as optional scanner** : At upload or at scheduling jobs, the user can run Ninka scanner with FOSSology as third license scanner
 * **Detecting Export Control and Customs Information** : Addition of regular expressions to aid with detecting Export Control and Customs (ECC) data. 
