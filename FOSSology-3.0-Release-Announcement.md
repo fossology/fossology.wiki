@@ -43,7 +43,7 @@ As is to be expected, with any release, there are some significant known bugs th
 
 An overview about current bugs can be seen at: https://github.com/fossology/fossology/issues?q=is%3Aopen+is%3Aissue+label%3Abug
 
-As a general issue, the package building infrastructure is not present at the current time. Therefore, installations from source is the preferred option.
+As a general issue, the package building infrastructure is not present at the current time. Therefore, installations from source is the preferred option for those distributions where the package is not ready yet.
 
 ### New Install
 * We are transitioning to a new build system, so prebuilt images are still being created.
