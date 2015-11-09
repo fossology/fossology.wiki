@@ -39,7 +39,7 @@ http://www.fossology.org/projects/fossology/wiki/SysConfig
 
 Successful migration from 2.5 / 2.6 was one of the topics we have put a lot of care for in the past weeks. From a source point of view, we have no doubts that it works. 
 
-Unfortunately, the package building infrastructure is moving currently. The works on the release were independent from the moving of the server and thus the release is ready, but the package building server is not.
+Unfortunately, the package building infrastructure is moving currently. The works on the release were independent from the moving of the server and thus the release is ready, but the package building server is not. News regarding the new package build infrastructure will be on the mailing list.
 
 ## Known Issues
 
@@ -47,7 +47,7 @@ As is to be expected, with any release, there are some significant known bugs th
 
 An overview about current bugs can be seen at: https://github.com/fossology/fossology/issues?q=is%3Aopen+is%3Aissue+label%3Abug
 
-As a general issue, the package building infrastructure is not present at the current time. Therefore, installations from source is the preferred option for those distributions where the package is not ready yet.
+As a general issue, the package building infrastructure is not present at the current time. Therefore, installations from source is the preferred option for those distributions where the package is not ready yet. We will write to the mailing lists when we are done with that.
 
 ### New Install
 * We are transitioning to a new build system, so prebuilt images are still being created.
@@ -76,7 +76,7 @@ Your comments, bug reports, patches and suggestions will help fix bugs and impro
   https://github.com/fossology/fossology/issues
 
 ### More about FOSSology
-You can find out more about FOSSology on the [[www.fossology.org|FOSSology website]] and [[https://github.com/fossology/fossology/wiki/about|FOSSology wiki]].
+You can find out more about FOSSology on the [[www.fossology.org|FOSSology website]] and [[https://github.com/fossology/fossology/wiki/|FOSSology wiki]].
 
 To sign up for future FOSSology release announcements, please subscribe to FOSSology's general list at:
 http://lists.fossology.org/mailman/listinfo/fossology
