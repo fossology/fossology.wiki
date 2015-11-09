@@ -17,8 +17,8 @@ The FOSSology development team is proud to announce the **FOSSology 3.0** releas
 * **command line use of scanning agents**: individual agents can now be invoked from the command line
 
 #### Input/Output Options
-* **SPDX 2.0 file generation** : Based on the scan results and concluded licenses, SPDX 2.0 XML format is generated (passes verification tool)
-* **License import and export using a CSV interface**: Using CSV formatted files, licenses with the reference texts can be imported and exported to the FOSSology server
+* **SPDX 2.0 file generation** : Based on the scan results and concluded licenses, SPDX 2.0 XML format is generated (passes verification tool).
+* **License import and export using a CSV interface**: Using CSV formatted files, licenses with the reference texts can be imported and exported to the FOSSology server.
 * **Adding README / COPYING file generation** : Concluded licenses and copyright statements are written into a text file that is information for the distribution.
 
 For more information on the features added into this release and historical releases see the [[Release Notes]].
@@ -33,16 +33,20 @@ Unfortunately, the package building infrastructure is moving currently and we do
 
 ## How to Upgrade to 3.0 from 2.5/2.6
 
-Successful migration from 2.5 / 2.6 was one of the thing we have put a lot of care for in the past weeks. From a source point of view, we have no doubts that it works. 
+Successful migration from 2.5 / 2.6 was one of the topics we have put a lot of care for in the past weeks. From a source point of view, we have no doubts that it works. 
 
 Unfortunately, the package building infrastructure is moving currently. The works on the release were independent from the moving of the server and thus the release is ready, but the package building server is not.
 
-
 ## Known Issues
-As is to be expected, with any release, there are some significant known bugs that users may run into with this release. The ones we know about at this point (and some of the workarounds), are documented here so you don't need to spend time reporting these bugs again
+
+As is to be expected, with any release, there are some significant known bugs that users may run into with this release. The ones we know about at this point (and some of the workarounds), are documented here so you don't need to spend time reporting these bugs again.
+
+An overview about current bugs can be seen at: https://github.com/fossology/fossology/issues?q=is%3Aopen+is%3Aissue+label%3Abug
+
+As a general issue, the package building infrastructure is not present at the current time. Therefore, installations from source is the preferred option.
 
 ### New Install
-* We're transitioning to a new build system, so prebuilt images are still being created.
+* We are transitioning to a new build system, so prebuilt images are still being created.
 
 ### Upgrade 
 * none known at this time
@@ -54,21 +58,20 @@ As is to be expected, with any release, there are some significant known bugs th
 * none known at this time
 
 ## More information
-### Credits
-This release of FOSSology would not have been possible without the efforts of the following individuals. 
-* Developers: Michael Jaeger,  Bob Gobeille, ...**TO FILL IN**
-* Testers: Paul Guttman, Oliver Fendt, ... **TO FILL IN**
-* Writers: ... **TO FILL IN**
-If you find this release of FOSSology useful, these are the folks to thank!
 
 ### Participate in FOSSology
 * If you are a developer and want to submit code, start by discussing what you want to do on our developer mailing list fossology-devel@fossology.org.  Developer documentation can be found at 
 
+  https://github.com/fossology/fossology/wiki
+
 ### Reporting bugs
-Your comments, bug reports, patches and suggestions will help fix bugs and improve the quality of future releases. Please report bugs using ....**TO FILL IN**...
+
+Your comments, bug reports, patches and suggestions will help fix bugs and improve the quality of future releases. Please report bugs using the issue tracker of the project:
+
+  https://github.com/fossology/fossology/issues
 
 ### More about FOSSology
 You can find out more about FOSSology on the [[www.fossology.org|FOSSology website]] and [[https://github.com/fossology/fossology/wiki/about|FOSSology wiki]].
 
 To sign up for future FOSSology release announcements, please subscribe to FOSSology's general list at:
-http:// ... **TO FILL IN** ... fossology@fossology.org.
+http://lists.fossology.org/mailman/listinfo/fossology
