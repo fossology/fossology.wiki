@@ -31,6 +31,10 @@ https://github.com/fossology/fossology/releases/tag/3.0.0
 
 Unfortunately, the package building infrastructure is moving currently and we do not seem to be stable on the package generation right now.
 
+Fossology uses PHP and Postgresql. Depending on your systems capabilities, you might want to adjust PHP memory settings and Postgresql deployment settings. Please have a look at:
+
+http://www.fossology.org/projects/fossology/wiki/SysConfig
+
 ## How to Upgrade to 3.0 from 2.5/2.6
 
 Successful migration from 2.5 / 2.6 was one of the topics we have put a lot of care for in the past weeks. From a source point of view, we have no doubts that it works. 
@@ -47,6 +51,7 @@ As a general issue, the package building infrastructure is not present at the cu
 
 ### New Install
 * We are transitioning to a new build system, so prebuilt images are still being created.
+* Did we mention that PHP and Postgresql likely requires adjustments? Please have a look at http://www.fossology.org/projects/fossology/wiki/SysConfig
 
 ### Upgrade 
 * none known at this time
