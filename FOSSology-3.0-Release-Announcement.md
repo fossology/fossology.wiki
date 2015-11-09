@@ -60,7 +60,7 @@ As a general issue, the package building infrastructure is not present at the cu
 * none known at this time
 
 ### User Interface
-* none known at this time
+* Developers use Firefox and Chrome, sometimes Safari. Maybe, with other browsers, there could be UI issues. 
 
 ## More information
 
