@@ -76,7 +76,7 @@ Your comments, bug reports, patches and suggestions will help fix bugs and impro
   https://github.com/fossology/fossology/issues
 
 ### More about FOSSology
-You can find out more about FOSSology on the [[www.fossology.org|FOSSology website]] and [[https://github.com/fossology/fossology/wiki/|FOSSology wiki]].
+You can find out more about FOSSology on the [[www.fossology.org|FOSSology website]] and [[https://github.com/fossology/fossology/wiki|FOSSology wiki]].
 
 To sign up for future FOSSology release announcements, please subscribe to FOSSology's general list at:
 http://lists.fossology.org/mailman/listinfo/fossology
