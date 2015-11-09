@@ -60,7 +60,7 @@ As a general issue, the package building infrastructure is not present at the cu
 ## More information
 
 ### Participate in FOSSology
-* If you are a developer and want to submit code, start by discussing what you want to do on our developer mailing list fossology-devel@fossology.org.  Developer documentation can be found at 
+If you are a developer and want to submit code, start by discussing what you want to do on our developer mailing list fossology-devel@fossology.org.  Developer documentation can be found at 
 
   https://github.com/fossology/fossology/wiki
 
