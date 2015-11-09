@@ -19,19 +19,24 @@ The FOSSology development team is proud to announce the **FOSSology 3.0** releas
 #### Input/Output Options
 * **SPDX 2.0 file generation** : Based on the scan results and concluded licenses, SPDX 2.0 XML format is generated (passes verification tool)
 * **License import and export using a CSV interface**: Using CSV formatted files, licenses with the reference texts can be imported and exported to the FOSSology server
-* **Command line uploads** : uploads and scans are now possible from the command line (and from your scripts)
-* **Schedule activities** : scriptable to permit integration into automated workflows.
 * **Adding README / COPYING file generation** : Concluded licenses and copyright statements are written into a text file that is information for the distribution.
 
 For more information on the features added into this release and historical releases see the [[Release Notes]].
 
 ## How to Install 3.0 
 
-**TO DO** fill this in
+Please refer to the github release page for the files available:
+
+https://github.com/fossology/fossology/releases/tag/3.0.0
+
+Unfortunately, the package building infrastructure is moving currently and we do not seem to be stable on the package generation right now.
 
 ## How to Upgrade to 3.0 from 2.5/2.6
 
-**TO DO** fill this in
+Successful migration from 2.5 / 2.6 was one of the thing we have put a lot of care for in the past weeks. From a source point of view, we have no doubts that it works. 
+
+Unfortunately, the package building infrastructure is moving currently. The works on the release were independent from the moving of the server and thus the release is ready, but the package building server is not.
+
 
 ## Known Issues
 As is to be expected, with any release, there are some significant known bugs that users may run into with this release. The ones we know about at this point (and some of the workarounds), are documented here so you don't need to spend time reporting these bugs again
