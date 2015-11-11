@@ -68,8 +68,8 @@ make[1]: Leaving directory `/var/lib/jenkins/jobs/FossologyNG.20.build/workspace
 $ perl Makefile.pl 
 $ make
 # after that, one has to make shure that `ninka` is somewhere in PATH, for example with
-$ sudo cp -r Ninka /etc/perl
-$ sudo cp Ninka.pm /etc/perl
+$ sudo cp -r lib/Ninka /etc/perl
+$ sudo cp lib/Ninka.pm /etc/perl
 $ sudo cp bin/ninka /usr/bin
 ```
 
