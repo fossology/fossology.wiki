@@ -27,19 +27,22 @@ Acquire::https::proxy "http://proxyfarm.some.domain.net:84";
 
 ## Running the php tests
 
-* run fo-postinstall (to create the database ...)
- * you will need to sudo make install" to prepare fo-postinstall
+* run `fo-postinstall` (to create the database ...)
+ * you will need to `sudo make install` to prepare `fo-postinstall`
 
 * install composer
  * see composer website
- * ie. with "curl -sS https://getcomposer.org/installer | php"
+ * ie. with `curl -sS https://getcomposer.org/installer | php`
 
 * install sqllite
- * using sudo apt-get install php5-sqlite
+ * using `sudo apt-get install php5-sqlite`
  
 * then you will need to make php vendors manually once to check for further dependencies to install
- * siemagrant@vagrant-ubuntu-trusty-64:/var/lib/jenkins/jobs/FossologyNG.20.build/workspace/fossologyng$ sudo su jenkins
- * jenkins@vagrant-ubuntu-trusty-64:~/jobs/FossologyNG.20.build/workspace/fossologyng$ make phpvendors
+
+```
+siemagrant@vagrant-ubuntu-trusty-64:/var/lib/jenkins/jobs/FossologyNG.20.build/workspace/fossologyng$ sudo su jenkins
+jenkins@vagrant-ubuntu-trusty-64:~/jobs/FossologyNG.20.build/workspace/fossologyng$ make phpvendors
+````
 
 *  successful output of this looks like this: 
 
@@ -55,29 +58,30 @@ make[1]: Leaving directory `/var/lib/jenkins/jobs/FossologyNG.20.build/workspace
  * most likely it is an execution rights problem
 
 * adding user jenkins to group fossy for solving execution context 
- * sudo usermod -G fossy jenkins
+ * `sudo usermod -G fossy jenkins`
  * add the setting in the jenkins config file (there is a setting to set the user and group at job execution)
  * should be user jenkins, group fossy
  
 * installing & building ninka
- * ninka must be installed manually, since there is no package available for download
- * from https://github.com/dmgerman/ninka
- * perl Makefile.pl 
- * make
- * bin/ninka would fail ...
- * then ...sudo cp -r  Ninka /etc/perl
- * and: sudo cp -r  Ninka.pm /etc/perl
- * and from bin in the ninka distro ...: sudo cp ninka /usr/bin
+ * ninka must be installed manually, since there is no package available for download from https://github.com/dmgerman/ninka and build it with
+```
+$ perl Makefile.pl 
+$ make
+# after that, one has to make shure that `ninka` is somewhere in PATH, for example with
+$ sudo cp -r Ninka /etc/perl
+$ sudo cp Ninka.pm /etc/perl
+$ sudo cp bin/ninka /usr/bin
+```
 
 * adding jenkins user to sudo
- * sudo adduser jenkins sudo
+ * `sudo adduser jenkins sudo`
 
 * preinstalling spdx-tools (because proxy will prevent this from fetching during test execution)
  * download spdx tools manually and put it into some folder where the test is expecting it
  * you can look at the test source code where this is / what exactly happens
 * it will about the file https://github.com/spdx/tools/releases/download/V2.0.2/spdx-tools-2.0.2-jar-with-dependencies.jar
  * taken from https://github.com/fossology/fossology/commit/0f50a02bff9fe6968defc97af1d09deadb7989c9
- * cp /var/lib/jenkins/userContent/spdx-t... ./src/spdx2/agent_tests/Functional/
+ * `cp /var/lib/jenkins/userContent/spdx-tools-2.0.2-jar-with-dependencies.jar ./src/spdx2/agent_tests/Functional/`
 
 ## Running the c-based tests
 
@@ -85,13 +89,13 @@ make[1]: Leaving directory `/var/lib/jenkins/jobs/FossologyNG.20.build/workspace
  * for example at: https://github.com/siemens/fossologyng/blob/ng-master/.travis.yml
 
 * install cppunit
- * apt-get install libcppunit-dev
+ * `sudo apt-get install libcppunit-dev`
 
 ## Code style check for php
 
 * check travis file on the server github
  * https://github.com/siemens/fossologyng/blob/ng-master/.travis.yml
- * copy line like 'src/vendor/bin/phpcs --standard=src/fossy-ruleset.xml src/lib/php/*/'
+ * copy line like `src/vendor/bin/phpcs --standard=src/fossy-ruleset.xml src/lib/php/*/`
 
 ## Doing the package installation
 
@@ -102,4 +106,4 @@ make[1]: Leaving directory `/var/lib/jenkins/jobs/FossologyNG.20.build/workspace
 * install the dependencies
  * dpkg-checkbuilddeps: will bring unmet build dependencies: debhelper postgresql-server-dev-all
  * if there are missing dependecies then
- * sudo apt-get install -f
+ * `sudo apt-get install -f`
