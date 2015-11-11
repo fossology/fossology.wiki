@@ -65,6 +65,8 @@ make[1]: Leaving directory `/var/lib/jenkins/jobs/FossologyNG.20.build/workspace
 * installing & building ninka
  * ninka must be installed manually, since there is no package available for download from https://github.com/dmgerman/ninka and build it with
 ```
+# first install `DBD::SQLite` and `Spreadsheet::WriteExcel` via `cpan`
+$ sudo cpan DBD::SQLite; sudo cpan Spreadsheet::WriteExcel
 $ perl Makefile.pl 
 $ make
 # after that, one has to make shure that `ninka` is somewhere in PATH, for example with
