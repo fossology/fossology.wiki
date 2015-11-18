@@ -122,11 +122,12 @@ The current code base has sql scattered in each file that executes a sql stateme
       /* Missing $lft or $rgt means to return results for the
        * whole upload instead of a subtree 
        */
-      if (empty($lft) || (empty($rgt)))
+      if (empty($lft) || (empty($rgt))) {
         $LftRgtCondition = "";
-      else
+      }
+      else {
         $LftRgtCondition = "and lft>'$lft'  and rgt<'$rgt'";
-
+      }
       $sql = "select uploadtree_pk, ufile_name, lft, rgt from uploadtree 
                 where upload_fk='$upload_fk' 
                   $LftRgtCondition
@@ -196,8 +197,8 @@ After some time of using Fossology you will understand that explicit licensing i
 * The closing?> tag must be omitted from files containing only PHP.
 * The PHP constants true, false, and null must be in lower case.
 * variables: CamelCase starting with lowercase
-* methods: CamelCase starting wiht lowercase
-* struct types: CamelCase starting with upppercase
+* methods: CamelCase starting with lowercase
+* struct types: CamelCase starting with uppercase
 * Extends and implements keywords must be declared on the same line as the class name.
 * Property names should not be prefixed with a single underscore to indicate protected or private visibility. And var keyword must not be used to declare a property.
 * Method names must not be declared with a space after the method name. The opening brace must go on next line, and the closing brace must go on the next line following the body, there must not be a space after opening parenthesis and closing parenthesis.
@@ -231,9 +232,9 @@ class AgentsDao extends Object
 
 **Example**
 ```php
-    if (preg_match($pattern='/^[a-zA-Z0-9]+$/', $subject) ){
+    if (preg_match($pattern='/^[a-zA-Z0-9]+$/', $subject)) {
       $var = '$this->vars["'.$subject.'"]';
-    } else if (preg_match($pattern='/^([a-zA-Z0-9]+)\.([a-zA-Z0-9]+)$/', $subject, $matches) ){
+    } else if (preg_match($pattern='/^([a-zA-Z0-9]+)\.([a-zA-Z0-9]+)$/', $subject, $matches)) {
       $var = '$this->vars["'.$matches[1].'"]["'.$matches[2].'"]';
     }
 ```
