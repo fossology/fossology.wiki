@@ -4,7 +4,7 @@ This page describes the process for testing newly created FOSSology packages sui
 
 Package install testing will use virtual machines along with vm templates and snapshots to accomplish the testing in a quick and timely manner.  Snapshots will allow the restore of the system to it's pre-installed state.  This will enable quick turnaround time for testing.
 
-* Note: package creation is documented [[Package_Install_Automation|here]]*
+* Note: package creation is documented [[Package-Install-Automation]]*
 
 See the [[Testing-vm_machine_list|list of VM systems]] that are used to test package testing.
 
