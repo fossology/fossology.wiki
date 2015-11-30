@@ -6,7 +6,7 @@ Package install testing will use virtual machines along with vm templates and sn
 
 * Note: package creation is documented [[Package-Install-Automation]]*
 
-See the [[Testing-vm_machine_list|list of VM systems]] that are used to test package testing.
+See the [[Testing-vm-machine-list|list of VM systems]] that are used to test package testing.
 
 
 h2. VM Creation 
