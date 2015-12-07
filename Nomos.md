@@ -19,7 +19,7 @@ File myfile.c contains license(s) AFL_v3.0, GPL_v2.1+
 The option ```-S``` is a mode where Nomos prints the highlighting information as a result of the call. In Fossology, it is used to make the color highlighting in the Nomos OneShot GUI. You could use it to write your own highlighting.
 The index is used to determine which license the finding corresponds to.
 
-it returns keyword position, length and index. The index is used to determine which license the finding corresponds to.
+It returns keyword position, length and index. The index is used to determine which license the finding corresponds to.
 
 
 
