@@ -33,7 +33,7 @@ Adding a new license has three steps. In the first step you create a new license
 
 ### Step 1: Add the new signature - STRINGS.in
 
-Nomos does license identification using short phrases (regular expressions) and huristics (e.g. phrase must be found in (or out of) proximity to another phrase or phrases.
+Nomos does license identification using short phrases (regular expressions) and heuristics (e.g. phrase must be found in (or out of) proximity to another phrase or phrases.
 
 Nomos may also identify a "style" type of license if it has similarities with a known license type.
 
