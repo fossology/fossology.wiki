@@ -86,14 +86,14 @@ Agents currently have access to all tables in the database. (But this might chan
 
 The scheduler sends data to the agent. The data comes from the jobqueue. There are two types of agents found in the jobqueue:
 
-* Any-host, one parameter. The data passed to the agent is the value stored in the jq_args column of the jobqueue table. The agent could be running on any host. The scheduler has no idea what the data is -- it just passes the raw data and assumes that the agent knows how to handle it.
+* Any-host, one parameter. The data passed to the agent is the value stored in the `jq_args` column of the jobqueue table. The agent could be running on any host. The scheduler has no idea what the data is -- it just passes the raw data and assumes that the agent knows how to handle it.
 
 * Host-specific, Multiple-SQL Query. The scheduler starts the agent on a specific host. The `jq_args` field contains an SQL query that is executed by the scheduler. The resulting rows are sent to the agent, one at a time. Use this kind of request when the data can be easily distributed among multiple instances of the same agent.
 
-* If there are multiple rows and multiple agents, then the workload will be divided between the agents on an as-ready basis (if you're ready, then you get the next row).
+  * If there are multiple rows and multiple agents, then the workload will be divided between the agents on an as-ready basis (if you're ready, then you get the next row).
 
-* The parameters are send in `column="value"` pairs. All values are stored in quoted strings. If the value contains a quote, newline, or control characters, then it is escaped using a backslash. (Backslashes will appear as two backslashes: `\\`.)
-  - For example, if the SQL returns two columns (A and B) with the values (5 and Tuba) then the data sent to the agent will be: `A="5" B="Tuba"`
+  * The parameters are send in `column="value"` pairs. All values are stored in quoted strings. If the value contains a quote, newline, or control characters, then it is escaped using a backslash. (Backslashes will appear as two backslashes: `\\`.)
+    - For example, if the SQL returns two columns (A and B) with the values (5 and Tuba) then the data sent to the agent will be: `A="5" B="Tuba"`
 
 ## Populating the Job Queue
 
