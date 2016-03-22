@@ -88,9 +88,12 @@ The scheduler sends data to the agent. The data comes from the jobqueue. There a
 
 * Any-host, one parameter. The data passed to the agent is the value stored in the jq_args column of the jobqueue table. The agent could be running on any host. The scheduler has no idea what the data is -- it just passes the raw data and assumes that the agent knows how to handle it.
 
-* Host-specific, Multiple-SQL Query. The scheduler starts the agent on a specific host. The jq_args field contains an SQL query that is executed by the scheduler. The resulting rows are sent to the agent, one at a time. Use this kind of request when the data can be easily distributed among multiple instances of the same agent. * If there are multiple rows and multiple agents, then the workload will be divided between the agents on an as-ready basis (if you're ready, then you get the next row). * The parameters are send in 'column="value"' pairs. All values are stored in quoted strings. If the value contains a quote, newline, or control characters, then it is escaped using a backslash. (Backslashes will appear as two backslashes: \\.) For example, if the SQL returns two columns (A and B) with the values (5 and Tuba) then the data sent to the agent will be:
+* Host-specific, Multiple-SQL Query. The scheduler starts the agent on a specific host. The `jq_args` field contains an SQL query that is executed by the scheduler. The resulting rows are sent to the agent, one at a time. Use this kind of request when the data can be easily distributed among multiple instances of the same agent.
 
-A="5" B="Tuba"
+* If there are multiple rows and multiple agents, then the workload will be divided between the agents on an as-ready basis (if you're ready, then you get the next row).
+
+* The parameters are send in `column="value"` pairs. All values are stored in quoted strings. If the value contains a quote, newline, or control characters, then it is escaped using a backslash. (Backslashes will appear as two backslashes: `\\`.)
+  - For example, if the SQL returns two columns (A and B) with the values (5 and Tuba) then the data sent to the agent will be: `A="5" B="Tuba"`
 
 ## Populating the Job Queue
 
@@ -100,13 +103,13 @@ How does the data or SQL get into the jobqueue? You will need to develop the dat
 
 At this point, we will assume that you have built the code that does the analysis. Now you need to make the agent able run from the scheduler.
 
-The scheduler will start the agent using a system() call. The agent, and all of its parameters are static and defined in the scheduler's configuration file. The scheduler will feed each agents one piece of data to process. After the data is processed, the agent may be fed another piece of data.
+The scheduler will start the agent using a `system()` call. The agent, and all of its parameters are static and defined in the scheduler's configuration file. The scheduler will feed each agents one piece of data to process. After the data is processed, the agent may be fed another piece of data.
 
-Because the scheduler may run multiple instances of the agent, the agent must ensure that multiple instances will not interfere. In addition, different instances may be started on different hosts. Used of common temp (or writable) files and common shared memory is strongly discouraged. If an agent needs a unique ID, consider using the environment variable $THREAD_UNIQUE. This is an ID set by the scheduler that is guaranteed to be unique among the running processes.
+Because the scheduler may run multiple instances of the agent, the agent must ensure that multiple instances will not interfere. In addition, different instances may be started on different hosts. Used of common temp (or writable) files and common shared memory is strongly discouraged. If an agent needs a unique ID, consider using the environment variable `$THREAD_UNIQUE`. This is an ID set by the scheduler that is guaranteed to be unique among the running processes.
 
-* $THREAD_UNIQUE is a unique value among the current running processes.
+* `$THREAD_UNIQUE` is a unique value among the current running processes.
 
-* $THREAD_UNIQUE may have been used by a previous running process, so agents should remove any temp files before using them. (There is no guarantee that the previous agent assigned to the ID cleaned up before it exited.)
+* `$THREAD_UNIQUE` may have been used by a previous running process, so agents should remove any temp files before using them. (There is no guarantee that the previous agent assigned to the ID cleaned up before it exited.)
 
 ### When to Exit
 
@@ -132,7 +135,7 @@ All communication happens over the agent's stdin and stdout streams. The flow is
 
 * The agent does any required initialization and gets ready to receive data.
 
-* When the agent is ready, it writes "OK\n" to stdout. Then it waits for data on stdin.
+* When the agent is ready, it writes `"OK\n"` to stdout. Then it waits for data on stdin.
 
 * The scheduler will send data on stdin. There will be one line of data.
 
@@ -140,7 +143,7 @@ All communication happens over the agent's stdin and stdout streams. The flow is
 
 * After processing the data, the agent will reinitialize itself and get ready for the next piece of data to process.
 
-* When the agent is ready, it writes "OK\n" to stdout. Then it waits for data on stdin.
+* When the agent is ready, it writes `"OK\n"` to stdout. Then it waits for data on stdin.
 
 The entire communication is a series of OK - Data - OK - Data - OK strings. When there is no more data, stdin will close and a SIGINT will be sent.
 
@@ -152,7 +155,8 @@ There are a few special communication methods that can be used between the agent
 
 * **ECHO.** The echo command is followed by a string that will be displayed as-is by the scheduler to the scheduler's log file.
 
-* **DB:**. The DB: command is followed by an SQL command. The scheduler will run the command and return the results in the 'column="value"' format. There is one row per line. The last row will be followed by the word "OK\n". * This method has lots of limitations and should not be used for anything beyond debugging fast, short SQL queries (under 64 characters). If you need to use the database, then use the dbapi or Postgres functions.
+* **DB:**. The DB: command is followed by an SQL command. The scheduler will run the command and return the results in the 'column="value"' format. There is one row per line. The last row will be followed by the word `"OK\n"`.
+  * This method has lots of limitations and should not be used for anything beyond debugging fast, short SQL queries (under 64 characters). If you need to use the database, then use the dbapi or Postgres functions.
 
 * **Anything else.** Any other output to stdout is treated as a debug message and logged by the scheduler. If the agent detects any type of unrecoverable execution or processing error, then it should write useful information to stdout before exiting. The information should describe the problem detected, cause of the problem, and any thing else needed to recreate and repair the problem.
 
@@ -180,41 +184,50 @@ The message is a string that describes what happened and (optional) possible res
 
 Example messages:
 
-FATAL ufile(1111) Unable to allocate required memory for analysis. ERROR pfile(1234) Wget returned a zero-length file from the URL http://bad.url Please recheck and resubmit. WARNING pfile(5557) RPM file missing meta data. LOG ufile(9876) wget: SELECT returned no rows: 'SELECT * FROM blah where pfile_fk = 1234;' client.c:512
+````
+FATAL ufile(1111) Unable to allocate required memory for analysis.
+ERROR pfile(1234) Wget returned a zero-length file from the URL http://bad.url Please recheck and resubmit.
+WARNING pfile(5557) RPM file missing meta data.
+LOG ufile(9876) wget: SELECT returned no rows: 'SELECT * FROM blah where pfile_fk = 1234;' client.c:512
+```
 
 ## Quick and Dirty Agents
 
-If you just want to write a quick and dirty agent, then consider using the Engine-Shell program. This is a wrapper around system(). It takes a command-line parameter of the program to run, and handles all of the OK communications.
+If you just want to write a quick and dirty agent, then consider using the Engine-Shell program. This is a wrapper around `system()`. It takes a command-line parameter of the program to run, and handles all of the OK communications.
 
-* Each time data is received, engine-shell saves the data in environment variables. For example 'A="cow"' becomes $Arg_A="cow".
+* Each time data is received, engine-shell saves the data in environment variables. For example `A="cow"` becomes `$Arg_A="cow"`.
 
-* After setting the environment, system() is called to run the program.
+* After setting the environment, `system()` is called to run the program.
 
-* When the system() call returns, engine-shell sends the next "OK" to the scheduler.
+* When the `system()` call returns, engine-shell sends the next "OK" to the scheduler.
 
-Engine-Shell can replace macros in the system() string with variables.
+Engine-Shell can replace macros in the `system()` string with variables.
 
-* %{%} = percent sign
+* `%{%}` = percent sign
 
-* %{P} = PID of the spawner!
+* `%{P}` = PID of the spawner!
 
-* %{PP} = PPID of the spawner! (This is the pid of the scheduler or SSH.)
+* `%{PP}` = PPID of the spawner! (This is the pid of the scheduler or SSH.)
 
-* %{A} = Agent name assigned to the spawner (e.g., "license" or "unpack")
+* `%{A}` = Agent name assigned to the spawner (e.g., "license" or "unpack")
 
-* %{U} = Agent-unique string assigned by the scheduler.
+* `%{U}` = Agent-unique string assigned by the scheduler.
 
-* %{*} = data from the scheduler as sent to the spawner.
+* `%{*}` = data from the scheduler as sent to the spawner.
 
-* %{#n} = if the argument is a number (${1}, ${5}, etc.) then replace with this argument number from the scheduler. NOTE: This does not take spaces or quoting into account! Examples:
+* `%{#n}` = if the argument is a number (`${1}`, `${5}`, etc.) then replace with this argument number from the scheduler. NOTE: This does not take spaces or quoting into account! Examples:
 
+```
 abc def = 2 args :: first arg is %{1}, second is %{2} a "b c" d = 4 args
+```
 
-If you forget the "%{" or "}", or the middle part is unknown, then it is treated like regular characters.
+If you forget the `"%{"` or `"}"`, or the middle part is unknown, then it is treated like regular characters.
 
 An example entry in the scheduler's configuration file:
 
+```
 agent=unpack host=fawkes | /usr/bin/ssh fawkes.rags "/usr/local/bin/engine-shell \ unpack 'ununpack -d /home/repository/ununpack/%{U} -qRCQx'"
+```
 
 ## Using SSH for Remote Access
 
