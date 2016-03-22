@@ -1,6 +1,6 @@
 This document covers how to create, configure, and install an agent for use with the scheduler, DB, and UI.
 
-Tip: Look at the Engine-Shell code in the SVN tree as an example.
+Tip: Look at the demomod, readmeoss and regexscan as an examples.
 
 ## Purpose
 
@@ -110,7 +110,7 @@ Because the scheduler may run multiple instances of the agent, the agent must en
 
 ### When to Exit
 
-Agents do not exit when the finish processing data! This is intentional: processes have a high cost for starting up, and may be called millions of times (resulting in a cumulative hours or days of startup time).
+Agents do not exit when they finish processing data! This is intentional: processes have a high cost for starting up, and may be called millions of times (resulting in a cumulative hours or days of startup time).
 
 Agents should only exit under a limited number of circumstances:
 
