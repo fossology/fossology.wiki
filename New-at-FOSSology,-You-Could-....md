@@ -22,16 +22,6 @@ So Fossology is a software project, mainly carried out by people at HP. But it i
 * check the project web site: http://www.fossology.org/projects/fossology
 * play with the online deployed test version of fossology: https://fossology.ist.unomaha.edu/
 
-#### FossologyNG ####
-
-FossologyNG is the effort at Siemens in order to enhance Fossology for the Siemens-internal needs. It takes the community version of Fossology and develops further features based on that. In order to start with the project, you could get a start with the infrastructure:
-
-* Check out the software and try to build it. See the documentation of teh SVN at: https://emlin.mchp.siemens.de/trac/FOSSologyNG/wiki/SVN-Organisation
-* See how you can easily deploy FossologyNG in aVM on your computer using VirtualBox and Vagrant:
- * Getting started with Vargrant: http://docs.vagrantup.com/v2/getting-started/
- * See the brief and quick description of starting a Vagrant-based VM: [wiki:Vagrant-QD] 
- * Check the details of the Vagrant items available for FossologyNG: [wiki:Testing]
-
 #### Testing Testing Testing ####
 
 For development, etesting extremely important. every developer should be familier with the Fossology built in tests. In oder to get started with that you could:
