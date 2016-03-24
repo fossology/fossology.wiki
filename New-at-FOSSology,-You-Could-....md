@@ -24,7 +24,7 @@ So Fossology is a software project, a community software project having also sev
 
 #### Testing Testing Testing ####
 
-For development, etesting extremely important. Every developer should be familier with the Fossology built in tests. In oder to get started with that you could:
+For development, testing extremely important. Every developer should be familiar with the Fossology built in tests. In oder to get started with that you could:
 
 * read the basics about Fossology testing: http://www.fossology.org/projects/fossology/wiki/Testing_Basics
 * read the testing infrstructure of the communicty Fossology project: http://www.fossology.org/projects/fossology/wiki/Testing_FOSSology
