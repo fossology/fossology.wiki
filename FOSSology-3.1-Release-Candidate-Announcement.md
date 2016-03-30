@@ -1,0 +1,110 @@
+## New Features in FOSSology 3.1
+
+The FOSSology development team is _preparing_ to announce the **FOSSology 3.1** release.  This is a good new new release for the project and we have also, again, nice features. 
+
+#### Larger Features
+
+* DEP5 / debian-copyright file generation
+* Adding tag-value format for the SPDX2 generation 
+* More efficient UI for bulk scan with multiple licenses at the same time
+
+#### Smaller Features
+
+* feature(CONTRIBUTING.md): create initial CONTRIBUTING.md to support github feature
+* feature(database) add reindexing option to maintenance agent, as turned out necessary
+* feature(database) add some indexes and clusters to database 
+* feature(infrastructure) add coverage coverage, adding badge to README.md
+* feature(license-list): improve UI for allowing more agents 
+* feature(spdx-tools): install spdx-tools script for vagrant and travis 
+* feature(ui): add security check to `user-edit.php` 
+* feature(ui): allow users to move and copy their uploads 
+* feature(vagrant): increase upload size seting
+* feature(vagrant): support proxy from host_ip:3128 
+
+#### Refactorings
+
+* refactor(ui) Rewrite upload pages 
+* refactor(ui) Rewrite/refactor delagent and fix #273 
+* refactor(ui): escape strings which become HTML or SQL 
+
+#### Corrections to the Database, Deployment, Tests and Framework
+
+* fix(infrastructure) agent_desc not being initialized in install 
+* fix(infrastrcuture) add to vagrant support for ninka 
+* fix(infrastructure) Added DTD to index file to prevent phpunit test case failure 
+* fix(infrastructure) chore: add fo_chmod and fo_folder to .gitignore 
+* fix(infrastructure) emoved SVN_REV from files and replaced Commit with commit_hash #331 
+* fix(infrastructure) error which emerges in PHP <= 5.4 
+* fix(infrastructure) improved protocol inference #580
+* fix(infrastructure) Missing newline in fossupload_status utility 
+* fix(infrastructure) Missing newlines in fo_chmod error messages 
+* fix(infrastructure) reading of .fossology.rc for not parsing values 
+* fix(infrastructure) remove duplicate test and fix #579 
+* fix(infrastructure) SVN_REV and added branch name in version file #331 
+* fix(infrastructure) Write correct version of DB-scheme to DB 
+
+## How to Install 3.1
+
+Well, very briefly, it is as compatible as FOSology 3.0, so it can be installed the same way:
+
+
+
+Please refer to the github release page for the files available:
+
+https://github.com/fossology/fossology/releases/tag/3.0.0
+
+Unfortunately, the package building infrastructure is moving currently and we do not seem to be stable on the package generation right now.
+
+Fossology uses PHP and Postgresql. Depending on your systems capabilities, you might want to adjust PHP memory settings and Postgresql deployment settings. Please have a look at:
+
+http://www.fossology.org/projects/fossology/wiki/SysConfig
+
+## How to Upgrade to 3.1 from 2.5/2.6
+
+Please see the release notes of the previous version.
+
+
+## Known Issues
+
+This release provides 61 tested, peer-reviewed, discussed and then merged pull requests from the last release on 5th of November. So there has been a strong focus on throughput. And currently we are reviewing the issues listing, if some can be closed. 
+
+Besides, bugs are documented here so you don't need to spend time reporting these bugs again.
+
+An overview about current bugs can be seen at: https://github.com/fossology/fossology/issues?q=is%3Aopen+is%3Aissue+label%3Abug
+
+As a general issue, the package building infrastructure is not present at the current time. Therefore, installations from source is the preferred option for those distributions where the package is not ready yet. We will write to the mailing lists when we are done with that.
+
+### New Install
+
+* We are transitioning to a new build system, so prebuilt images are still being created.
+* Did we mention that PHP and Postgresql likely requires adjustments? Please have a look at http://www.fossology.org/projects/fossology/wiki/SysConfig
+
+### Upgrade 
+* none known at this time
+
+### Scanners
+* none known at this time
+
+### User Interface
+* Developers use Firefox and Chrome, sometimes Safari. Maybe, with other browsers, there could be UI issues. 
+
+## More information
+
+### Participate in FOSSology
+
+If you are a developer and want to submit code, start by discussing what you want to do on our developer mailing list fossology-devel@fossology.org.  Developer documentation can be found at 
+
+  https://github.com/fossology/fossology/wiki
+
+### Reporting bugs
+
+Your comments, bug reports, patches and suggestions will help fix bugs and improve the quality of future releases. Please report bugs using the issue tracker of the project:
+
+  https://github.com/fossology/fossology/issues
+
+### More about FOSSology
+
+You can find out more about FOSSology on the [[www.fossology.org|FOSSology website]] and [[https://github.com/fossology/fossology/wiki|FOSSology wiki]].
+
+To sign up for future FOSSology release announcements, please subscribe to FOSSology's general list at:
+http://lists.fossology.org/mailman/listinfo/fossology
