@@ -31,7 +31,7 @@ A release candidate is a version where no more issues are solved for, but the ve
 * feature(vagrant): increase upload size seting
 * feature(vagrant): support proxy from host_ip:3128 
 
-#### Correction on on the (PHP) UI
+#### Corrections on the (PHP) UI
 
 * fix(ui) fix ui-view error reporting [#615] 
 * fix(ui) fo_copyright_list - bad error checking, - bad error message #277 and #276 
