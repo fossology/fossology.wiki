@@ -86,15 +86,22 @@ A release candidate is a version where no more issues are solved for, but the ve
 * fix(travis): `apt-get install -qq ...` times out 
 * fix(travis): use debian perl instead of cpan 
 
-## How to Install 3.1
+## How to Install 3.1 Release-Candidate?
 
-Well, very briefly, it is as compatible as FOSology 3.0, so it can be installed the same way:
+Basically, at the current time, you would have three options:
 
+* Use the Ubntu-14-04 LTS packages from he release page
+* Checkout and do a make/make install, see how it works for 2.6: 
+http://www.fossology.org/projects/fossology/wiki/Install_2_6
+* Checkout and use the vagrant script (based on a ubuntu 14-04 server image): ```vagrant up``` bascially.
 
+This release is as compatible as FOSSology 3.0, so it can be installed the same way, see the prvious release notes:
+
+https://github.com/fossology/fossology/wiki/FOSSology-3.0-Release-Announcement
 
 Please refer to the github release page for the files available:
 
-https://github.com/fossology/fossology/releases/tag/3.0.0
+https://github.com/fossology/fossology/releases/tag/3.1.0rc1 (not yet)
 
 Unfortunately, the package building infrastructure is moving currently and we do not seem to be stable on the package generation right now.
 
@@ -104,7 +111,9 @@ http://www.fossology.org/projects/fossology/wiki/SysConfig
 
 ## How to Upgrade to 3.1 from 2.5/2.6
 
-Please see the release notes of the previous version.
+Please see the release notes of the previous version:
+
+https://github.com/fossology/fossology/wiki/FOSSology-3.0-Release-Announcement
 
 ## Known Issues
 
