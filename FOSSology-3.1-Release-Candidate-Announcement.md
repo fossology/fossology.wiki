@@ -1,12 +1,12 @@
 ## New Features in FOSSology 3.1
 
-The FOSSology development team is _preparing_ to announce the **FOSSology 3.1** release.  This is an important release, because it contains very valuable refactorings of the UI besides a huge numbers of corrections. And we have also, again, nice features. 
+The FOSSology development team is _preparing_ to announce the **FOSSology 3.1** release.  This is an important release, because it contains very valuable refactoring of the UI besides a huge numbers of corrections. And we have also, again, nice features. 
 
 ### What is a Release candidate?
 
-A release candidate is a version where no more issues are solved for, but the version is tested according to th test plan. You can feedback your issues with this release. The goal is to create a version that does not contains any blocking points.
+A release candidate is a version where no more issues are solved for, but the version is tested according to the test plan. You can feedback your issues with this release. The goal is to create a version that does not contain any blocking points.
 
-#### Refactorings
+#### Refactoring
 
 * refactor(ui) Rewrite upload pages 
 * refactor(ui) Rewrite/refactor delagent and fix #273 
@@ -28,17 +28,17 @@ A release candidate is a version where no more issues are solved for, but the ve
 * feature(spdx-tools): install spdx-tools script for vagrant and travis 
 * feature(ui): add security check to `user-edit.php` 
 * feature(ui): allow users to move and copy their uploads 
-* feature(vagrant): increase upload size seting
+* feature(vagrant): increase upload size setting
 * feature(vagrant): support proxy from host_ip:3128 
 
 #### Corrections on the (PHP) UI
 
 * fix(ui) fix ui-view error reporting [#615] 
 * fix(ui) fo_copyright_list - bad error checking, - bad error message #277 and #276 
-* fix(ui) handiled exception in common-auth.php for incorrect usernam… 
-* fix(ui) markdecisions as irrelevant from file tree [edit] option for uploads 
+* fix(ui) handled exception in common-auth.php for incorrect username 
+* fix(ui) mark decisions as irrelevant from file tree [edit] option for uploads 
 * fix(ui) password handling for adding users improved
-* fix(ui): #635: add parameter to urls for showjobs 
+* fix(ui): #635: add parameter to URLs for showjobs 
 * fix(ui): only admin should be able to create groups 
 * fix(ui): repair error, which emerges in PHP <= 5.4 
 * fix(ui): repair issue mentioned in #660 
@@ -52,7 +52,7 @@ A release candidate is a version where no more issues are solved for, but the ve
 * fix(composer): replace hash with correct one 
 * fix(copyright) fixing listing of copyrights at Readme export 
 * fix(copyright): increase maximum length of TLD's 
-* fix(copyrights) emoved extra where condition which leads to miss copyright statemen… 
+* fix(copyrights) removed extra where condition which leads to miss copyright statements
 * fix(dashboard): missing $this-> in method call 
 * fix(delagent) any user who is not the owner can delete any folder via /delagent -F 
 * fix(delagent): delagent error message wording 
@@ -61,7 +61,7 @@ A release candidate is a version where no more issues are solved for, but the ve
 * fix(nomos) Remove extra spaces from the end of usage messages 
 * fix(reuse) Corrected lrb_ori to lrb_origin in bulkreuser 
 * fix(security) SQL injection vulnerability in read_permission 
-* fix(showjobs) correct view  for `&upload=-1` in the url 
+* fix(showjobs) correct view  for `&upload=-1` in the URL
 * fix(spdx2) Remove control characters from SPDX output #591
 * fix(spdx2): fix several bugs in DEP5 and SPDX2 reports 
 * fix(ununpack): remove extraneous parentheses 
@@ -86,16 +86,24 @@ A release candidate is a version where no more issues are solved for, but the ve
 * fix(travis): `apt-get install -qq ...` times out 
 * fix(travis): use debian perl instead of cpan 
 
+## Closed Issues for this Release
+
+In order to see the issues that were closed so far for this release candidate, please refer to the github page:
+
+https://github.com/fossology/fossology/issues?q=milestone%3A3.1.0+sort%3Acreated-asc+is%3Aclosed
+
+Please note that you will find some of the issues open for 3.1.0 milestone - the goal of the release candidate is testing and wrapping things up, and as such the issue space for 3.1.0 will be cleaned up soon.
+
 ## How to Install 3.1 Release-Candidate?
 
-Basically, at the current time, you would have three options:
+You have three options:
 
-* Use the Ubntu-14-04 LTS packages from he release page
+* Use the Ubntu-14-04 LTS packages from the release page
 * Checkout and do a make/make install, see how it works for 2.6: 
 http://www.fossology.org/projects/fossology/wiki/Install_2_6
-* Checkout and use the vagrant script (based on a ubuntu 14-04 server image): ```vagrant up``` bascially.
+* Checkout and use the vagrant script (based on a ubuntu 14-04 server image): ```vagrant up``` basically.
 
-This release is as compatible as FOSSology 3.0, so it can be installed the same way, see the prvious release notes:
+This release is as compatible as FOSSology 3.0, so it can be installed the same way, see the previous release notes:
 
 https://github.com/fossology/fossology/wiki/FOSSology-3.0-Release-Announcement
 
@@ -127,8 +135,8 @@ As a general issue, the package building infrastructure is not present at the cu
 
 ### New Install
 
-* We are transitioning to a new build system, so prebuilt images are still being created.
-* Did we mention that PHP and Postgresql likely requires adjustments? Please have a look at http://www.fossology.org/projects/fossology/wiki/SysConfig
+* We are transitioning to a new build system, so pre-built images are still being created.
+* Did we mention that PHP and Postgresql likely require adjustments? Please have a look at http://www.fossology.org/projects/fossology/wiki/SysConfig
 
 ### Upgrade 
 * none known at this time
