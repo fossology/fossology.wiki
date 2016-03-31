@@ -8,9 +8,9 @@ A release candidate is a version where no more issues are solved for, but the ve
 
 #### Refactoring
 
-* refactor(ui) Rewrite upload pages 
-* refactor(ui) Rewrite/refactor delagent and fix #273 
-* refactor(ui): escape strings which become HTML or SQL 
+* refactor(ui) rewrite upload pages 
+* refactor(ui) rewrite/refactor delagent and fix #273 
+* refactor(ui) escape strings which become HTML or SQL 
 
 #### Larger Features
 
@@ -20,16 +20,16 @@ A release candidate is a version where no more issues are solved for, but the ve
 
 #### Smaller Features
 
-* feature(CONTRIBUTING.md): create initial CONTRIBUTING.md to support github feature
+* feature(CONTRIBUTING.md) create initial CONTRIBUTING.md to support github feature
 * feature(database) add reindexing option to maintenance agent, as turned out necessary
 * feature(database) add some indexes and clusters to database 
 * feature(infrastructure) add coverage coverage, adding badge to README.md
-* feature(license-list): improve UI for allowing more agents 
-* feature(spdx-tools): install spdx-tools script for vagrant and travis 
-* feature(ui): add security check to `user-edit.php` 
-* feature(ui): allow users to move and copy their uploads 
-* feature(vagrant): increase upload size setting
-* feature(vagrant): support proxy from host_ip:3128 
+* feature(license-list) improve UI for allowing more agents 
+* feature(spdx-tools) install spdx-tools script for vagrant and travis 
+* feature(ui) add security check to `user-edit.php` 
+* feature(ui) allow users to move and copy their uploads 
+* feature(vagrant) increase upload size setting
+* feature(vagrant) support proxy from host_ip:3128 
 
 #### Corrections on the (PHP) UI
 
@@ -38,24 +38,24 @@ A release candidate is a version where no more issues are solved for, but the ve
 * fix(ui) handled exception in common-auth.php for incorrect username 
 * fix(ui) mark decisions as irrelevant from file tree [edit] option for uploads 
 * fix(ui) password handling for adding users improved
-* fix(ui): #635: add parameter to URLs for showjobs 
-* fix(ui): only admin should be able to create groups 
-* fix(ui): repair error, which emerges in PHP <= 5.4 
-* fix(ui): repair issue mentioned in #660 
-* fix(ui): repair prepared statement in `admin-license-file.php` 
-* fix(ui-download): add $filenameFallback solve #589 
+* fix(ui) #635: add parameter to URLs for showjobs 
+* fix(ui) only admin should be able to create groups 
+* fix(ui) repair error, which emerges in PHP <= 5.4 
+* fix(ui) repair issue mentioned in #660 
+* fix(ui) repair prepared statement in `admin-license-file.php` 
+* fix(ui-download) add $filenameFallback solve #589 
 
 #### Corrections on the Application Functionality
 
 * fix(agents) fossupload_status print usage on error or --help 
 * fix(agents) repair the calls of `heartbeat` #560
-* fix(composer): replace hash with correct one 
+* fix(composer) replace hash with correct one 
 * fix(copyright) fixing listing of copyrights at Readme export 
-* fix(copyright): increase maximum length of TLD's 
+* fix(copyright) increase maximum length of TLD's 
 * fix(copyrights) removed extra where condition which leads to miss copyright statements
-* fix(dashboard): missing $this-> in method call 
+* fix(dashboard) missing $this-> in method call 
 * fix(delagent) any user who is not the owner can delete any folder via /delagent -F 
-* fix(delagent): delagent error message wording 
+* fix(delagent) delagent error message wording 
 * fix(monk) fix one shot functionality
 * fix(nomos) #340 correct path output on command line use
 * fix(nomos) Remove extra spaces from the end of usage messages 
@@ -63,17 +63,17 @@ A release candidate is a version where no more issues are solved for, but the ve
 * fix(security) SQL injection vulnerability in read_permission 
 * fix(showjobs) correct view  for `&upload=-1` in the URL
 * fix(spdx2) Remove control characters from SPDX output #591
-* fix(spdx2): fix several bugs in DEP5 and SPDX2 reports 
-* fix(ununpack): remove extraneous parentheses 
-* fix(wget_agent): fix issue #298 
-* fix(wget_agent): fix issue #298 
+* fix(spdx2) fix several bugs in DEP5 and SPDX2 reports 
+* fix(ununpack) remove extraneous parentheses 
+* fix(wget_agent) fix issue #298 
+* fix(wget_agent) fix issue #298 
 
 #### Corrections to the Database, Deployment, Tests and Framework
 
 * fix(infrastructure) agent_desc not being initialized in install 
 * fix(infrastrcuture) add to vagrant support for ninka 
 * fix(infrastructure) Added DTD to index file to prevent phpunit test case failure 
-* fix(infrastructure) chore: add fo_chmod and fo_folder to .gitignore 
+* fix(infrastructure) add fo_chmod and fo_folder to .gitignore 
 * fix(infrastructure) emoved SVN_REV from files and replaced Commit with commit_hash #331 
 * fix(infrastructure) error which emerges in PHP <= 5.4 
 * fix(infrastructure) improved protocol inference #580
@@ -83,8 +83,8 @@ A release candidate is a version where no more issues are solved for, but the ve
 * fix(infrastructure) remove duplicate test and fix #579 
 * fix(infrastructure) SVN_REV and added branch name in version file #331 
 * fix(infrastructure) Write correct version of DB-scheme to DB 
-* fix(travis): `apt-get install -qq ...` times out 
-* fix(travis): use debian perl instead of cpan 
+* fix(travis) `apt-get install -qq ...` times out 
+* fix(travis) use debian perl instead of cpan 
 
 ## Closed Issues for this Release
 
