@@ -14,6 +14,7 @@ A release candidate is a version where no more issues are solved for, but the ve
 
 #### Larger Features
 
+* New Dockerfile also used for Docker Hub, including composed containers with separate DB server
 * DEP5 / debian-copyright file generation
 * Adding tag-value format for the SPDX2 generation 
 * More efficient UI for bulk scan with multiple licenses at the same time
@@ -44,6 +45,9 @@ A release candidate is a version where no more issues are solved for, but the ve
 * fix(ui) repair issue mentioned in #660 
 * fix(ui) repair prepared statement in `admin-license-file.php` 
 * fix(ui-download) add $filenameFallback solve #589 
+* fix(ui) added branch name and separated version
+* fix(license-browser) menu order with ECC and other corrected
+* fix(upload-browser) visibility issues with selection of "entire folder"
 
 #### Corrections on the Application Functionality
 
