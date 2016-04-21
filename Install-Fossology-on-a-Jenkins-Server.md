@@ -109,3 +109,44 @@ $ sudo cp bin/ninka /usr/bin
  * dpkg-checkbuilddeps: will bring unmet build dependencies: debhelper postgresql-server-dev-all
  * if there are missing dependecies then
  * `sudo apt-get install -f`
+
+
+## Trouble Shooting
+
+The composer is generally an element that requires special care when it comes to running the build integration. Assume that you are going to run the PHP tests in a Jenkins target, failing composer could look like the following:
+
+```
+...
++ make phpvendors
+make -C ./src phpvendors
+make[1]: Entering directory `/var/lib/jenkins/jobs/FossologyNG.30.test.php/workspace/fossologyng/src'
+composer install -q
+make[1]: *** [phpvendors] Error 2
+...
+```
+
+The you try to check if composer works with logging into the shell of the integration server and:
+
+```
+$ sudo composer update
+```
+Then the following error could show up:
+
+```
+Loading composer repositories with package information
+Updating dependencies (including require-dev)
+Your requirements could not be resolved to an installable set of packages.
+
+  Problem 1
+    - guzzle/guzzle v3.9.3 requires ext-curl * -> the requested PHP extension curl is missing from your system.
+...
+```
+
+Possible solution:
+
+```
+$ sudo apt-get install php5-curl
+...
+$ sudo composer update
+```
+
