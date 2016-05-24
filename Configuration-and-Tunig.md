@@ -108,7 +108,7 @@ values below are based on hypothetical system with *4GB* of RAM.
 
 #### Database authentication
 
-# Make sure /etc/postgresql/8.4/main/pg_hba.conf is configured
+1. Make sure /etc/postgresql/8.4/main/pg_hba.conf is configured
    correctly to allow your connection.  This file controls: which hosts
    are allowed to connect, how clients are authenticated, which
    PostgreSQL user names they can use, which databases they can access.
@@ -123,7 +123,8 @@ See http://www.postgresql.org/docs/current/static/client-authentication.html
    If you do need to edit it then restart postgresql so the changes take
    effect:
 <pre>/etc/init.d/postgresql-<version> restart</pre>
-#Once the database is defined, verify connection with
+
+2. Once the database is defined, verify connection with
 <pre>psql -d fossology -U fossy</pre>
 use the default password "fossy".  You should connect and see the following:
 <pre>
@@ -138,11 +139,13 @@ use the default password "fossy".  You should connect and see the following:
         fossology=>
 </pre>
       If so then you successfully connected. Type \q to quit.
-# If any steps fail, check the postgres log file for errors:
+3. If any steps fail, check the postgres log file for errors:
   /var/log/postgresql/postgresql-8.4-main.log
-# Change the default fossy password from "fossy" to something more secure.
+
+4. Change the default fossy password from "fossy" to something more secure.
 <pre>alter role 'fossy' with password 'newpassword'</pre>
-# Change Db.conf (in /usr/local/etc/fossology, or /etc/fossology) for the new password.
+
+5. Change Db.conf (in /usr/local/etc/fossology, or /etc/fossology) for the new password.
 
 #### Configuring PHP
 
