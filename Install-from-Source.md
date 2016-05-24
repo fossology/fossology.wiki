@@ -13,41 +13,39 @@ If you have any old FOSSology installs you want to remove from the system you ca
 If you have an existing install that you want to transition, be sure to
 back up your repository, database, and config files before proceeding.
 
-##### Install dependencies
+##### 1. Install dependencies
 
 <pre># utils/fo-installdeps</pre>
 **NOTE**:This program requires the lsb_release command. On Debian based systems this is probably in the lsb-release package, on Fedora/RedHat systems it is probably the redhat-lsb package.
 
-##### Build FOSSology
+##### 2. Build FOSSology
 
 <pre>$ make</pre>
 If you want to do a non-standard build, see the file fossology/HACKING
 
-##### Install FOSSology
+##### 3. Install FOSSology
 
 <pre># make install</pre>
 
-##### [[SysConfig|Configure and tune the system]]
+##### 4. [[Configure and tune the system|Configuration and Tunig]]
 
-##### Run the postinstall script
+##### 5. Run the postinstall script
 
 <pre># /usr/local/lib/fossology/fo-postinstall</pre>
 
-##### login to FOSSology with the default fossy/fossy user and
-password and:
+##### 6. Login to FOSSology with the default fossy/fossy user and password and:
  1. create yourself a user with administrative privileges
  1. change the default password for user fossy
 
-##### Test that things are installed correctly
+##### 7. Test that things are installed correctly
 
 <pre># /usr/local/etc/fossology/mods-enabled/scheduler/agent/fo_scheduler -t</pre>
 
-##### Start the fossology scheduler daemon
+##### 8. Start the fossology scheduler daemon
 
 <pre># /etc/init.d/fossology start</pre>
 
-You're done, point your web browser at the new install
-(http://yourhostname/repo/) and start using FOSSology!
+You're done, point your web browser at the new install (http://yourhostname/repo/) and start using FOSSology!
 
 #### Dependencies
 
@@ -99,7 +97,8 @@ and the /etc/group entry
 On a system with the useradd and groupadd commands (all LSB systems
 including Debian, Fedora, etc) you can create the above system user
 and group with the following commands as root:
-<pre>groupadd fossy
+<pre>
+groupadd fossy
 useradd -c FOSSology -d /srv/fossology -g fossy -s /bin/false fossy
 </pre>
 Alternatively, you can use the adduser command:
