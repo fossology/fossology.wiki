@@ -2,7 +2,7 @@
 
 This document is designed to help you get FOSSology configured and ready to use. Its intended audience is the system administrator who wants to quickly get a local FOSSology instance up and running from source, or a distribution developer looking to create packages.
 
-For other system administrator documentation, including where to download the source, see our [[Sysadmin_Documentation|System Administrator Documentation]]. 
+For other system administrator documentation, including where to download the source, see our [Sysadmin Documentation](http://www.fossology.org/projects/fossology/wiki/Sysadmin_Documentation). 
 
 (In examples, # is as root, $ is mortal) 
 
