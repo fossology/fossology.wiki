@@ -1,15 +1,15 @@
-# Source Install
+### Source Install
 
 This document is designed to help you get FOSSology configured and ready to use. Its intended audience is the system administrator who wants to quickly get a local FOSSology instance up and running from source, or a distribution developer looking to create packages.
 
 For other system administrator documentation, including where to download the source, see our [[Sysadmin_Documentation|System Administrator Documentation]].  
 
-## Short Installation Instructions
+#### Short Installation Instructions
 
 (In examples, # is as root, $ is mortal)
 If you have any old FOSSology installs you want to remove from the system you can run the fo-cleanold script
 <pre>
-  # utils/fo-cleanold
+`  # utils/fo-cleanold`
 </pre>
 If you have an existing install that you want to transition, be sure to
 back up your repository, database, and config files before proceeding.
