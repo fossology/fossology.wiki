@@ -2,42 +2,54 @@
 
 This document is designed to help you get FOSSology configured and ready to use. Its intended audience is the system administrator who wants to quickly get a local FOSSology instance up and running from source, or a distribution developer looking to create packages.
 
-For other system administrator documentation, including where to download the source, see our [[Sysadmin_Documentation|System Administrator Documentation]].  
+For other system administrator documentation, including where to download the source, see our [[Sysadmin_Documentation|System Administrator Documentation]]. 
+
+(In examples, # is as root, $ is mortal) 
 
 #### Short Installation Instructions
 
-(In examples, # is as root, $ is mortal)
 If you have any old FOSSology installs you want to remove from the system you can run the fo-cleanold script
-  # utils/fo-cleanold
-
+<pre># utils/fo-cleanold</pre>
 If you have an existing install that you want to transition, be sure to
 back up your repository, database, and config files before proceeding.
-# Install dependencies
-<pre>
-   # utils/fo-installdeps
-</pre>
-*NOTE*:This program requires the lsb_release command. On Debian based systems this is probably in the lsb-release package, on Fedora/RedHat systems it is probably the redhat-lsb package.
-# Build FOSSology
+
+##### Install dependencies
+
+<pre># utils/fo-installdeps</pre>
+**NOTE**:This program requires the lsb_release command. On Debian based systems this is probably in the lsb-release package, on Fedora/RedHat systems it is probably the redhat-lsb package.
+
+##### Build FOSSology
+
 <pre>$ make</pre>
 If you want to do a non-standard build, see the file fossology/HACKING
-# Install FOSSology
+
+##### Install FOSSology
+
 <pre># make install</pre>
-# [[SysConfig|Configure and tune the system]]
-# Run the postinstall script
+
+##### [[SysConfig|Configure and tune the system]]
+
+##### Run the postinstall script
+
 <pre># /usr/local/lib/fossology/fo-postinstall</pre>
-# login to FOSSology with the default fossy/fossy user and
+
+##### login to FOSSology with the default fossy/fossy user and
 password and:
-## create yourself a user with administrative privileges
-## change the default password for user fossy
-# Test that things are installed correctly
+ 1. create yourself a user with administrative privileges
+ 1. change the default password for user fossy
+
+##### Test that things are installed correctly
+
 <pre># /usr/local/etc/fossology/mods-enabled/scheduler/agent/fo_scheduler -t</pre>
-# Start the fossology scheduler daemon
+
+##### Start the fossology scheduler daemon
+
 <pre># /etc/init.d/fossology start</pre>
 
 You're done, point your web browser at the new install
 (http://yourhostname/repo/) and start using FOSSology!
 
-## Dependencies
+#### Dependencies
 
 We provide a script, fo-installdeps (see above), to install needed dependencies.  FOSSology uses lots of different existing tools and software and expects to find them installed on the system.
 
@@ -56,14 +68,15 @@ from your distro or some other location.
 
 The script, fo-installdeps itself will install the fossology core dependencies.  Then every module, like scheduler, www, nomos, pkgagent, etc., will install any specific dependencies that they require with a script called mod_deps.  For example, fossology/src/scheduler/mod_deps.
 
-## fo-postinstall 
+#### fo-postinstall 
 
 It is highly recommended that you run the fo-postinstall script. However,
 you may want to know the details of what the script is doing. This may be out
 of academic curiosity, or more likely because you may have to troubleshoot
 something gone wrong.
 
-* Setting up Users and Groups
+#### Setting up Users and Groups
+
 You are expected to already have a "postgres" user as part of the
 system postgresql install, and a "www-data" user as part of the
 apache2 install. Note that some versions of Apache (like the one
