@@ -8,9 +8,8 @@ For other system administrator documentation, including where to download the so
 
 (In examples, # is as root, $ is mortal)
 If you have any old FOSSology installs you want to remove from the system you can run the fo-cleanold script
-<pre>
-`  # utils/fo-cleanold`
-</pre>
+  # utils/fo-cleanold
+
 If you have an existing install that you want to transition, be sure to
 back up your repository, database, and config files before proceeding.
 # Install dependencies
