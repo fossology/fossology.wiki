@@ -5,6 +5,7 @@ There are many ways to contribute to FOSSology. If you are a developer and want 
 ### Develop
 
 * [[Download Source via Git]]
+* [[Install from Source]]
 * [[Documentation Generation]]
 * [[Reporting bugs]]
 * [[Definition of Done]]
