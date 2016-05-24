@@ -242,7 +242,7 @@ files that contain reasonable defaults (where possible). You need to review and 
 where needed.
 1. /usr/local/etc/fossology/fossology.conf (or /etc/fossology/fossology.conf)  
 This file contains FOSSology configuration information and contains enough comments to make it self describing. Previous to version 2.0, there were four separate config files (Depth.conf, RepPath.conf, Proxy.conf, Hosts.conf).
- For a single server install, you will probably only need to look at the http_proxy and the section under EMAILNOTIFY.  For a detailed description of the new scheduler and config file, please see  http://www.fossology.org/projects/fossology/wiki/Sched-20_
+ For a single server install, you will probably only need to look at the http_proxy and the section under EMAILNOTIFY.  For a detailed description of the new scheduler and config file, please see the [Scheduler Docs](http://www.fossology.org/projects/fossology/wiki/Scheduler_20)
 2. Individual module (agent) configuration files:
 With the introduction of FOSSology 2.0 and the new scheduler, each agent will come with its own configuration file.
 <pre>
@@ -261,4 +261,4 @@ Each configuration file provides the following information to the scheduler:
 *  max: the maximum number of instances of this agent running concurrently, -1 for no max.
 *  special: list of anything special about the agent.
 
-See the "Agent.conf's" section in the [[Sched-20 |scheduler docs for more info]].
+See the "Agent.conf's" section in the [Scheduler Docs](http://www.fossology.org/projects/fossology/wiki/Scheduler_20).
