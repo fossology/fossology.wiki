@@ -21,6 +21,7 @@ So FOSSology is a software project, a community software project having also sev
 * read the main paper about FOSSology, from its kind of lead developer: http://ifipwg213.org/system/files/p47-gobeille.pdf
 * check the project web site: http://www.fossology.org/projects/fossology
 * play with the online deployed test version of FOSSology: https://fossology.ist.unomaha.edu/
+* experiment with your own instance <https://github.com/fossology/fossology/wiki/FOSSology-Docker-testing-on-Ubuntu>
 
 #### Testing Testing Testing ####
 
