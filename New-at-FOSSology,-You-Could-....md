@@ -57,4 +57,4 @@ Then you implement the agent, but mind that there are some tasks involved with t
 
 #### You Could ####
 
-If you like coding you could check this: http://www.youtube.com/watch?v=U9Q4YE6b9dI -> http://en.wikipedia.org/wiki/Demo_%28computer_programming%29 Have Fun.
+If you like coding you could check this: http://www.youtube.com/watch?v=U9Q4YE6b9dI It is about 3D demo programming with a very limited amount of memory, more on this here: http://en.wikipedia.org/wiki/Demo_%28computer_programming%29 Have Fun.
