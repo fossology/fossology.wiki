@@ -12,6 +12,7 @@ There are many ways to contribute to FOSSology. If you are a developer and want 
 * [[Coding Style]]
 * [[Git basic commands]]
 * [Chris Beam's Intro on Git Comments](http://chris.beams.io/posts/git-commit/)
+* [[New-at-FOSSology,-You-Could-...]]
 
 ### Infrastructure
 
