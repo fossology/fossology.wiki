@@ -26,6 +26,10 @@ back up your repository, database, and config files before proceeding.
 <pre>$ make</pre>
 If you want to do a non-standard build, see the file fossology/HACKING
 
+On centos7 the fo-installdeps script does not (yet) install the development tools, including the c++ compiler which is needed for the copyright agent for example (most of the original agents are written in c and php, but the copyright agent for example is written in c++). Thus you might want to install the gnu c++ compiler tools
+
+<pre>sudo yum groupinstall 'Development Tools'</pre>
+
 ##### 3. Install FOSSology
 
 <pre># make install</pre>
