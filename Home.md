@@ -96,6 +96,7 @@ This documents the nuts and bolts of producing a FOSSology release.
 * [[Building FOSSology packages|Building Fossology using pbuilder]]
 * [[FOSSology Debian Package Process]]
 * [[Tag and Create packages for new release]]
+* [[Notepad Packages Building]]
 
 ### Notice
 
