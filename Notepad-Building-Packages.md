@@ -21,3 +21,12 @@ The packages for releasing FOSSology are build on a Jenkins server. For this ser
 The script `fo-installdeps-pb.sh` installs the dependencies on the machine. It is mainly docker and project builder for running containers with project builder in it on different Linux distros.
 
 The script `fo-dockerbuild-pb.sh` runs the docker infrastructure to run different Linux distros. Inside the container, project builder builds the packages.
+
+### Individual Packages Build Notepad
+
+| Distro        | Link          | Issue  |
+| ------------- |:-------------:| ------:|
+| centos7       | [[]]          | * error with PHP timezone setting unsafe: FOSSology is not up |
+|               | [[]]          | * need to disable SElinux with setenforce 0 |
+| ubuntu 14.04  | [[]]          | * fix for apache 2.4 works |
+| fedora 25     | [[]]          | * seems to run |
