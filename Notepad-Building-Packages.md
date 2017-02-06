@@ -24,7 +24,7 @@ The script `fo-dockerbuild-pb.sh` runs the docker infrastructure to run differen
 
 ### Individual Packages Build Notepad
 
-
+_(Note, Google Drive file downloads are previewing in browser, for download klick the download icon in the upper right)_
 
 | Distro        | Link          | Issue  |
 | ------------- |:-------------:| :-----|
