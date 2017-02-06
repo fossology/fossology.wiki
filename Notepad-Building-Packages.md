@@ -24,9 +24,10 @@ The script `fo-dockerbuild-pb.sh` runs the docker infrastructure to run differen
 
 ### Individual Packages Build Notepad
 
+
+
 | Distro        | Link          | Issue  |
-| ------------- |:-------------:| ------:|
-| centos7       | [[]]          | * error with PHP timezone setting unsafe: FOSSology is not up |
-|               | [[]]          | * need to disable SElinux with setenforce 0 |
-| ubuntu 14.04  | [[]]          | * fix for apache 2.4 works |
-| fedora 25     | [[]]          | * seems to run |
+| ------------- |:-------------:| :-----|
+| centos7       | [centos7-x86_64](https://drive.google.com/open?id=0B-KX3xvGmNDOTmpGOEhyLXlzUjg) | <ul><li>error with PHP timezone setting unsafe: FOSSology is not up</li><li>need to disable SElinux with setenforce 0</li></ul> |
+| ubuntu 14.04  | [[]]          | <ul><li>fix for apache 2.4 works, restesting necessary</li></ul> |
+| fedora 25     | [[]]          | <ul><li>seems to run, restesting necessary</li></ul> |
