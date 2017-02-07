@@ -30,7 +30,17 @@ On centos7 the fo-installdeps script does not (yet) install the development tool
 
 <pre># yum groupinstall 'Development Tools'</pre>
 
-##### 3. Install FOSSology
+##### 3. Install Composer and FOSSology
+
+Composer is a PHP package management tool which is not installable as package on some Linux distros, therefore we need to install it:
+
+<pre># make composer_download</pre>
+
+The reason for separating download and and install is to easily avoid downloading in some scripted cases, so then:
+
+<pre># make composer_install</pre>
+
+To install (finally) FOSSology
 
 <pre># make install</pre>
 
