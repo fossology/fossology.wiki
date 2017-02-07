@@ -62,7 +62,7 @@ To install (finally) FOSSology
 
 <pre># /etc/init.d/fossology start</pre>
 
-You're done, point your web browser at the new install (http://yourhostname/repo/) and start using FOSSology! If the browser returns a not found, pls check if the fossology apache httpd configuration is actually loaded by the apache httpd. The installation places the original file at `/usr/local/etc/fossology/conf/fsrc-install-apache-example.conf` from which a soft link is created during `# make install`.
+You're done, point your web browser at the new install (http://yourhostname/repo/) and start using FOSSology! If the browser returns a not found, pls check if the fossology apache httpd configuration is actually loaded by the apache httpd. The installation places the original file at `/usr/local/etc/fossology/conf/src-install-apache-example.conf` from which a soft link is created during `# make install`.
 
 #### Dependencies
 
