@@ -17,7 +17,7 @@ back up your repository, database, and config files before proceeding.
 
 <pre># utils/fo-installdeps</pre>
 
-**NOTE**:This program requires the lsb_release command. On Debian based systems this is probably in the lsb-release package, on Fedora/RedHat systems it is probably the redhat-lsb package. For example for centos7:
+**NOTE (OPTIONAL)**:This program requires the lsb_release command. On Debian based systems this is probably in the lsb-release package, on Fedora/RedHat systems it is probably the redhat-lsb package. For example for centos7:
 
 <pre># yum install redhat-lsb</pre>
 
