@@ -29,5 +29,5 @@ _(Note, Google Drive file downloads are previewing in browser, for download klic
 | Distro        | Link          | Issue  |
 | ------------- |:-------------:| :-----|
 | centos7       | [centos7-x86_64](https://drive.google.com/open?id=0B-KX3xvGmNDOTmpGOEhyLXlzUjg) | <ul><li>error with PHP timezone setting unsafe: FOSSology is not up</li><li>need to disable SElinux with setenforce 0</li></ul> |
-| ubuntu 14.04  | [[]]          | <ul><li>fix for apache 2.4 works, restesting necessary</li></ul> |
+| ubuntu 14.04  | [trusty64](https://drive.google.com/file/d/0B-KX3xvGmNDOUnZOTmppQVJWZDg/view?usp=sharing)          | <ul><li>no known issues.</li><li>no known issues.</li></ul> |
 | fedora 25     | [[]]          | <ul><li>seems to run, restesting necessary</li></ul> |
