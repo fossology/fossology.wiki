@@ -29,5 +29,5 @@ _(Note, Google Drive file downloads are previewing in browser, for download klic
 | Distro        | Link          | Issue  |
 | ------------- |:-------------:| :-----|
 | centos7       | [centos7-x86_64](https://drive.google.com/open?id=0B-KX3xvGmNDOTmpGOEhyLXlzUjg) | <ul><li>error with PHP timezone setting unsafe: FOSSology is not up</li><li>need to disable SElinux with setenforce 0</li></ul> |
-| ubuntu 14.04  | [trusty64](https://drive.google.com/file/d/0B-KX3xvGmNDOUnZOTmppQVJWZDg/view?usp=sharing)          | <ul><li>no known issues.</li><li>SHA256: `d42e32de49431360710d515ba8eaaa3aca35dbec6a388f8a5e7062dea4418848  fossology-3.1.0-rc2-latest-master.tar.gz`</li></ul> |
+| ubuntu 14.04  | [trusty64](https://drive.google.com/file/d/0B-KX3xvGmNDOUnZOTmppQVJWZDg/view?usp=sharing)          | <ul><li>no known issues.</li><li>SHA256: `d42e32de49431360710d515ba8eaaa3aca35dbec6a388f8a5e7062dea4418848`</li></ul> |
 | fedora 25     | [[]]          | <ul><li>seems to run, restesting necessary</li></ul> |
