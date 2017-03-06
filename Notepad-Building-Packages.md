@@ -30,5 +30,5 @@ _(Note, Google Drive file downloads are previewing in browser, for download klic
 | ------------- |:-------------:| :-----|
 | centos7       | [centos7-x86_64](https://drive.google.com/open?id=0B-KX3xvGmNDOTmpGOEhyLXlzUjg) | <ul><li>error with PHP timezone setting unsafe: FOSSology is not up</li><li>need to disable SElinux with `setenforce 0` at installation</li></ul> |
 | ubuntu 14.04  | [trusty64](https://drive.google.com/file/d/0B-KX3xvGmNDOUnZOTmppQVJWZDg/view?usp=sharing)          | <ul><li>no known issues.</li><li>SHA256 from michael.c.jaeger@siemens.com: `d42e32de49431360710d515ba8eaaa3aca35dbec6a388f8a5e7062dea4418848`</li></ul> |
-| Debian 8 Jessie 64-bit  | [jessie8](https://drive.google.com/file/d/0B-KX3xvGmNDOUnZOTmppQVJWZDg/view?usp=sharing)          | <ul><li>no known issues.</li><li>SHA256 from michael.c.jaeger@siemens.com: `8498f7ab3a450b71bb712a24d967e57581d603082cbe489452a6956804a185f7 `</li></ul> |
+| Debian 8 Jessie 64-bit  | [jessie8](https://drive.google.com/file/d/0B-KX3xvGmNDOdFZwc24tT2JwS1U/view?usp=sharing)          | <ul><li>no known issues.</li><li>SHA256 from michael.c.jaeger@siemens.com: `8498f7ab3a450b71bb712a24d967e57581d603082cbe489452a6956804a185f7 `</li></ul> |
 | fedora 25     | [[]]          | <ul><li>seems to run, restesting necessary</li></ul> |
