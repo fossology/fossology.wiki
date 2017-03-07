@@ -151,7 +151,7 @@ use the default password "fossy".  You should connect and see the following:
 
 If you're using the default PHP config, you can run this script to automatically adjust your php.ini to optimal settings for FOSSology.
 <pre>
-sudo fossology/install/scripts/php-conf-fix.sh
+sudo fossology/install/scripts/php-conf-fix.sh --overwrite
 </pre>
 
 If you changed your particular php.ini file you may need to adjust these values manually.
