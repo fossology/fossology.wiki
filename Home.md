@@ -81,9 +81,10 @@ Infrastructure for the application is comprised by the database, the Web server,
 
 If you just want to run the tests or learn about them see the Running FOSSology Tests area of the wiki.
 
-* [[FOSSology Test Automation]]
-* [[PhpUnit Test Coverage]]
-* [[Install Fossology on a Jenkins Server]]
+* [[FOSSology test automation]]
+* [[PhpUnit test coverage]]
+* [[Install Fossology on a Jenkins server]]
+* [[Ant build file example for test execution]]
 * [[Testing FOSSology]] _(to be migrated)_
 
 ### Releasing
