@@ -32,7 +32,7 @@ The FOSSology development team releases 3.1. After the second release candidate 
 * fix(www): correct ETA in all job view
 * fix(www): PHP warnings
 
-#### Improvements on Infrastructure, testing and Packaging
+#### Improvements on Infrastructure Testing
 
 * chore(changelog): rename CHANGES.md to CHANGELOG.md
 * chore(doc): update documentation, change releases link to Github
@@ -41,11 +41,12 @@ The FOSSology development team releases 3.1. After the second release candidate 
 * chore(gitignore): update gitignore
 * chore(make): Fix a typo
 * chore(make): Fix target name for stanalone nomos
-
 * chore(php): remove 5.3, set 5.6, add 7.0 to travis-ci
 * chore(setup): Set Postgres driver using variable reference
 * chore(testing): travis php7.1, phpunit5 for php56
 * chore(travis): remove gcc-4.4,clang-3.5, MAKETARGETS for gcc variants
+
+#### Improvements on Packaging
 
 * chore(packaging): first import of a pbconf tree
 * chore(packaging): Fix EPEL dependency
@@ -57,7 +58,7 @@ The FOSSology development team releases 3.1. After the second release candidate 
 
 Please refer to the github release page for the files available:
 
-https://github.com/fossology/fossology/releases/tag/3.0.0
+https://github.com/fossology/fossology/releases/tag/3.1.0
 
 Unfortunately, the package building infrastructure is moving currently and we do not seem to be stable on the package generation right now.
 
@@ -65,36 +66,46 @@ Fossology uses PHP and Postgresql. Depending on your systems capabilities, you m
 
 http://www.fossology.org/projects/fossology/wiki/SysConfig
 
-## How to Upgrade to 3.0 from 2.5/2.6
+## How to Upgrade to 3.1 from 2.5/2.6
 
-Successful migration from 2.5 / 2.6 was one of the topics we have put a lot of care for in the past weeks. From a source point of view, we have no doubts that it works. 
+Please upgrade from 2.5/2.6 and then try to update to 3.1: Successful migration from 2.5 / 2.6 was one of the topics we have put a lot of care for in the past weeks. From a source point of view, we have no doubts that it works. 
 
 Unfortunately, the package building infrastructure is moving currently. The works on the release were independent from the moving of the server and thus the release is ready, but the package building server is not. News regarding the new package build infrastructure will be on the mailing list.
 
 ## Known Issues
 
-As is to be expected, with any release, there are some significant known bugs that users may run into with this release. The ones we know about at this point (and some of the workarounds), are documented here so you don't need to spend time reporting these bugs again.
+As is to be expected, with any release, there are known bugs that users may run into with this release. The ones we know about at this point (and some of the workarounds), are documented here so you don't need to spend time reporting these bugs again.
 
 An overview about current bugs can be seen at: https://github.com/fossology/fossology/issues?q=is%3Aopen+is%3Aissue+label%3Abug
 
-As a general issue, the package building infrastructure is not present at the current time. Therefore, installations from source is the preferred option for those distributions where the package is not ready yet. We will write to the mailing lists when we are done with that.
+As a general issue, the package building infrastructure is not present at the current time. Therefore, installation from the following methods:
+
+* Provided Debian 8 packages: https://github.com/fossology/fossology/releases/tag/3.1.0
+* Using a vagrant script (such as the one provided in the project root structure)
+* Using the docker-based deployment
+* Install from source: https://github.com/fossology/fossology/wiki/Install-from-Source
 
 ### New Install
+
 * We are transitioning to a new build system, so prebuilt images are still being created.
 * Did we mention that PHP and Postgresql likely requires adjustments? Please have a look at http://www.fossology.org/projects/fossology/wiki/SysConfig
 
 ### Upgrade 
+
 * none known at this time
 
 ### Scanners
-* none known at this time
+
+* Some licenses have been added to Nomos, as such, old scanner findings could be updated.
 
 ### User Interface
+
 * Developers use Firefox and Chrome, sometimes Safari. Maybe, with other browsers, there could be UI issues. 
 
 ## More information
 
 ### Participate in FOSSology
+
 If you are a developer and want to submit code, start by discussing what you want to do on our developer mailing list fossology-devel@fossology.org.  Developer documentation can be found at 
 
   https://github.com/fossology/fossology/wiki
