@@ -20,6 +20,7 @@ Infrastructure for the application is comprised by the database, the Web server,
 
 * [[Global System Configuration Variables]]
 * [[File Locations]] and folder locations of the FOSSology server application.
+* [[File Install Locations in 1.4 and 2.X]] as an overview - migration information.
 * [[Repository]], where FOSSology stores uploads.
 
 ##### PHP  
