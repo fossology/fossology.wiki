@@ -1,4 +1,4 @@
-(this page is to prepare the release notes)
+_(this page is to prepare the release notes)_
 
 ## New Features in FOSSology 3.1
 
