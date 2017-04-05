@@ -6,7 +6,7 @@ The FOSSology development team releases 3.1. After the second release candidate 
 
 #### Smaller Features
 
-* feat(nomos: add and correct nomos licenses
+* feat(nomos): add and correct nomos licenses
 * feat(users): apply correct email validation
 * feat(spdx2): allow licenses to be spdx compatible and adapt the templates enhancement needs review
 
