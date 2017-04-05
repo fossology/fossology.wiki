@@ -32,7 +32,7 @@ The FOSSology development team releases 3.1. After the second release candidate 
 * fix(www): correct ETA in all job view
 * fix(www): PHP warnings
 
-#### Improvements on Infrastructure Testing
+#### Improvements on Infrastructure and Testing
 
 * chore(changelog): rename CHANGES.md to CHANGELOG.md
 * chore(doc): update documentation, change releases link to Github
