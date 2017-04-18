@@ -2,7 +2,7 @@ _(this page is to prepare the release notes)_
 
 ## New Features in FOSSology 3.1
 
-The FOSSology development team releases 3.1. After the second release candidate of 3.1, the majority of contributions are therefore in the correction ares (see "fix") and the cleanup of the files and infrastructure (see "chore"). Overall, the project has merged 33 pull requests between 3.1 release candidate 2 and this release.
+The FOSSology development community releases 3.1. After the second release candidate of 3.1, the majority of contributions are therefore in the correction ares (see "fix") and the cleanup of the files and infrastructure (see "chore"). Overall, the project has merged 33 pull requests between 3.1 release candidate 2 and this release.
 
 #### Smaller Features
 
