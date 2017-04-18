@@ -12,6 +12,7 @@ The FOSSology development community releases 3.1. After the second release candi
 
 #### Corrections
 
+* fix(spdx2): add files with no license found to generated output format
 * fix(ninka): ninka needs a new dependency
 * fix(docker): use a simpler Dockerfile for standalone build 
 * fix(browsefolder): added a check to see, if the folder is accessible
@@ -39,6 +40,7 @@ The FOSSology development community releases 3.1. After the second release candi
 
 #### Improvements on Infrastructure and Testing
 
+* chore(docs): updating readme and changelog, consolidation of license information 
 * chore(changelog): rename CHANGES.md to CHANGELOG.md
 * chore(doc): update documentation, change releases link to Github
 * chore(docker): docker usage information
