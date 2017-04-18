@@ -12,6 +12,8 @@ The FOSSology development team releases 3.1. After the second release candidate 
 
 #### Corrections
 
+* fix(ninka): ninka needs a new dependency
+* fix(docker): use a simpler Dockerfile for standalone build 
 * fix(browsefolder): added a check to see, if the folder is accessible
 * fix(copyright): invalid pointer to regex
 * fix(copyrightandeccview): added tooltip next to description
@@ -31,6 +33,9 @@ The FOSSology development team releases 3.1. After the second release candidate 
 * fix(user-creation): email needs to be unique and required
 * fix(www): correct ETA in all job view
 * fix(www): PHP warnings
+* fix(cleanup): remove HACKING, install_locations.xls, build.xml 
+* fix(spdx): typo in template and bump LicenseListVersion
+* fix(spdx): add files with no license found to generated output format
 
 #### Improvements on Infrastructure and Testing
 
