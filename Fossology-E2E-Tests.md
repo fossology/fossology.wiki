@@ -1,3 +1,15 @@
+
+
+## To run the tests inside the docker container
+
+1. Make sure, you're in the selenium folder 
+<pre> cd src/testing/selenium/ </pre>
+<br />
+
+2. Start the tests
+<pre>npm start</pre>
+<br />
+
 ## To run the tests locally
 
 1. Make sure you got at least nodejs version 6. The tests will not work otherwise! To check your nodejs version
@@ -21,7 +33,7 @@ selenium-standalone start
 
 4. Start the tests
 <pre>
-npm test
+FOSSOLOGY_ENV=`yourfossip` SELENIUM_ENV=`yourseleniumip` FOSS_TEST_FOLDER=/home/TestData/ npm test
 </pre>
 <br />
 
