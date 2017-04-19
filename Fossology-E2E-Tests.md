@@ -31,7 +31,7 @@ selenium-standalone start
 
 2. Start the tests
 <pre>
-FOSSOLOGY_ENV=`yourfossip` SELENIUM_ENV=`yourseleniumip` FOSS_TEST_FOLDER=/home/TestData/ npm test
+FOSSOLOGY_ENV=`yourfossip` SELENIUM_ENV=`yourseleniumip` FOSSOLOGY_TEST_FOLDER=/home/TestData/ npm test
 </pre>
 <br />
 
