@@ -1,17 +1,4 @@
-
-
-## To run the tests inside the docker container
-
-1. Make sure, you're in the selenium folder 
-<pre> cd src/testing/selenium/ </pre>
-<br />
-
-2. Start the tests
-<pre>npm start</pre>
-<br />
-
-## To run the tests locally
-
+## Requirements
 1. Make sure you got at least nodejs version 6. The tests will not work otherwise! To check your nodejs version
 <pre> node --version </pre>
 
@@ -19,7 +6,22 @@
 * <pre> sudo apt-get install nodejs-legacy </pre> 
 <br />
 
-2. Download the selenium chrome standalone npm package
+2. Make sure, you're in the selenium folder 
+<pre> cd src/testing/selenium/ </pre>
+<br />
+
+## To run the tests inside the docker container
+
+1. Start the tests
+<pre>npm start</pre>
+<br />
+
+2. This is gonna take a while for the container to build and selenium to download
+<br />
+
+## To run the tests locally
+
+1. Download the selenium chrome standalone npm package
 <pre>
 npm install selenium-standalone@latest -g
 selenium-standalone install
@@ -27,11 +29,7 @@ selenium-standalone start
 </pre>
 <br />
 
-3. Make sure, you're in the selenium folder 
-<pre> cd src/testing/selenium/ </pre>
-<br />
-
-4. Start the tests
+2. Start the tests
 <pre>
 FOSSOLOGY_ENV=`yourfossip` SELENIUM_ENV=`yourseleniumip` FOSS_TEST_FOLDER=/home/TestData/ npm test
 </pre>
