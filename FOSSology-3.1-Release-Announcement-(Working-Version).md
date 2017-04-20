@@ -2,7 +2,15 @@ _(this page is to prepare the release notes)_
 
 ## New Features in FOSSology 3.1
 
-The FOSSology development community releases 3.1. After the second release candidate of 3.1, the majority of contributions are therefore in the correction ares (see "fix") and the cleanup of the files and infrastructure (see "chore"). Overall, the project has merged 33 pull requests between 3.1 release candidate 2 and this release.
+The FOSSology development community is pleased to release 3.1. 
+ 
+Key features in FOSSology 3.1 are: 
+* User Interface improvements to make bulk scan more efficient when used with multiple licenses at the same time
+* New Dockerfile also used for Docker Hub, including composed containers with separate DB server
+* Support for SPDX 2.1 document formats(tag:value format now available as well as RDF)
+* Generation of Debian copyright file (aka DEP5). 
+
+After the second release candidate of 3.1, the majority of contributions are therefore in the correction ares (see "fix") and the cleanup of the files and infrastructure (see "chore"). Overall, the project has merged 33 pull requests between 3.1 release candidate 2 and this release.
 
 #### Smaller Features
 
