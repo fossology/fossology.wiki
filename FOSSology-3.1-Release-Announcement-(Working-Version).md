@@ -11,7 +11,7 @@ Key features in FOSSology 3.1 are:
 * Support for SPDX 2.1 document formats(tag:value format now available as well as RDF)
 * Generation of Debian copyright file (aka DEP5). 
 
-After the second release candidate of 3.1, the majority of contributions are therefore in the correction ares (see "fix") and the cleanup of the files and infrastructure (see "chore"). Overall, the community has merged 48 pull requests between 3.1 release candidate 2 and this release. Compared to release 3.0.0, 123 pull requests have been merged.
+After the second release candidate of 3.1, the majority of contributions are therefore in the correction ares (see "fix") and the cleanup of the files and infrastructure (see "chore"). Overall, the community has merged about 45 pull requests between 3.1 release candidate 2 and this release - see the listing below. Compared to release 3.0.0, about 123 pull requests have been merged. 
 
 #### Smaller Features
 
