@@ -16,6 +16,8 @@ There are many ways to contribute to FOSSology. If you are a developer and want 
 
 ## Using FOSSology
 
+* [[Obligations management]]
+
 ## Developer Documentation
 
 ### Infrastructure
