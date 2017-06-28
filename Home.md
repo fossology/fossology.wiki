@@ -1,8 +1,8 @@
-## FOSSology Developer Documentation
+## FOSSology Documentation
 
 There are many ways to contribute to FOSSology. If you are a developer and want to submit code, start by discussing what you want to do on our developer mailing list fossology-devel@fossology.org. Submit your patches there or as a pull request. Once we know you a little better and trust your patches, we will give you commit access. You must agree with our licensing choice. All code is under GPL-2.0. If you want your copyright to appear in the code, put it in your patch.
 
-### Develop
+## Contributing to FOSSology
 
 * [[Download Source via Git]]
 * [[Install from Source]]
@@ -13,6 +13,10 @@ There are many ways to contribute to FOSSology. If you are a developer and want 
 * [[Git basic commands]]
 * [Chris Beam's Intro on Git Comments](http://chris.beams.io/posts/git-commit/)
 * [[New-at-FOSSology,-You-Could-...]]
+
+## Using FOSSology
+
+## Developer Documentation
 
 ### Infrastructure
 
