@@ -18,6 +18,10 @@ There are many ways to contribute to FOSSology. If you are a developer and want 
 
 * [[Obligations management]]
 
+## Administration of FOSSology
+
+* Configuration of [[OpenID Connect]]
+
 ## Developer Documentation
 
 ### Infrastructure
