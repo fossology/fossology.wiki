@@ -1,6 +1,10 @@
 # To use Fossology with a OpenID provider
 
-## 1. Get the credentials from your OpenID Connect Identify Provider(e.g. Google, Gitlab, ..)
+Make sure, that you trust the OpenID Provider. In most cases it should be controlled by your authority, because otherwise users would be able to login with any already existing username in the Fossology database. 
+
+***
+
+## 1. Get the credentials from your OpenID Connect Identify Provider(e.g. Gitlab, ..)
 
 Example Gitlab:
 ![image](https://user-images.githubusercontent.com/6639323/27686561-8f4862d4-5cd3-11e7-9788-47c07f0b14ee.png)
