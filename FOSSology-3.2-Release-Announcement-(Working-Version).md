@@ -12,8 +12,8 @@ Key features in FOSSology 3.2 are:
 
 After the second release candidate of 3.2, the majority of contributions are therefore in the correction ares (see "fix") and the cleanup of the files and infrastructure (see "chore"). Some statistics:
 
-* Overall, the community has merged about XX pull requests between 3.2 release candidate 1 and this release
-* See from release 3.1, there Y pull requests merged.
+* Overall, the community has merged about XX pull requests between 3.2 release candidate 1 and this release.
+* From release 3.1, there 128 pull requests merged: 56 feature pull requests, 52 pull requests providing corrections, and 20 pull requests improving  infrastructure, documentation and testing.
 
 ### Release 3.2
 
