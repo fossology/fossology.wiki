@@ -19,46 +19,46 @@ After the second release candidate of 3.2, the majority of contributions are the
 
 #### Smaller Features
 
-* 99254a5 feat(unifiedreport): update phpword from v0.12.0 to v0.13.*
-* cc5d6e7 feat(obligations): improve checks while associating Licenses
-* 2aab236 feat(copyright-testcases): test for getallcopyrightentries for report
-* 7dd9ac9 feat(unifiedReport): add user findings of copyright and ecc from files with non-agent finding
-* f0f484f feat(treeView): add remove option for deletion of applied irrelevant decisions through file tree edit
-* ce78359 feat(schema): add new combined indexes to database tables copyright, author, ecc, clearing_decision, license_file, uploadtree_a
-* edaa1ad feat(unifiedreport): add upload history url to title table add groupname next to username correct warnings in obligation
-* 3e97a14 feat(ui): Color mapping for risk level in the ui.
-* 3d0c016 feat(report): report assessment summary checkbox selection
+* `99254a5` feat(unifiedreport): update phpword from v0.12.0 to v0.13.*
+* `cc5d6e7` feat(obligations): improve checks while associating Licenses
+* `2aab236` feat(copyright-testcases): test for getallcopyrightentries for report
+* `7dd9ac9` feat(unifiedReport): add user findings of copyright and ecc from files with non-agent finding
+* `f0f484f` feat(treeView): add remove option for deletion of applied irrelevant decisions through file tree edit
+* `ce78359` feat(schema): add new combined indexes to database tables copyright, author, ecc, clearing_decision, license_file, uploadtree_a
+* `edaa1ad` feat(unifiedreport): add upload history url to title table add groupname next to username correct warnings in obligation
+* `3e97a14` feat(ui): Color mapping for risk level in the ui.
+* `3d0c016` feat(report): report assessment summary checkbox selection
 
 #### Corrections
 
-* 62580c8 fix(delagent): Delete-Folder without deleting duplicate upload/s in other folders
-* 85ae4ba fix(lib): container.php access fix from cache
-* 1a7fcde fix(spdx): make SPDX-rdf and SPDX-tv templates consistend
-* 19a4919 fix(unifiedreport): rearrange common and additional obligation text for word report
-* 4deb48c fix(deploy): Fix TimeZone computation when links are used
-* 72ce275 fix(common-agents): add check for empty array and false
-* 85ae4ba fix(lib): container.php access fix from cache
-* 33d5c2b fix(ui): checkbox param call more adaptable with php 5.4
-* c48cc64 fix(www): change var name to not be used in RegisterMenus
-* dee3aa2 fix(bulk): separate td for each image and add width for select
-* 283352a fix(lib): decision for future occurrence of files
-* 439c496 fix(treeView): removed license through edit, still exists
-* 56b47ea fix(candidateLicense): add a scrollbar to list of files in popup if exceeds 200px
-* b9d595f fix(obligation): select obligation type and classification by default
-* a9003b1 fix(dep5): add missing endif for deb5 document
-* a9606e9 fix(copyright): fix edit and undo of copyright and ecc
+* `62580c8` fix(delagent): Delete-Folder without deleting duplicate upload/s in other folders
+* `85ae4ba` fix(lib): container.php access fix from cache
+* `1a7fcde` fix(spdx): make SPDX-rdf and SPDX-tv templates consistend
+* `19a4919` fix(unifiedreport): rearrange common and additional obligation text for word report
+* `4deb48c` fix(deploy): Fix TimeZone computation when links are used
+* `72ce275` fix(common-agents): add check for empty array and false
+* `85ae4ba` fix(lib): container.php access fix from cache
+* `33d5c2b` fix(ui): checkbox param call more adaptable with php 5.4
+* `c48cc64` fix(www): change var name to not be used in RegisterMenus
+* `dee3aa2` fix(bulk): separate td for each image and add width for select
+* `283352a` fix(lib): decision for future occurrence of files
+* `439c496` fix(treeView): removed license through edit, still exists
+* `56b47ea` fix(candidateLicense): add a scrollbar to list of files in popup if exceeds 200px
+* `b9d595f` fix(obligation): select obligation type and classification by default
+* `a9003b1` fix(dep5): add missing endif for deb5 document
+* `a9606e9` fix(copyright): fix edit and undo of copyright and ecc
 
 #### Improvements on Infrastructure, Packaging and Testing
 
-* 402ae25 fix(pb): general correction to enable rpm-based packages
-* 9995f56 fix(rpm): Fix VERSION delivery under /etc/fossology
-* e431594 fix(rpm): Copy the correct VERSION file in /etc/fossology for spec
-* 3b73c0f fix(pb): smaller corrections to enable build on master
-* 15e8645 chore(make): Remove declaration of COMPOSER_PHAR variable
-* 33431fa chore(pb): corrections on the project builder rpm build
-* bf814ff chore(pb): Provides a working build infrastructure
-* 90fd1d8 refactor(delagent) use template
-* 9b00ca2 Revert "chore(changelog): update to commitlint"
+* `402ae25` fix(pb): general correction to enable rpm-based packages
+* `9995f56` fix(rpm): Fix VERSION delivery under /etc/fossology
+* `e431594` fix(rpm): Copy the correct VERSION file in /etc/fossology for spec
+* `3b73c0f` fix(pb): smaller corrections to enable build on master
+* `15e8645` chore(make): Remove declaration of COMPOSER_PHAR variable
+* `33431fa` chore(pb): corrections on the project builder rpm build
+* `bf814ff` chore(pb): Provides a working build infrastructure
+* `90fd1d8` refactor(delagent) use template
+* `9b00ca2` Revert "chore(changelog): update to commitlint"
 
 ### Release Candidate 1 for 3.2
 
