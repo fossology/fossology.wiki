@@ -16,7 +16,7 @@ After the second release candidate of 3.2, the majority of contributions are the
 * What happened since the release candidate for 3.2? The community has merged about 32 pull requests between 3.2 release candidate 1 and this release.
 * From release 3.1, a total number of 128 pull requests merged: 56 feature pull requests, 52 pull requests providing corrections, and 20 pull requests improving infrastructure, documentation and testing.
 
-## A Big Thank You
+## Credits
 
 Looking into the git commit history shows you all the users who have contributed to this release since 3.1 - great job! Following the git user names:
 > alpianon,
