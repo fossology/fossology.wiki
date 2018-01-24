@@ -20,13 +20,11 @@ After the second release candidate of 3.2, the majority of contributions are the
 #### Smaller Features
 
 * `99254a5` feat(unifiedreport): update phpword from v0.12.0 to v0.13.*
-* `cc5d6e7` feat(obligations): improve checks while associating Licenses
 * `2aab236` feat(copyright-testcases): test for getallcopyrightentries for report
 * `7dd9ac9` feat(unifiedReport): add user findings of copyright and ecc from files with non-agent finding
 * `f0f484f` feat(treeView): add remove option for deletion of applied irrelevant decisions through file tree edit
 * `ce78359` feat(schema): add new combined indexes to database tables copyright, author, ecc, clearing_decision, license_file, uploadtree_a
 * `edaa1ad` feat(unifiedreport): add upload history url to title table add groupname next to username correct warnings in obligation
-* `3e97a14` feat(ui): Color mapping for risk level in the ui.
 * `3d0c016` feat(report): report assessment summary checkbox selection
 
 #### Corrections
