@@ -18,7 +18,7 @@ After the second release candidate of 3.2, the majority of contributions are the
 
 ## Credits
 
-Looking into the git commit history shows you all the users who have contributed to this release since 3.1 - great job! Following the git user names:
+Looking into the git commit history shows you all the users who have contributed to this release since 3.1, the git user names:
 > alpianon,
 > Anupam,
 > bill-auger,
