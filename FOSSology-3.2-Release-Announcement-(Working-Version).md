@@ -6,14 +6,15 @@ The FOSSology development community is pleased to release 3.2. This release info
  
 Key features in FOSSology 3.2 are: 
 
-* Import of SDPX files and showing license result along with browse UI of the upload files and folders
-* Word processor document (for e.g. LibreOffice, OpenOffice) document summarizing analysis information
-* Management of obligations a.k.d. license to-dos for licenses 
+* **Import of SDPX files** and showing license result along with browse UI of the upload files and folders
+* **Word processor document output** (for e.g. LibreOffice, OpenOffice) document summarizing analysis information
+* **Management of obligations** a.k.d. license to-dos for licenses 
+* Brought the **package builder infrastructure to work again**
 
 After the second release candidate of 3.2, the majority of contributions are therefore in the correction ares (see "fix") and the cleanup of the files and infrastructure (see "chore"). Some statistics:
 
-* Overall, the community has merged about XX pull requests between 3.2 release candidate 1 and this release.
-* From release 3.1, there 128 pull requests merged: 56 feature pull requests, 52 pull requests providing corrections, and 20 pull requests improving  infrastructure, documentation and testing.
+* What happened since the release candidate for 3.2? The community has merged about 32 pull requests between 3.2 release candidate 1 and this release.
+* From release 3.1, a total number of 128 pull requests merged: 56 feature pull requests, 52 pull requests providing corrections, and 20 pull requests improving infrastructure, documentation and testing.
 
 ### Release 3.2
 
