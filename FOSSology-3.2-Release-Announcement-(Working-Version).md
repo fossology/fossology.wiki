@@ -25,7 +25,7 @@ Looking into the git commit history shows you all the users who have contributed
 > Bruno Cornec,
 > Daniel Landau,
 > Daniele Fognini,
-> Dmitry Marakas,
+> Dmitry Marakasov,
 > Marion Deveaud,
 > Max Wittig,
 > Maximilian Huber,
