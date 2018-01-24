@@ -2,7 +2,7 @@ _(this page is to prepare the release notes)_
 
 ## New Features in FOSSology 3.2
 
-The FOSSology development community is pleased to release 3.2. 
+The FOSSology development community is pleased to release 3.2. This release information includes changes for release candidate 1 of this release. 
  
 Key features in FOSSology 3.2 are: 
 
