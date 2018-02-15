@@ -1,9 +1,73 @@
 This page maintains the FOSSology Project release notes, from the most recent release back to release 1.3.0.
 
+
+### 3.2.0 Released Feb 8th, 2018
+
+This release contains a number of big fixes and corrections for 3.2 Release Candidate 1
+
+More information here: https://github.com/fossology/fossology/releases/tag/3.2.0
+
+### 3.2.0 Release Candidate 1 Released Oct 20th, 2017
+
+Major improvements include:
+
+* Import of SDPX files and showing license result along with browse UI of the upload files and folders
+* Word processor document output (for e.g. LibreOffice, OpenOffice) document summarizing analysis information
+* Management of obligations a.k.d. license to-dos for licenses
+* Brought the package builder infrastructure to work again
+
+More information here: https://github.com/fossology/fossology/releases/tag/3.2.0rc1
+
+### 3.1.0 Released April 21st 2017
+
+Major improvements include:
+
+* User Interface improvements to make bulk scan more efficient when used with multiple licenses at the same time
+* New Dockerfile also used for Docker Hub, including composed containers with separate DB server
+* Support for SPDX 2.1 document formats(tag:value format now available as well as RDF)
+* Generation of Debian copyright file (aka DEP5).
+
+More information at: https://github.com/fossology/fossology/releases/tag/3.1.0
+
+### 3.1.0 Release Candidate 2 Released May 21st 2016
+
+Just few corrections.
+
+More information here: https://github.com/fossology/fossology/releases/tag/3.1.0rc2
+
+### 3.1.0 Release Candidate 1 Released April 21st 2016
+
+Many of the features for the 3.1.0 release
+
+More information here: https://github.com/fossology/fossology/releases/tag/3.1.0rc1
+
 ### 3.0.0 Released November 5th, 2015
 
-* Correction of wildcard handling with the wget agent
-* Correction of log file path settings in PHP test suite
+**Feature** : Brief Explanation
+
+**New folder navigation** : Jquery based table UI for downloads including sorting and filtering with more handling attributes per upload.
+
+**New license UI for editing concluded licenses** : Instead of providing a separate UI for license conclusion, now a single file view license UI allows for efficient license situation review: highlighted texts and selected licenses are moving together to one view now.
+
+**Re-use of license decisions** : At uploading a new file, a user can select existing uploads for reusing already applied license decisions, if the file hash is the same.
+
+**Bulk assignment of license decisions based on text phrases** : When identifying a phrase hinting to particular license (e.g. "license info can be found in readme"), the user can define this text as search string and assign a license decision to every matching file.
+
+**Auto-decision of the Monk and Nomos scanner find the same license in the same text area** : If both scanners find the same license by short name, then a license decision can be applied automatically.
+
+**Adding Ninka as optional scanner** : At upload or at scheduling jobs, the user can run Ninka scanner with FOSSology as third license scanner.
+
+**New UI for editing copyrights** : Separate display for URL, E-Mails, copyright statements and authorship notes.
+
+**Adding the concept of candidate licenses, to let users add licenses as candidates for the system** : New licenses must be added carefully to the server database. However, in order not to stop a user a reviewing an upload, candidate licenses can be registered for addition to the server by the server admin later.
+
+**License import and export using a CSV interface** : Using CSV formatted files, licenses with the reference texts can be imported and exported to the FOSSology server.
+
+**Adding readme / copying file generation** : Concluded licenses and copyright statements are written into a text file that is information for the distribution.
+
+**SPDX 2.0 file generation** : Based on the scan results and concluded licenses, SPDX 2.0 XML format is generated (passes verification tool).
+
+More information here: https://github.com/fossology/fossology/releases/tag/3.0.0
 
 ### 3.0.0-RC1 Released October 25th, 2015
 
