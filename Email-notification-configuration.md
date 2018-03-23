@@ -28,17 +28,14 @@ If you are using `heirloom-mailx` and don't want to install a separate MTA, you 
 
 The same arguments can be stored in a secure file and leave the client value as `client = /usr/bin/mailx`. The file should be placed as `/home/fossy/.mailrc` with the following content:
 
-> `set smtp=<smtp-server>:<port>`
-> 
-> `set smtp-user-starttls`
-> 
-> `set smtp-auth=login`
-> 
-> `set smtp-auth-user=<user>@<domain>`
-> 
-> `set smtp-auth-password=<password>`
-> 
-> `set ssl-verigy=ignore`
+```
+set smtp=<smtp-server>:<port>
+set smtp-user-starttls
+set smtp-auth=login
+set smtp-auth-user=<user>@<domain>
+set smtp-auth-password=<password>
+set ssl-verigy=ignore
+```
 
 and securing the file as `chmod 600 /home/fossy/.mailrc`. More information at [heirloom-mailx man page](https://manpages.debian.org/stretch/heirloom-mailx/heirloom-mailx.1.en.html).
 
