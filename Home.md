@@ -21,6 +21,7 @@ There are many ways to contribute to FOSSology. If you are a developer and want 
 ## Administration of FOSSology
 
 * Configuration of [[OpenID Connect]]
+* [[Email notification configuration]]
 
 ## Developer Documentation
 
