@@ -25,6 +25,7 @@ If you are using a MTA, the MTA stores the connection string to the email server
 If you are using `heirloom-mailx` and don't want to install a separate MTA.
 
 To install `heirloom-mailx` in Debian based distro: `sudo apt-get install heirloom-mailx`
+
 To install `heirloom-mailx` in Red-Hat based distro: `sudo yum install mailx`
 
 You must provide the connection information to the email server to the email client. This can be done with the following syntax:
