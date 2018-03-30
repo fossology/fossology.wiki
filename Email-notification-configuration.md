@@ -5,45 +5,51 @@ FOSSology have the capabilities of send an email to the users every time any of 
 While adding or editing a user, there is an option to either enable or disable the email notification for the user. If the option is enabled, the user will receive email notification on their job completion else not.
 
 ## Setting up the email client
-During installation, every Linux distribution comes pre-installed with an email client. Generally this is located at `/usr/bin/mailx`. This client is enough to send emails to users of same machine, but this client alone is not enough to send emails to outside world which is dominated by SMTP protocol. The email client requires a component called as **Mail Transfer Agent (MTA)** which comes with superpowers and help the email client to send mails on several different protocols like SMTP, POP, etc.
+`heirloom-mailx` is installed side-by-side during the installation of FOSSology. `heirloom-mailx` don't require a separate MTA to send emails over SMTP protocol.
 
-Most popular MTAs available at the time of writing this page are:
-1.  Postfix
-2.  Exim
-3.  qmail
-4.  Sendmail
+If heirloom-mailx is not installed in your system, you can install using:
+* in Debian based distro: `sudo apt-get install heirloom-mailx`
+* in Red-Hat based distro: `sudo yum install mailx`
 
-More information is available here [http://shearer.org/MTA_Comparison](http://shearer.org/MTA_Comparison).
+You must provide the connection information to the email server to the email client. This can be done with the Customize page under the Admin tab. The following fields are required in the page:
 
-Install your preferred MTA and configure it accordingly. If you prefer not to use an MTA, you can use `heirloom-mailx`. It is an email client which does not require a MTA and support various email protocols including SMTP and POP.
+* SMTP Host Name
 
-After setting up your email client and/or MTA, you must provide the absolute path to the email client executable in the `fossology.conf` (`install/defconf/fossology.conf.in`) under the header `[EMAILNOTIFY]` and name `client`.
+    The domain/hostname of the SMTP server. e.g.: smtp.domain.com
 
-If you are using a MTA, the MTA stores the connection string to the email server and thus, no more required in the fossology.conf and the value for `client` field can be replaced with `/usr/bin/mailx`.
+* SMTP Port
 
-### Heirloom-mailx
-If you are using `heirloom-mailx` and don't want to install a separate MTA.
+    The port to which the client must connect. Standard port 25 for non-ssl connections, 465 for SSL connections and 587 for TLS connections. (Contact your network admin).
 
-To install `heirloom-mailx` in Debian based distro: `sudo apt-get install heirloom-mailx`
+* SMTP Auth Type
 
-To install `heirloom-mailx` in Red-Hat based distro: `sudo yum install mailx`
+    heirloom-mailx support following authentication types:
+    1.  Plain => The username and password are sent as plain text over the network (unsafe).
+    2.  Login => The username and password are sent as hashed text over the network (safe).
+    3.  None  => No authentication required to send mail.
 
-You must provide the connection information to the email server to the email client. This can be done with the following syntax:
+    Contact network admin for the supported authentication type in your premises.
 
-`client = "/usr/bin/mailx -S smtp='<smtp-server>:<port>' [-S smtp-use-starttls] -S smtp-auth=<none|plain|login> -S smtp-auth-user='<user>@<domain>' -S smtp-auth-password='<password>' [-S ssl-verify=<ignore|strict|ask|warn>]"`
+* SMTP User
 
-The same arguments can be stored in a secure file and leave the client value as `client = /usr/bin/mailx`. The file should be placed as `/home/fossy/.mailrc` with the following content:
+    The email address of the send from which the mail will be sent. Same email address will be used for logging in the SMTP server.
 
-```
-set smtp=<smtp-server>:<port>
-set smtp-user-starttls
-set smtp-auth=login
-set smtp-auth-user=<user>@<domain>
-set smtp-auth-password=<password>
-set ssl-verigy=ignore
-```
+* SMTP Login Password
 
-and securing the file as `chmod 600 /home/fossy/.mailrc`. More information at [heirloom-mailx man page](https://manpages.debian.org/stretch/heirloom-mailx/heirloom-mailx.1.en.html).
+    The password for the provided email address for logging in the SMTP server.
+
+* SMTP SSL verify
+
+    If your SMTP server provides SSL connection, it can be verified by heirloom-mailx. Following options are supported:
+    1.  Strict => The connection will fail if SSL can not be verified.
+    2.  Warn   => The user will be warned if the SSL can not be verified, but the connection will not fail.
+    3.  Ignore => Do not verify the connection.
+
+    *Note:* For SSL verification, the host machine must have a SSL certificate and the SMTP server must have a copy of machine's SSL certificate.
+
+* Start TLS
+
+    If your SMTP server require TLS connection (secure), put as 'Yes' otherwise put as 'No'.
 
 ## Setting up email body
 
