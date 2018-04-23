@@ -6,14 +6,6 @@ For other system administrator documentation, including where to download the so
 
 (In examples, # is as root, $ is mortal) 
 
-#### Easy Install Instructions
-
-1. Run 
-<pre> # install/easy-install </pre>
-and confirm the installation of the dependencies
-
-2. Your browser should open with the start page of Fossology. The username and password is "fossy"
-
 #### Short Installation Instructions
 
 > These installation instructions, follow easy-install script. The instructions below are, when you rather want to run
