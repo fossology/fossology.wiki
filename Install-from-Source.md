@@ -8,11 +8,10 @@ For other system administrator documentation, including where to download the so
 
 #### Short Installation Instructions
 
-> These installation instructions, follow easy-install script. The instructions below are, when you rather want to run
-the commands individually.
-----
 If you have any old FOSSology installs you want to remove from the system you can run the fo-cleanold script
+
 <pre># utils/fo-cleanold</pre>
+
 If you have an existing install that you want to transition, be sure to
 back up your repository, database, and config files before proceeding.
 
