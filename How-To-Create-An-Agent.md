@@ -184,7 +184,7 @@ The message is a string that describes what happened and (optional) possible res
 
 Example messages:
 
-````
+```
 FATAL ufile(1111) Unable to allocate required memory for analysis.
 ERROR pfile(1234) Wget returned a zero-length file from the URL http://bad.url Please recheck and resubmit.
 WARNING pfile(5557) RPM file missing meta data.
