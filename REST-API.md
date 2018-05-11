@@ -18,7 +18,6 @@ The API shall support some things
 3. Documentation of the REST API along with the implemented functionaly - generating automatically would be good. maybe doxygen is a tool for this.
 4. Maybe trying to align the used technology stack with the existing REST API
 
-
 ## FOSSology RESTful interface
 
 Goal:
