@@ -1,4 +1,25 @@
-FOSSology RESTful interface
+## API Use Cases
+
+For the beginning the focus use cases are:
+
+1. Upload and server performs scan and the uploader gets scan results back. Note that a single request response loop would not work straight forwardly because the scan times might take longer than most time outs)
+2. Upload, server performs scan. Then a user, expert does some corrections and user can get report (SPDX, Writer) at later stage.
+
+At some later stage:
+
+1. User can check if a package has been uploaded by the SHA (SHA1) hash to check if a package has been uploaded to fossology and gets an upload id back (to retrieve scan and analysis results)
+
+## API Issues
+
+The API shall support some things
+
+1. Authentication should be the same as with the Web UI
+2. Versioning in the URL to capture the version of the REST API maybe
+3. Documentation of the REST API along with the implemented functionaly - generating automatically would be good. maybe doxygen is a tool for this.
+4. Maybe trying to align the used technology stack with the existing REST API
+
+
+## FOSSology RESTful interface
 
 Goal:
 Provide a simple HTTP interface for those needing to do their own data access.
