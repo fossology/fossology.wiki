@@ -62,14 +62,10 @@ Since FOSSology is used in an interactive mode and performs more read operations
 
 Each algorithm have their their own attributes and can be tuned to further improve the performance. The attributes used by scheduling algorithm can be found in `/sys/block/sda/queue/iosched/`. Each attribute is stored as a file and can be modified by directly writing to it with root privileges.
 ### Deadline scheduler attributes
-1.  fifo_batch
-    Number of r/w operations in one batch. Lower value gives less latency, higher value provides higher throughput.
-2.  read_expire
-    Number of milliseconds within which a read request should be served. Should be near 100 since FOSSology performs more read operations during clearing.
-3.  write_expire
-    Number of milliseconds within which a write request should be served. Can be left to default value. Only effects the performance during an agent run (new upload).
-4.  writes_starved
-    Number read batches that can be processed before handling a write batch. Increase this from default of 2 to give higher priority to read operations.
+1.  `fifo_batch`: Number of r/w operations in one batch. Lower value gives less latency, higher value provides higher throughput.
+2.  `read_expire`: Number of milliseconds within which a read request should be served. Should be near 100 since FOSSology performs more read operations during clearing.
+3.  `write_expire`: Number of milliseconds within which a write request should be served. Can be left to default value. Only effects the performance during an agent run (new upload).
+4.  `writes_starved`: Number read batches that can be processed before handling a write batch. Increase this from default of 2 to give higher priority to read operations.
 
 Experiment with the values to find the best fit for your environment.
 ## Making changes permanent
