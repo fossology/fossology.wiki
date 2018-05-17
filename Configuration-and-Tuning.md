@@ -48,7 +48,7 @@ For example,
 
 If your system has the getconf utility, you can compute shmmax and shmall with
 the following script (let's call it shm.sh):
-<pre>
+```
 #!/bin/bash
 page_size=`getconf PAGE_SIZE`
 phys_pages=`getconf _PHYS_PAGES`
@@ -56,18 +56,18 @@ shmall=`expr $phys_pages / 2`
 shmmax=`expr $shmall \* $page_size`
 echo kernel.shmmax=$shmmax
 echo kernel.shmall=$shmall
-</pre>
+```
 Run shm.sh as root.
 Set shmmax and shmall to take effect now (USE THE VALUES FROM shm.sh, NOT THE
 SAMPLE VALUES BELOW):
-<pre>
+```
 # sysctl -w kernel.shmmax=17179869184
 # sysctl -w kernel.shmall=4194304
-</pre>
+```
 Then make the changes persistant (on boot):
-<pre>
+```
 # ./shm.sh >> /etc/sysctl.conf
-</pre>
+```
 
 #### Preparing Postgresql
 
@@ -85,7 +85,7 @@ http://wiki.postgresql.org/wiki/Tuning_Your_PostgreSQL_Server. Here are a
 few of the more common settings you should consider changing. The integer 
 values below are based on hypothetical system with *4GB* of RAM.
 
-<pre>
+```
  #hba_file = 'ConfigDir/pg_hba.conf' # host-based authentication file
  listen_addresses = '*'              # listen to connections from all IPs
  max_connections = 50                # maximum number of client connections
@@ -104,7 +104,7 @@ values below are based on hypothetical system with *4GB* of RAM.
  log_line_prefix = '%t %h %c'        # prepend a time stamp to all log entries
  standard_conforming_strings = on
  autovacuum = on                     # Enable autovacuum subprocess?  'on'
-</pre>
+```
 
 #### Database authentication
 
@@ -114,20 +114,20 @@ values below are based on hypothetical system with *4GB* of RAM.
    PostgreSQL user names they can use, which databases they can access.
    As a starting point, you will need something like the following for
    local connections:
-<pre>
+```
     # local      DATABASE  USER  METHOD  [OPTION]
       local       all      all   md5
-</pre>
+```
 See http://www.postgresql.org/docs/current/static/client-authentication.html
    for detailed information.
    If you do need to edit it then restart postgresql so the changes take
    effect:
-<pre>/etc/init.d/postgresql-<version> restart</pre>
+`/etc/init.d/postgresql-<version> restart`
 
 2. Once the database is defined, verify connection with
-<pre>psql -d fossology -U fossy</pre>
+`psql -d fossology -U fossy`
 use the default password "fossy".  You should connect and see the following:
-<pre>
+```
         Welcome to psql 8.4.11, the PostgreSQL interactive terminal.
 
         Type:  \copyright for distribution terms
@@ -137,22 +137,22 @@ use the default password "fossy".  You should connect and see the following:
                \q to quit
 
         fossology=>
-</pre>
+```
       If so then you successfully connected. Type \q to quit.
 3. If any steps fail, check the postgres log file for errors:
   /var/log/postgresql/postgresql-8.4-main.log
 
 4. Change the default fossy password from "fossy" to something more secure.
-<pre>alter role 'fossy' with password 'newpassword'</pre>
+`alter role 'fossy' with password 'newpassword'`
 
 5. Change Db.conf (in /usr/local/etc/fossology, or /etc/fossology) for the new password.
 
 #### Configuring PHP
 
 If you're using the default PHP config, you can run this script to automatically adjust your php.ini to optimal settings for FOSSology.
-<pre>
+```
 sudo fossology/install/scripts/php-conf-fix.sh --overwrite
-</pre>
+```
 
 If you changed your particular php.ini file you may need to adjust these values manually.
 Edit your php.ini file for apache (location dependent on your install, but
@@ -160,18 +160,18 @@ probably something like /etc/php5/apache2/php.ini) and make adjustments
 that will work for your system and usage. Here are some things to
 consider:
 
-<pre>max_execution_time = 300</pre>
+`max_execution_time = 300`
 This controls how long, in seconds, a php process is allowed to run.  For "one shot" license analysis, particularly large jobs, or if your system is slow you may need to increase this.
-<pre>
+```
 memory_limit = 702M
 post_max_size = 701M
 upload_max_filesize = 700M
-</pre>
+```
 These control the size of file you will be able to upload via the UI, "Upload from File".  For very large uploads (for example DVD images) we recommend using the command line upload method or "Upload from URL", but you might want to increase these to handle up to larger sized uploads.  For example,
-<pre>
+```
 post_max_size=2048M
 upload_max_filesize=2048M
-</pre>
+```
 
 #### Configuring Apache
 
@@ -179,26 +179,31 @@ You need to add something like the following to the apache config, and this will
 
 * How you have apache configured. You might be creating a new site config using apache's "sites-available"/a2ensite(8) mechanism or editing an existing config you have setup. For example, on a Debian apache2 install you would have site config files in /etc/apache2/sites-available/ and you might be editing the default one or creating a new one.
 * The path you want the FOSSology UI to appear on the server; this example uses "/repo/"
-* Where your FOSSology is installed; this example assumes the source install path <pre>/usr/local/share/fossology/www/ui</pre>
-The default package install path would be
-<pre>/usr/share/fossology/www/ui</pre>
-* What other things you might be using apache for on the system.  For these reasons we can't provide an automated way of doing this.
-<pre>
-
+* Where your FOSSology is installed; this example assumes the source install path `/usr/local/share/fossology/www/ui`
+The default package install path would be `/usr/share/fossology/www/ui`
+* What other things you might be using apache for on the system.  For these reasons we can't provide an automated way of doing this. Put the configuration content in `/etc/apache2/sites-available/fossology.conf`
+```
 ##### FOSSology example apache config
 
-Alias /repo /usr/local/share/fossology/www/ui
-
+Alias "/repo" "/usr/local/share/fossology/www/ui"
 <Directory "/usr/local/share/fossology/www/ui">
-        AllowOverride None
-        Options FollowSymLinks MultiViews
-        Order allow,deny
-        Allow from all
-        # uncomment to turn on php error reporting
-        #php_flag display_errors on
-        #php_value error_reporting 2039
+    AllowOverride None
+    Options FollowSymLinks
+    <IfVersion < 2.3>
+        order allow,deny
+        allow from all
+        Satisfy Any
+    </IfVersion>
+    <IfVersion >= 2.3>
+        Require all granted
+    </IfVersion>
+    # uncomment to turn on php error reporting
+    #php_flag display_errors on
+    #php_value error_reporting 2039
 </Directory>
-</pre>
+```
+Enable the configuration using `sudo a2ensite fossology`.
+
 
 **NOTE**: included in the above example are some commented lines used for
 enabling php error reporting. If you are having problems you might
@@ -209,7 +214,7 @@ configuration to potential attackers.
 
 **NOTE**: in Fedora 18, in order to get the permission to visit, you have to add the entry 
 'Require all granted' into Directory section.
-<pre>
+```
 
 ##### FOSSology example apache config for Fedora 18
 
@@ -223,20 +228,20 @@ Alias /repo /usr/local/share/fossology/www/ui
         #php_flag display_errors on
         #php_value error_reporting 2039
 </Directory>
-</pre>
+```
 
 Because this software dynamically generates web pages based on the database, you may want to tell web robots not to index pages.  You can do this with a robots.txt file in your DocumentRoot.  Here is a sample that tells all agents to ignore your /repo urls:
-<pre>
+```
     User-agent: *
     Disallow: /repo
-</pre>
+```
 
 Once you have installed the configuration you can test it by running
 (as root):
-<pre>apache2ctl configtest</pre>
+`apache2ctl configtest`
 and if it tests ok, then you can restart the server with the new config
 by running (as root):
-<pre>apache2ctl graceful</pre>
+`apache2ctl graceful`
 
 #### Checking the Default Configuration Files
 
@@ -248,7 +253,7 @@ This file contains FOSSology configuration information and contains enough comme
  For a single server install, you will probably only need to look at the http_proxy and the section under EMAILNOTIFY.  For a detailed description of the new scheduler and config file, please see the [Scheduler Docs](http://www.fossology.org/projects/fossology/wiki/Scheduler_20)
 2. Individual module (agent) configuration files:
 With the introduction of FOSSology 2.0 and the new scheduler, each agent will come with its own configuration file.
-<pre>
+```
 /usr/local/etc/fossology/mods-enabled/adj2nest/adj2nest.conf
 /usr/local/etc/fossology/mods-enabled/buckets/buckets.conf
 /usr/local/etc/fossology/mods-enabled/copyright/copyright.conf
@@ -258,7 +263,7 @@ With the introduction of FOSSology 2.0 and the new scheduler, each agent will co
 /usr/local/etc/fossology/mods-enabled/pkgagent/pkgagent.conf
 /usr/local/etc/fossology/mods-enabled/ununpack/ununpack.conf
 /usr/local/etc/fossology/mods-enabled/wget_agent/wget_agent.conf
-</pre>
+```
 Each configuration file provides the following information to the scheduler:
 *  command: the command line that will be used when starting the agent
 *  max: the maximum number of instances of this agent running concurrently, -1 for no max.
