@@ -98,6 +98,7 @@ If you just want to run the tests or learn about them see the Running FOSSology 
 * [[PhpUnit test coverage]]
 * [[Install Fossology on a Jenkins server]]
 * [[Ant build file example for test execution]]
+* [[Collecting core dump files]]
 * [[Testing FOSSology]] _(to be migrated)_
 
 ### Releasing
