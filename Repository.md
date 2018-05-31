@@ -71,7 +71,8 @@ fossology.conf contains some information relevant to repository configuration. T
 * **REPOSITORY** example: "localhost[] = * 00 0ff"
     * Hostname[]: the name of the host. Since the same host name can appear on multiple lines this must be followed by [] to identify this
     * Type: the type of files stored on the host. This is either a string or a "*" to denote "all types"
-    * Start: A series of lowercase octets that denote the beginning range of filenames for the host. This can be any length (it does not need to be a multiple of two) * End a series of lowercase octets that denote the end range of filenames for the host.
+    * Start: A series of lowercase octets that denote the beginning range of filenames for the host. This can be any length (it does not need to be a multiple of two)
+    * End a series of lowercase octets that denote the end range of filenames for the host.
 
 For example:
 
