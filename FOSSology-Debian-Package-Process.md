@@ -107,10 +107,12 @@ NOTE: that there are duplicate files between architectures.  So the second copy 
   ../mkpackages
 </pre>
 
+<del>
 On the system you want to use the packages, add something like this to sources.list
 <pre>
   deb http://fossology.org/debian/{lenny|etch} ./
 </pre>
+</del>
 
   * Run "apt-get update"
   * Install how you want
