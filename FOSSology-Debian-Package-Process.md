@@ -193,9 +193,11 @@ and etch/amd64)
 <pre>
   apt-ftparchive packages . > Packages cat Packages | gzip -9 >Packages.gz
 </pre>
+<del>
 6. On the system you want to use the packages, add something like this to sources.list
 <pre>
   deb http://fossology.org/~taggart/debian/ ./
 </pre>
+</del>
 7. Run "apt-get update"
 8. Install how you want
