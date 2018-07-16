@@ -45,7 +45,7 @@ For example:
  %ENTRY% _TITLE_XYZ-LICENSE1
   %KEY%      "licen[cs]" 
   %STR%      "XYZ-licen[cs]e (v|version ) 1\.?0" 
-  ```
+```
 
 * Note syntax. These are regular expressions.
 
@@ -100,7 +100,7 @@ After you've gone though the effort of creating license signatures, recompiling,
 
 ### Activating traces
 
-Activating the defines of PROC_TRACE and/or DOCTOR_DEBUG (see [line 29 of file parse.c](http://sourceforge.net/p/fossology/fossology.git/ci/master/tree/src/nomos/agent/parse.c#l29)) Nomos generates lot of tracing information that is really helpful to debug it.
+Activating the defines of PROC_TRACE and/or DOCTOR_DEBUG (see [line 31 of file parse.c](https://github.com/fossology/fossology/blob/master/src/nomos/agent/parse.c#L31)) Nomos generates lot of tracing information that is really helpful to debug it.
 
 PROC_TRACE will show you, for example, which regex's were tried and which are successful. To see the successful matches, grep the output file for "addRef".
 
@@ -114,7 +114,7 @@ Changes to the license phrase file STRINGS.in and/or the code in parse.c are not
 
 If you want to keep all your old scan data available, but have your new scans use your custom nomos program, you need to create a new version record for the agent:
 
-select * from agent where agent_name-'nomos' order by agent_rev asc limit 1
+`SELECT * FROM agent WHERE agent_name='nomos' ORDER BY agent_rev ASC LIMIT 1;`
 
 Duplicate this record and increment the agent_ref. If your agent record has a NULL or "default" in the agent_rev, just make up your own revision, like "1" or "2".
 
@@ -156,7 +156,7 @@ If you would like to remove your old nomos license results, and then rescan, thi
 
 First you need to identify the upload whose results you want to remove. This means finding the numeric key that fossology uses to identify uploads. You could do this by browsing the database table "upload". The information you need is the primary key "upload_pk". Another way to do it is to use the fossology file browser. In the url you will see an "upload" parameter. For example, if the url is:
 
-http://myfossology.com/?mod=browse&folder=1&show=detail&upload=16&item=3178627
+[http://myfossology.com/?mod=browse&folder=1&show=detail&upload=16&item=3178627](#)
 
 The upload_pk is 16.
 
