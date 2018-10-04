@@ -25,7 +25,7 @@ Provide a simple HTTP interface for those needing to do their own data access.
 This is not an sql replacement, or even a simple grammar, but rather a simple 
 method to do common queries while hiding the complexities of sql data retrieval.
 
-This is a proposal. The only api that has been implemented to date is the following, which returns a comma separated list of licenses in a single file:
+This is a proposal. The only api that has been implemented in a branch to date is the following, which returns a comma separated list of licenses in a single file:
 
 ```
 wget -qO - --post-file unwind.h http://repo.fossology.org/?mod=agent_nomos_once
