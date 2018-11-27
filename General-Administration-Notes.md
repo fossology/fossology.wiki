@@ -8,12 +8,12 @@ This document serves as an overview. For detailed technical background informati
 
 FOSSology is a kind of LAMP application. In fact, instead of the MySQL server in LAMP application, PostgreSQL is used. In summary FOSSology uses the following technologies:
 
-* PostgreSQL as database server
-* The file system for storing the unpacked uploads and also reports generated
 * Apache Web server for serving PHP pages. Accordingly, mod_php, the module for processing PHP sites is required
 * PHP, as you might have guessed is being used to generate the Web pages.
-* Some analysis agents are written in C/C++
+* PostgreSQL as database server
+* The file system for storing the unpacked uploads and also reports generated
 * Linux as the underlying OS
+* Some analysis agents are written in C/C++
 
 ### Apache Web Server
 
