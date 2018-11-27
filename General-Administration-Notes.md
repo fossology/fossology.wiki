@@ -44,4 +44,17 @@ PostgreSQL is a rather sophisticated database server. As such configuration opti
 * When running FOSSology, it might be a good idea to reindex the database from time to time (maybe every week end). As mentioned in the detailed [[Configuration and Tuning]], is another important point to consider.
 * The [[page from the PostgreSQL project|https://wiki.postgresql.org/wiki/Performance_Optimization]] is also a good read.
 
+### File System
 
+FOSSology unpacks every archive and stores the unpacked files in the file system. While this sounds normal, this can easily grow into an excessive amount of files in a single partition. One person reported a case where a 40GB partition was resulting in errors, not because of running out of space, but out of inodes. Some thoughts on the file system:
+
+* Consider that unpacking files, means really unpacking it. Almost everything that is being uploaded to FOSSology is compressed in some ways, which gets unpacked on the server. Therefore, it is better to consider a flexible partitioning system where increasing the file system is not a big pain. 
+* Do not consider platter-based hard drives as disk for FOSSology, both disk and file system access dramatically improve processing speed of FOSSology. We have found that on larger instances platter-based hard drives turned FOSSology not being usable anymore. In an virtualised environment, make sure that underlying hardware is based on SSDs.
+
+### Linux
+
+FOSSology will create a fossy user in your system which runs the fossology parts. The main configuration files for FOSSology can be found in /etc/fossology. While the basic configuration file values are obvious, there is more tuning possible for the scheduler which schedules scan or analysis jobs on the server.
+
+Long running tasks on the FOSSology server are scheduled as separate processes running on your machine. There can be plenty of many users upload OSS files for FOSSology concurrently. Or, if you have configured a "hot folder" where FOSSology automatically picks uploads for processing. For every upload some 6-8 processes are scheduled. Moreover, if you schedule reusing existing decisions, more jobs are scheduled and consequently, you can find easily 20 processes running concurrently on your server. So, multi-core processors help.
+
+On another side, you may want to de-prioritize processes spawned by the FOSSology server if you would like to put an emphasis on particular analysis jobs. These settings can be found for each progess, in FOSSology terminology "agents", in `/etc/fossology/mods_enabled/*` By default, the may number of concurrently running agents is set to `-1`, meaning unlimited. Setting it to `1` results in allowing to have only one agent at a time. If you would like to serialise processing of uploads, setting the unpack agent to `1`, which is the first process that others depend on, would slow down the processing of new packages in the background for example. 
