@@ -24,6 +24,8 @@ The Apache Web Server is a key element for serving the Web pages. Accordingly a 
 * Maybe, for larger installations, tune the settings of allowed sessions.
 * Configure the use of certificates for serving the Web pages over `https`.
 
+A basic Apache [[site configuration file|https://github.com/fossology/fossology/blob/master/install/fo-apache.conf]] is provided as part of the installation.
+
 ### PHP and mod_php
 
 FOSSology uses PHP to build and serve pages. Accordingly, the PHP settings may require adjustments when it comes to a larger amount of users or larger packages. The `php.ini`file require the following adjustments:
@@ -32,3 +34,14 @@ FOSSology uses PHP to build and serve pages. Accordingly, the PHP settings may r
 * The maximum memory size of a session
 
 The following [[script|https://github.com/fossology/fossology/blob/master/install/scripts/php-conf-fix.sh]] used by the installation of FOSSology gives more technical insights.
+
+### PostgreSQL
+
+PostgreSQL is a rather sophisticated database server. As such configuration options require understanding about database servers and also are required to tune the system for processing larger OSS packages, such as the Linux kernel. There is a detailed description on the page [[Configuration and Tuning]], just as some general points here:
+
+* Access in a productive environment could consider changing the database password, the settings are found in /etc/fossology/Db.conf (but normally accessing the DB server from outside of the system is not easy possible after installation.
+* Memory tuning should consider that views and such should increase the work_mem from the default value to 32MB as a good start to work with packages as the Linux Kernel. Keep in mind that each session uses this amount of memory, so if plan to have 20 users concurrently (which is an excessive case already for an application like FOSSology), maybe each user having eight sessions open, this would translate to 5GB of RAM for this part alone.
+* When running FOSSology, it might be a good idea to reindex the database from time to time (maybe every week end). As mentioned in the detailed [[Configuration and Tuning]], is another important point to consider.
+* The [[page from the PostgreSQL project|https://wiki.postgresql.org/wiki/Performance_Optimization]] is also a good read.
+
+
