@@ -4,7 +4,7 @@ FOSSology is a Linux server application. As such, basic knowledge of administeri
 
 This document serves as an overview. For detailed technical background information, pls. see the separate [[Configuration and Tuning]] page.
 
-### Introduction
+## Introduction
 
 FOSSology is a kind of LAMP application. In fact, instead of the MySQL server in LAMP application, PostgreSQL is used. In summary FOSSology uses the following technologies:
 
@@ -15,7 +15,7 @@ FOSSology is a kind of LAMP application. In fact, instead of the MySQL server in
 * Linux as the underlying OS
 * Some analysis agents are written in C/C++
 
-### Apache Web Server
+## Apache Web Server
 
 The Apache Web Server is a key element for serving the Web pages. Accordingly a number of tasks are required for setting up a serious deployment, which include:
 
@@ -26,7 +26,7 @@ The Apache Web Server is a key element for serving the Web pages. Accordingly a 
 
 A basic Apache [[site configuration file|https://github.com/fossology/fossology/blob/master/install/fo-apache.conf]] is provided as part of the installation.
 
-### PHP and mod_php
+## PHP and mod_php
 
 FOSSology uses PHP to build and serve pages. Accordingly, the PHP settings may require adjustments when it comes to a larger amount of users or larger packages. The `php.ini`file require the following adjustments:
 
@@ -35,7 +35,7 @@ FOSSology uses PHP to build and serve pages. Accordingly, the PHP settings may r
 
 The following [[script|https://github.com/fossology/fossology/blob/master/install/scripts/php-conf-fix.sh]] used by the installation of FOSSology gives more technical insights.
 
-### PostgreSQL
+## PostgreSQL
 
 PostgreSQL is a rather sophisticated database server. As such configuration options require understanding about database servers and also are required to tune the system for processing larger OSS packages, such as the Linux kernel. There is a detailed description on the page [[Configuration and Tuning]], just as some general points here:
 
@@ -44,20 +44,20 @@ PostgreSQL is a rather sophisticated database server. As such configuration opti
 * When running FOSSology, it might be a good idea to reindex the database from time to time (maybe every week end). As mentioned in the detailed [[Configuration and Tuning]], is another important point to consider.
 * The [[page from the PostgreSQL project|https://wiki.postgresql.org/wiki/Performance_Optimization]] is also a good read.
 
-### File System
+## File System
 
 FOSSology unpacks every archive and stores the unpacked files in the file system. While this sounds normal, this can easily grow into an excessive amount of files in a single partition. One person reported a case where a 40GB partition was resulting in errors, not because of running out of space, but out of inodes. Some thoughts on the file system:
 
 * Consider that unpacking files, means really unpacking it. Almost everything that is being uploaded to FOSSology is compressed in some ways, which gets unpacked on the server. Therefore, it is better to consider a flexible partitioning system where increasing the file system is not a big pain. 
 * Do not consider platter-based hard drives as disk for FOSSology, both disk and file system access dramatically improve processing speed of FOSSology. We have found that on larger instances platter-based hard drives turned FOSSology not being usable anymore. In an virtualised environment, make sure that underlying hardware is based on SSDs.
 
-### Linux
+## Linux
 
 FOSSology needs linux, because most of the dependencies are actually Linux packages. So unless your environment provides the required Linux packages, there is little chance for having it running natively on other OSes (maybe [[recent developments changes that|https://en.wikipedia.org/wiki/Windows_Subsystem_for_Linux]]). For important notes on the Linux part, please (again) see the [[Configuration and Tuning]] page.
 
 FOSSology will create a fossy user in your system which runs the fossology parts. The main configuration files for FOSSology can be found in /etc/fossology. While the basic configuration file values are obvious, there is more tuning possible for the scheduler which schedules scan or analysis jobs on the server.
 
-### The C/C++ part
+## The C/C++ part
 
 Long running tasks on the FOSSology server are scheduled as separate processes running on your machine. There can be multiple users uploading OSS files for FOSSology concurrently. Or, if you have configured a "hot folder" where FOSSology automatically picks uploads for processing. For every upload some 6-8 processes are scheduled. Moreover, if you schedule reusing existing decisions, more jobs are scheduled and consequently, you can find easily 20 processes running concurrently on your server. So, multi-core processors help.
 
