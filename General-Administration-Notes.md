@@ -57,6 +57,8 @@ FOSSology needs linux, because most of the dependencies are actually Linux packa
 
 FOSSology will create a fossy user in your system which runs the fossology parts. The main configuration files for FOSSology can be found in /etc/fossology. While the basic configuration file values are obvious, there is more tuning possible for the scheduler which schedules scan or analysis jobs on the server.
 
+### The C/C++ part
+
 Long running tasks on the FOSSology server are scheduled as separate processes running on your machine. There can be multiple users uploading OSS files for FOSSology concurrently. Or, if you have configured a "hot folder" where FOSSology automatically picks uploads for processing. For every upload some 6-8 processes are scheduled. Moreover, if you schedule reusing existing decisions, more jobs are scheduled and consequently, you can find easily 20 processes running concurrently on your server. So, multi-core processors help.
 
 On another side, you may want to de-prioritize processes spawned by the FOSSology server if you would like to put an emphasis on particular analysis jobs. These settings can be found for each progress, in FOSSology terminology "agents", in `/etc/fossology/mods_enabled/*` By default, the may number of concurrently running agents is set to `-1`, meaning unlimited. Setting it to `1` results in allowing to have only one agent at a time. If you would like to serialize processing of uploads, setting the unpack agent to `1`, which is the first process that others depend on, would slow down the processing of new packages in the background for example. 
