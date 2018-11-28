@@ -1,6 +1,6 @@
 ## FOSSology General Administration Notes
 
-FOSSology is a Linux server application. As such, basic knowledge of administering Linux application is very helpful for a successful installation of FOSSology. For demo or maybe personal purposes (or running the command line tools), the default settings when installing FOSSology might be OK, but using FOSSology as a server with multiple users, adjustments on the setup a required.
+FOSSology is a Linux server application. As such, basic knowledge of administering Linux application is very helpful for a successful installation of FOSSology. For demo or maybe personal purposes (or running the command line tools), the default settings when installing FOSSology might be OK, but using FOSSology as a server with multiple users, adjustments on the setup is required.
 
 This document serves as an overview. For detailed technical background information, pls. see the separate [[Configuration and Tuning]] page.
 
