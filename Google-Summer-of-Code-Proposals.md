@@ -1,0 +1,1 @@
+(transferred from https://github.com/fossology/fossology/issues/1266)
