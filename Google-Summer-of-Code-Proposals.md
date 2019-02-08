@@ -15,6 +15,8 @@ We from the fossology project would like to apply for GSOC
 FOSSology finds licensing statements in OSS Software. In some cases, multiple licenses are found. Then there can be a problem if licensing is not compatible with each other in the same package. See following cases:
 
 * https://en.wikipedia.org/wiki/License_compatibility
+* https://wiki.creativecommons.org/wiki/Wiki/cc_license_compatibility
+* https://www.gnu.org/licenses/license-compatibility.html
 
 Since the FOSSology agents find licenses and also the user can conclude licensees, there will b a definitive set of licenses for a package. Then, functionality could compute conflicts between the licenses and show this in the UI as well write it to the unified report.
 
