@@ -10,7 +10,7 @@ We from the fossology project would like to apply for GSOC
 
 ## Topic Proposals
 
-#### License compatibility Agent
+### License compatibility Agent
 
 FOSSology finds licensing statements in OSS Software. In some cases, multiple licenses are found. Then there can be a problem if licensing is not compatible with each other in the same package. See following cases:
 
@@ -20,19 +20,19 @@ FOSSology finds licensing statements in OSS Software. In some cases, multiple li
 
 Since the FOSSology agents find licenses and also the user can conclude licensees, there will b a definitive set of licenses for a package. Then, functionality could compute conflicts between the licenses and show this in the UI as well write it to the unified report.
 
-#### Integration with ClearlyDefined.io
+### Integration with ClearlyDefined.io
 
 Connect with clearly Defined REST API to make a Clearly defined agent to fetch curated license data for uploads based on the SHA1 hashes. Or maybe add a UI to browser / query clearly defined rest API to pick a curated dataset for having it in FOSSology.
 
-#### New Search
+### New Search
 
 Search in FOSSology needs to enhanced: currently it is not nice to search for a file / folder / upload or "all packages which contain a license X.
 
-#### REST API
+### REST API
 
 Extend the REST API: align it with Richardson model level 3
 
-#### New License Scanner: Atarashi
+### New License Scanner: Atarashi
 
 Continuation of Atarashi OSS: Topics for continuation of fossology/atarashi which is a project, topics how to evolve this further would be:
 
@@ -45,6 +45,6 @@ Continuation of Atarashi OSS: Topics for continuation of fossology/atarashi whic
 The Job management is for a multi user fossology 
 Managing jobs, dashboard for what Jobs are running on the server and how to control the load better
 
-#### Integration with Software Heritage
+### Integration with Software Heritage
 
 Software heritage connection: There is a REST API there and a simple agent could just connect with this REST API to check if the file is already in the repo of software heritage. This could lead to an own snippet scanner based public data in integrated to fossology: create the snippet algorithm and fossology integration, not focussing on the repository data itself.
