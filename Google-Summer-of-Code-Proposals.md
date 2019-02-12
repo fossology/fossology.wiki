@@ -34,12 +34,17 @@ Extend the REST API: align it with Richardson model level 3
 
 #### New License Scanner: Atarashi
 
-Continuation of Atarashi: Topics for continuation of fossology/atarashi
+Continuation of Atarashi OSS: Topics for continuation of fossology/atarashi which is a project, topics how to evolve this further would be:
+
+1. Improve its usability, because currently the interface is a simple command line interface
+2. Improving the algorithm or implementing new algorithms: LSH, KD-Tree, etc.
+3. Max voting factor: we have multiple output for a single license, which one to choose based on testing.
 
 ### New Job Management UI
 
+The Job management is for a multi user fossology 
 Managing jobs, dashboard for what Jobs are running on the server and how to control the load better
 
-#### Integration with Software Hritage
+#### Integration with Software Heritage
 
 Software heritage connection: There is a REST API there and a simple agent could just connect with this REST API to check if the file is already in the repo of software heritage. This could lead to an own snippet scanner based public data in integrated to fossology: create the snippet algorithm and fossology integration, not focussing on the repository data itself.
