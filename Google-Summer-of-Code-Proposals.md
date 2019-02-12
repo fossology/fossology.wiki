@@ -25,7 +25,12 @@ Since the FOSSology agents find licenses and also the user can conclude licensee
 
 ### Integration with ClearlyDefined.io
 
-Connect with clearly Defined REST API to make a Clearly defined agent to fetch curated license data for uploads based on the SHA1 hashes. Or maybe add a UI to browser / query clearly defined rest API to pick a curated dataset for having it in FOSSology.
+Clearly defined is a project for collecting metadata about published software. This metadata shall help, among other things, for achieving OSS license compliance. More info can be found at:
+
+* https://docs.clearlydefined.io 
+* https://github.com/clearlydefined/clearlydefined
+
+FOSSology could connect to the ClearlyDefined REST API. This could be done using an agent that queries the license metadata displayed by ClearlyDefined. Moreover the analysis functionality of FOSSology leads to new license metadata which could lead to a new contribution to clearly defined. The task for FOSSology would be to download metadata of clearly defined by using an agent and display this in FOSSology. At the same time anew analysis results of the FOSSology software will be processed for uploading this as new metadata as "data curation" 
 
 ### New Search
 
