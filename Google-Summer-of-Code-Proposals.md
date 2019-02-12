@@ -26,11 +26,11 @@ Connect with clearly Defined REST API to make a Clearly defined agent to fetch c
 
 ### New Search
 
-Search in FOSSology needs to enhanced: currently it is not nice to search for a file / folder / upload or "all packages which contain a license X.
+Search in FOSSology needs to be enhanced: currently, it is not nice to search for a file / folder / upload. Not even considering "all packages which contain a license X", right now the search only applies to file based search and both the interface for posing queries as well as the result view is "very technical". Another area of search enhancements would be a search REST interface.
 
 ### REST API
 
-Extend the REST API: align it with Richardson model level 3
+Extend the REST API: align it with Richardson model level 3: t.b.d.
 
 ### New License Scanner: Atarashi
 
