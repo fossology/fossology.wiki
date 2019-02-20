@@ -47,7 +47,7 @@ Clearly defined is a project for collecting metadata about published software. T
 
 FOSSology could connect to the ClearlyDefined REST API. This could be done using an agent that queries the license metadata displayed by ClearlyDefined. Moreover the analysis functionality of FOSSology leads to new license metadata which could lead to a new contribution to clearly defined. The task for FOSSology would be to download metadata of clearly defined by using an agent and display this in FOSSology. At the same time anew analysis results of the FOSSology software will be processed for uploading this as new metadata as "data curation" 
 
-## More Proposals W.I.P.
+## More Proposals (Work-in-progress)
 
 ### New Search
 
@@ -68,18 +68,3 @@ Continuation of Atarashi OSS: Topics for continuation of fossology/atarashi whic
 ### New Job Management UI
 
 FOSSology is server system which allows multiple users to perform analysis jobs. As such, there are multiple jobs running simultaneously on the server as server processes. However, FOSSology does not provide an overview about all jobs running currently in the UI, not even thinking of filtering for particular job types and so on.
-
-### Integration with Software Heritage
-
-Software heritage is an archive for published (open source) software. More information can be found here:
-
-* https://en.wikipedia.org/wiki/Software_Heritage
-* https://www.softwareheritage.org
-
-The integration with fossology would target the following use cases:
-
-* a user in fossology can see if the current file (or the files of an upload) can be actually found as in Software Heritage. With this functionality a user can see if the file has been published in a different open source before or is this file is really part of the distribution
-* by querying the files in an upload in software heritage, an origin can be determined if the majority of files actually belong to an identifying release of OSS. With such functionality, FOSSology could determine the actual package that is scanned by FOSSology. Currently, FOSSology is agnostic which software is being uploaded, just processing files of an unpacked archive.
-* For proprietary OSS uploads, the FOSSology can determine the OSS parts of it.
-
-There is a REST API provided  and a simple agent could just connect with this REST API to check if the file is already in the archive. Added tables to the FOSSology database could then hold the references for an upload.
