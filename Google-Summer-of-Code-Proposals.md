@@ -55,6 +55,14 @@ FOSSology is an analysis tool to assess the licensing information. Like the SPDX
 2. Adding `NOTICE` file which are part of the Apache licensing scheme to acknowledgements
 3. If the entire upload only contains permissive licenses, fill out the file info fields appropriately (explains that license texts and coyprights need to be preserved, checkboxes to no).
 
+### New License Scanner: Atarashi
+
+Continuation of Atarashi OSS: Topics for continuation of fossology/atarashi which is a project, topics how to evolve this further would be:
+
+1. Improve its usability, because currently the interface is a simple command line interface
+2. Improving the algorithm or implementing new algorithms: LSH, KD-Tree, etc.
+3. Max voting factor: we have multiple output for a single license, which one to choose based on testing.
+
 ## More Proposals (Partly Work-in-Progress)
 
 ### New Search
@@ -65,13 +73,7 @@ Search in FOSSology needs to be enhanced: currently, it is not nice to search fo
 
 Extend the REST API: align it with Richardson model level 3: t.b.d.
 
-### New License Scanner: Atarashi
 
-Continuation of Atarashi OSS: Topics for continuation of fossology/atarashi which is a project, topics how to evolve this further would be:
-
-1. Improve its usability, because currently the interface is a simple command line interface
-2. Improving the algorithm or implementing new algorithms: LSH, KD-Tree, etc.
-3. Max voting factor: we have multiple output for a single license, which one to choose based on testing.
 
 ### New Job Management UI
 
