@@ -6,6 +6,7 @@ We from the fossology project would like to apply for GSOC. Please see two main 
 
 * https://www.fossology.org
 * https://github.com/fossology/fossology/wiki
+* https://github.com/fossology/fossology/wiki/New-at-FOSSology%2C-You-Could-...
 
 ## Organisational
 
