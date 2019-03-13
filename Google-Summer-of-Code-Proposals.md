@@ -7,7 +7,6 @@ We from the fossology project would like to apply for GSOC. Please see two main 
 * https://www.fossology.org
 * https://github.com/fossology/fossology/wiki
 
-
 ## Interested in Application? - Getting Grip
 
 If you are interested in an application - great! We encourage your application. So the question is how to get started with the topic, just a few points:
