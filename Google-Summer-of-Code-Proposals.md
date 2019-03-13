@@ -14,6 +14,8 @@ If you are interested in an application - great! We encourage your application. 
 
 * check https://www.fossology.org and these Github pages
 * maybe check some initial intro at https://github.com/fossology/fossology/wiki/New-at-FOSSology%2C-You-Could-...
+* https://www.fossology.org/get-started/basic-workflow/
+* https://www.fossology.org/get-started/basic-training/
 * try to install fossology, either using vagrant or docker
 * read the proposed topics
 * use the mailing list fossology-devel@fossology.org or contact proposed mentors for further steps
