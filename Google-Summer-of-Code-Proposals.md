@@ -6,7 +6,18 @@ We from the fossology project would like to apply for GSOC. Please see two main 
 
 * https://www.fossology.org
 * https://github.com/fossology/fossology/wiki
-* https://github.com/fossology/fossology/wiki/New-at-FOSSology%2C-You-Could-...
+
+
+## Interested in Application? - Getting Grip
+
+If you are interested in an application - great! We encourage your application. So the question is how to get started with the topic, just a few points:
+
+* check https://www.fossology.org and these Github pages
+* maybe check some initial intro at https://github.com/fossology/fossology/wiki/New-at-FOSSology%2C-You-Could-...
+* try to install fossology, either using vagrant or docker
+* read the proposed topics
+* use the mailing list fossology-devel@fossology.org or contact proposed mentors for further steps
+* see the proposed meeting in the issue #1266 ... next meeting at Wed, 20th of March 2019 at 12:30 CET
 
 ## Organisational
 
