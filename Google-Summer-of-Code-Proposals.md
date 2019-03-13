@@ -25,6 +25,17 @@ If you are interested in an application - great! We encourage your application. 
 
 * 2019-02-06: Our application for the fossology organisation was submitted (100% completion status) - so it is currently under review.
 * we are offering a call at Wed, 20th of March 2019 at 12:30 CET - Join using the Circuit web client (ideally Chrome) or mobile app: https://circuit.siemens.com/guest?token=55e3cb5c-26e6-4b02-bc1b-fca5d61aa3d2
+
+#### Mentors
+
+so far, the following users have oouted themselveds
+
+* ag4ums
+* GMishx
+* shaheemazmalmmd 
+* mcjaeger
+
+Interested in becoming a mentor? please reach out to us!
   
 ## Topic Proposals
 
