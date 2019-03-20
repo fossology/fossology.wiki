@@ -19,6 +19,7 @@ If you are interested in an application - great! We encourage your application. 
 * read the proposed topics
 * use the mailing list fossology-devel@fossology.org or contact proposed mentors for further steps
 * see the proposed meeting in the issue #1266 ... next meeting at Wed, 20th of March 2019 at 12:30 CET
+* if you are interested in trying to make contributions, see out issues with the label [ready for newbies](https://github.com/fossology/fossology/issues?q=is%3Aopen+is%3Aissue+label%3A%22ready+for+newbies%22). Maybe you could sort out the workflow and make a first pull request.
 
 ## Organisational
 
