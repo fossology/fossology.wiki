@@ -23,7 +23,6 @@ There are many ways to contribute to FOSSology. If you are a developer and want 
 
 * [[General Administration Notes]]
 * [[Configuration and Tuning]]
-* Configuration of [[OpenID Connect]]
 * [[Email notification configuration]]
 * [[Groups and Access Rights configuration]]
 * [[Improving IO performance]]
