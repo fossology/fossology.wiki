@@ -165,7 +165,6 @@ curl -X GET \
         "uploaddate": "2019-03-26 13:50:37.283909+05:30",
         "filesize": 9281
     },
-...
     {
         "folderid": 1,
         "foldername": "Software Repository",
