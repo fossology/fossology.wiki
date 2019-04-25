@@ -64,15 +64,15 @@ The JWT is signed using the HMAC 256 algorithm and a secret key is generated at 
 A request similar to following cURL call can be used to generate a new token:
 
 #### Request
-```
-curl -X POST
-  "http://localhost/repo/api/v1/tokens"
-  -H  "Content-Type: application/json"
+```bash
+curl -X POST \
+  "http://localhost/repo/api/v1/tokens" \
+  -H  "Content-Type: application/json" \
   -d "{\"username\":\"john\",\"password\":\"awesomepassword\",\"token_name\":\"awesometoken\",\"token_scope\":\"read\",\"token_expire\":\"2019-04-24\"}"
 ```
 
 #### Response
-```
+```json
 {
   "Authorization": "Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJsb2NhbGhvc3QiLCJhdWQiOiJsb2NhbGhvc3QiLCJleHAiOjE1NTEyOTIyMDAsIm5iZiI6MTU1MTIwNTgwMCwianRpIjoiTmk0eiIsInNjb3BlIjoicmVhZCJ9.71D6xTD2QE45t9AVCwbrQwSSae5lC4yzKCMpZWXoC2Q"
 }
@@ -80,7 +80,170 @@ curl -X POST
 
 ### Token life
 Tokens, by default, can have a minimum life of 1 day and maximum of 30 days. The cap can be changed by admin under Admin -> Customize.
+
 Tokens right now have a granularity of 1 day. So, if a token is set to expire on 23rd of March 2019, it will be valid till 2019-03-23 23:59:59.
 
 ### Authentication
 The user must include the **"Authorization"** header with the **Bearer <JWT>** as the value to validate the request.
+
+#### Sample request
+```bash
+curl -X GET "http://localhost/repo/api/v1/uploads"
+  -H "Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiIxMzIuMTg2LjEzNy4xOTAiLCJhdWQiOiIxMzIuMTg2LjEzNy4xOTAiLCJleHAiOjE1NTU1MjU3OTksIm5iZiI6MTU1NTI2NjYwMCwianRpIjoiTWk0eE5qQT0iLCJzY29wZSI6IndyaXRlIn0.IFKfYjOzroQSfRpkAnVf-bn-C1rTHquAK_QJt3Jie-A"
+```
+
+## Sample work flow
+Here is a sample workflow for uploading a packaging and generating a report.
+
+We will perform following steps:
+1. Upload a new package to FOSSology.
+2. Query the packages accessible to us.
+3. Schedule scan agents.
+4. Generate and download report.
+
+### 1. Uploading a new package
+Let's generate a new JWT for the rest of the steps:
+
+##### Request
+```bash
+curl -X POST \
+  http://localhost/repo/api/v1/tokens \
+  -H 'Content-Type: application/x-www-form-urlencoded' \
+  -d 'username=fossy&password=fossy&token_name=myToken&token_scope=write&token_expire=2019-03-20'
+```
+
+##### Response
+```json
+{
+    "Authorization": "Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJsb2NhbGhvc3QiLCJhdWQiOiJsb2NhbGhvc3QiLCJleHAiOjE1NTgzNzY5OTksIm5iZiI6MTU1NjEzMDYwMCwianRpIjoiTlM0eiIsInNjb3BlIjoid3JpdGUifQ.MaQ98AwRs6zlBgB8cEJJiLfzAX0MiJJqzlIgmRGEgR4"
+}
+```
+
+
+Let's upload a package to the server:
+
+##### Request
+```bash
+curl -X POST \
+  "http://localhost/repo/api/v1/uploads" \
+  -H "folderId: 1" \
+  -H "uploadDescription: Test Upload" \
+  -H "public: public" \
+  -H "Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJsb2NhbGhvc3QiLCJhdWQiOiJsb2NhbGhvc3QiLCJleHAiOjE1NTgzNzY5OTksIm5iZiI6MTU1NjEzMDYwMCwianRpIjoiTlM0eiIsInNjb3BlIjoid3JpdGUifQ.MaQ98AwRs6zlBgB8cEJJiLfzAX0MiJJqzlIgmRGEgR4" \
+  -H "Content-Type: multipart/form-data" \
+  -F "fileInput=@FileToScan.zip;type=application/zip"
+```
+
+##### Response
+(The `message` contains the new upload id.)
+```
+{
+    "code": 201,
+    "message": 11,
+    "type": "INFO"
+}
+```
+
+### 2. Query accessible packages
+**Note:** Uploading a new file will just trigger `ununpack` and `adj2nest` agents. Other agents need to be scheduled in a separate request.
+##### Request
+```bash
+curl -X GET \
+  "http://localhost/repo/api/v1/uploads" \
+  -H "Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJsb2NhbGhvc3QiLCJhdWQiOiJsb2NhbGhvc3QiLCJleHAiOjE1NTgzNzY5OTksIm5iZiI6MTU1NjEzMDYwMCwianRpIjoiTlM0eiIsInNjb3BlIjoid3JpdGUifQ.MaQ98AwRs6zlBgB8cEJJiLfzAX0MiJJqzlIgmRGEgR4"
+```
+
+##### Response
+```json
+[
+    {
+        "folderid": 1,
+        "foldername": "Software Repository",
+        "id": 3,
+        "description": "",
+        "uploadname": "folder.tar.gz",
+        "uploaddate": "2019-03-26 13:50:37.283909+05:30",
+        "filesize": 9281
+    },
+...
+    {
+        "folderid": 1,
+        "foldername": "Software Repository",
+        "id": 11,
+        "description": "Test Upload",
+        "uploadname": "FileToScan.zip",
+        "uploaddate": "2019-04-25 11:36:20.903254+05:30",
+        "filesize": 86676
+    }
+]
+```
+
+### 3. Schedule scan agents
+Let's schedule all agents for the new upload.
+
+**Note:** If you want to skip an agent, simply mark it as false in the request or skip the entry altogether.
+
+##### Request
+```bash
+curl -X POST \
+  http://localhost/repo/api/v1/jobs \
+  -H 'Content-Type: application/json' \
+  -H 'folderId: 1' \
+  -H 'uploadId: 11' \
+  -H 'Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJsb2NhbGhvc3QiLCJhdWQiOiJsb2NhbGhvc3QiLCJleHAiOjE1NTgzNzY5OTksIm5iZiI6MTU1NjEzMDYwMCwianRpIjoiTlM0eiIsInNjb3BlIjoid3JpdGUifQ.MaQ98AwRs6zlBgB8cEJJiLfzAX0MiJJqzlIgmRGEgR4' \
+  -d '{
+   "analysis": {
+      "bucket": true,
+      "copyright_email_author": true,
+      "ecc": true,
+      "keyword": true,
+      "mime": true,
+      "monk": true,
+      "nomos": true,
+      "package": true
+   },
+   "decider": {
+      "nomos_monk": true,
+      "bulk_reused": true,
+      "new_scanner": true
+   },
+   "reuse": {
+      "reuse_upload": 9,
+      "reuse_group": 3,
+      "reuse_main": true,
+      "reuse_enhanced": true
+   }
+}'
+```
+
+##### Response
+(The `message` contains the job id.)
+```json
+{
+    "code": 201,
+    "message": 34,
+    "type": "INFO"
+}
+```
+
+### 4. Generate and download report
+Generating and downloading reports is a two step process. The first request will trigger the generation of the report and return a path from where the report can be downloaded later. If the user tries to hit the download resource before the report is created, the server sends a `HTTP 503` response with `Retry-After` header.
+
+##### Request
+```bash
+curl -X GET \
+  http://localhost/repo/api/v1/report \
+  -H 'Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJsb2NhbGhvc3QiLCJhdWQiOiJsb2NhbGhvc3QiLCJleHAiOjE1NTgzNzY5OTksIm5iZiI6MTU1NjEzMDYwMCwianRpIjoiTlM0eiIsInNjb3BlIjoid3JpdGUifQ.MaQ98AwRs6zlBgB8cEJJiLfzAX0MiJJqzlIgmRGEgR4' \
+  -H 'reportFormat: unifiedreport' \
+  -H 'uploadId: 11'
+```
+
+##### Response
+(The `message` contains the path from where the report can be downloaded.)
+```json
+{
+    "code": 201,
+    "message": "localhost/repo/api/v1/report/35",
+    "type": "INFO"
+}
+```
