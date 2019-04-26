@@ -65,8 +65,8 @@ A request similar to following cURL call can be used to generate a new token:
 
 #### Request
 ```bash
-curl -X POST \
-  "http://localhost/repo/api/v1/tokens" \
+curl -L -X POST \
+  "https://fossology-server.com/api/v1/tokens" \
   -H  "Content-Type: application/json" \
   -d "{\"username\":\"john\",\"password\":\"awesomepassword\",\"token_name\":\"awesometoken\",\"token_scope\":\"read\",\"token_expire\":\"2019-04-24\"}"
 ```
@@ -88,7 +88,7 @@ The user must include the **"Authorization"** header with the **Bearer <JWT>** a
 
 #### Sample request
 ```bash
-curl -X GET "http://localhost/repo/api/v1/uploads"
+curl -L -X GET "https://fossology-server.com/api/v1/uploads"
   -H "Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiIxMzIuMTg2LjEzNy4xOTAiLCJhdWQiOiIxMzIuMTg2LjEzNy4xOTAiLCJleHAiOjE1NTU1MjU3OTksIm5iZiI6MTU1NTI2NjYwMCwianRpIjoiTWk0eE5qQT0iLCJzY29wZSI6IndyaXRlIn0.IFKfYjOzroQSfRpkAnVf-bn-C1rTHquAK_QJt3Jie-A"
 ```
 
@@ -106,8 +106,8 @@ Let's generate a new JWT for the rest of the steps:
 
 ##### Request
 ```bash
-curl -X POST \
-  http://localhost/repo/api/v1/tokens \
+curl -L -X POST \
+  https://fossology-server.com/api/v1/tokens \
   -H 'Content-Type: application/x-www-form-urlencoded' \
   -d 'username=fossy&password=fossy&token_name=myToken&token_scope=write&token_expire=2019-03-20'
 ```
@@ -124,8 +124,8 @@ Let's upload a package to the server:
 
 ##### Request
 ```bash
-curl -X POST \
-  "http://localhost/repo/api/v1/uploads" \
+curl -L -X POST \
+  "https://fossology-server.com/api/v1/uploads" \
   -H "folderId: 1" \
   -H "uploadDescription: Test Upload" \
   -H "public: public" \
@@ -148,8 +148,8 @@ curl -X POST \
 **Note:** Uploading a new file will just trigger `ununpack` and `adj2nest` agents. Other agents need to be scheduled in a separate request.
 ##### Request
 ```bash
-curl -X GET \
-  "http://localhost/repo/api/v1/uploads" \
+curl -L -X GET \
+  "https://fossology-server.com/api/v1/uploads" \
   -H "Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJsb2NhbGhvc3QiLCJhdWQiOiJsb2NhbGhvc3QiLCJleHAiOjE1NTgzNzY5OTksIm5iZiI6MTU1NjEzMDYwMCwianRpIjoiTlM0eiIsInNjb3BlIjoid3JpdGUifQ.MaQ98AwRs6zlBgB8cEJJiLfzAX0MiJJqzlIgmRGEgR4"
 ```
 
@@ -184,8 +184,8 @@ Let's schedule all agents for the new upload.
 
 ##### Request
 ```bash
-curl -X POST \
-  http://localhost/repo/api/v1/jobs \
+curl -L -X POST \
+  https://fossology-server.com/api/v1/jobs \
   -H 'Content-Type: application/json' \
   -H 'folderId: 1' \
   -H 'uploadId: 11' \
@@ -230,8 +230,8 @@ Generating and downloading reports is a two step process. The first request will
 
 ##### Request
 ```bash
-curl -X GET \
-  http://localhost/repo/api/v1/report \
+curl -L -X GET \
+  https://fossology-server.com/api/v1/report \
   -H 'Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJsb2NhbGhvc3QiLCJhdWQiOiJsb2NhbGhvc3QiLCJleHAiOjE1NTgzNzY5OTksIm5iZiI6MTU1NjEzMDYwMCwianRpIjoiTlM0eiIsInNjb3BlIjoid3JpdGUifQ.MaQ98AwRs6zlBgB8cEJJiLfzAX0MiJJqzlIgmRGEgR4' \
   -H 'reportFormat: unifiedreport' \
   -H 'uploadId: 11'
@@ -242,7 +242,7 @@ curl -X GET \
 ```json
 {
     "code": 201,
-    "message": "localhost/repo/api/v1/report/35",
+    "message": "fossology-server.com/api/v1/report/35",
     "type": "INFO"
 }
 ```
