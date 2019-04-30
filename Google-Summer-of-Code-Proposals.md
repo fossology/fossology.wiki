@@ -65,6 +65,8 @@ FOSSology finds licensing statements in OSS Software. In some cases, multiple li
 
 Since the FOSSology agents find licenses and also the user can conclude licensees, there will b a definitive set of licenses for a package. Then, functionality could compute conflicts between the licenses and show this in the UI as well write it to the unified report.
 
+Good read: https://dwheeler.com/essays/floss-license-slide.html
+
 ### Integration with ClearlyDefined.io
 
 Clearly defined is a project for collecting metadata about published software. This metadata shall help, among other things, for achieving OSS license compliance. More info can be found at:
