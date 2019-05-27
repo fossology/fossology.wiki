@@ -76,6 +76,8 @@ Clearly defined is a project for collecting metadata about published software. T
 
 FOSSology could connect to the ClearlyDefined REST API. This could be done using an agent that queries the license metadata displayed by ClearlyDefined. Moreover the analysis functionality of FOSSology leads to new license metadata which could lead to a new contribution to clearly defined. The task for FOSSology would be to download metadata of clearly defined by using an agent and display this in FOSSology. At the same time anew analysis results of the FOSSology software will be processed for uploading this as new metadata as "data curation" 
 
+[GSOC-2019-clearlydefinedio](GSOC-2019-clearlydefinedio)
+
 ### Collect Wisdom to Auto-Conclude Licensing
 
 FOSSology is an analysis tool to assess the licensing information. Like the SPDX data model there is a difference between licenses found by scanners and licenses concluded, just because licensing can be ambiguous. So FOSSology works also in this split mode. However, due to the different facilities in FOSSology, there are a number of auto conclusion options possible where there could be auto conclusions:
@@ -101,8 +103,6 @@ Search in FOSSology needs to be enhanced: currently, it is not nice to search fo
 ### REST API
 
 Extend the REST API: align it with Richardson model level 3: t.b.d.
-
-
 
 ### New Job Management UI
 
