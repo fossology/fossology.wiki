@@ -1,5 +1,7 @@
-# User Manual
+# Using FOSSology
 
-# Deployment and Administration
+# Installation
+
+# Administration
 
 # Development
