@@ -1,3 +1,7 @@
+# New information since PHP7.2
+
+Since PHP 7.2 Object is a reserved word. Please check the changes introduced in pull request [#1180](https://github.com/fossology/fossology/pull/1180).
+
 ### Why should I use the object baseclass?
 
 The object baseclass allows to have more readable classname access which is indifferent of name changes.
