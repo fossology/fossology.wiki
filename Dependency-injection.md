@@ -2,7 +2,7 @@
 
 Dependency injection is used to create singleton objects and their dependencies automatically. This is very useful when global objects should be available in a variety of objects.
 
-Fossology currently uses the [[symfony dependency injection |http://symfony.com/doc/current/components/dependency_injection/introduction.html]] version 2.5.*.
+Fossology currently uses the [symfony dependency injection](http://symfony.com/doc/current/components/dependency_injection/introduction.html) version v3.3.18.
 
 The objects and their dependencies are configured in the XML file 
 
@@ -11,7 +11,7 @@ src/lib/php/services.xml
 ```
 
 A simple example of the configuration would be:
-```
+```xml
 <container xmlns="http://symfony.com/schema/dic/services">
 
     <services>
@@ -29,7 +29,7 @@ The dependency injection container is created in the file src/lib/php/common-con
 
 It can be used anywhere in the application like in the following example:
 
-```
+```php
   global $container;
   $dbManager = $container->get('db.manager');
 ```
