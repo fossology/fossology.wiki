@@ -1,4 +1,9 @@
 # Basic guide to FOSSology REST API
+## OAS3 document
+The API is documented in OpenAPISpecification 3.0.0 and the document is stored at [src/www/ui/api/documentation/openapi.yaml](https://github.com/fossology/fossology/blob/master/src/www/ui/api/documentation/openapi.yaml).
+
+The document can be loaded directly in Swagger UI.
+
 ## Overview
 This guide will help you to get started with the FOSSology's REST API
 ### HTTP Verbs
