@@ -1,6 +1,22 @@
 Welcome to the FOSSology Wiki!
 
-# Contact
+FOSSology is about OSS license compliance. It provides you with
+
+* A set of command line tools
+* A Web server application
+
+for performing a number of scans, analyses and tasks when it comes to OSS license compliance:
+
+* Scanning for licenses
+* Scanning for copyright statements, also including finding e-mails, URLs or author statements
+* Scanning for ECC relevant statements
+* Reporting on the licensing situation, including writing SPDX files
+* Reviewing licensing situation, including importing SPDX for reviewing external license information
+* Managing licenses and their obligations, including reporting on obligations resulting from licensing of a component
+
+Please find more general information on the main [FOSSology home page](https://www.fossology.org/).
+
+## Contact and Information
 
 The following table lists the main sources of information as well as the main ways to contact the fossology community
 
@@ -15,7 +31,7 @@ The following table lists the main sources of information as well as the main wa
 | Slack Channel Invitation Link | [Sharable join link to join](https://join.slack.com/t/fossology/shared_invite/enQtNzI0OTEzMTk0MjYzLTYyZWQxNDc0N2JiZGU2YmI3YmI1NjE4NDVjOGYxMTVjNGY3Y2MzZmM1OGZmMWI5NTRjMzJlNjExZGU2N2I5NGY) | that should bring you in |
 | IRC | Yes, there is a channel on IRC ... | not sure if it still used |
 
-## FOSSology Contribution
+## Contribute to FOSSology
 
 There are many ways to contribute to FOSSology. If you are a developer and want to submit code, start by discussing what you want to do on our developer mailing list fossology-devel@fossology.org. Submit your patches there or as a pull request.
 
