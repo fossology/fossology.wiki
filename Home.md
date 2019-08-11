@@ -6,22 +6,31 @@ The following table lists the main sources of information as well as the main wa
 
 | Name | URL | Remarks |
 | --- | --- | --- |
-| Main home page | https://www.fossology.org | main home page with general info |
+| Main home page | https://www.fossology.org/ | main home page with general info |
 | Project @ Github | https://github.com/fossology/fossology | where the music plays |
 | Main mailing list | fossology@fossology.org | for users discussion about using it |
 | Developer mailing list | fossology-devel@fossology.org | for developers, discussion about developing |
 | Organisers mailing list | fossology-steerign@fossology.org | to reach persons who are involved into organisation of the project |
-| Slack Channel | https://fossology.slack.com | the main chat spot |
+| Slack Channel | https://fossology.slack.com/ | the main chat spot |
 | Slack Channel Invitation Link | [Sharable join link to join](https://join.slack.com/t/fossology/shared_invite/enQtNzI0OTEzMTk0MjYzLTYyZWQxNDc0N2JiZGU2YmI3YmI1NjE4NDVjOGYxMTVjNGY3Y2MzZmM1OGZmMWI5NTRjMzJlNjExZGU2N2I5NGY) | that should bring you in |
 | IRC | Yes, there is a channel on IRC ... | not sure if it still used |
 
-## FOSSology Documentation
+## FOSSology Contribution
 
 There are many ways to contribute to FOSSology. If you are a developer and want to submit code, start by discussing what you want to do on our developer mailing list fossology-devel@fossology.org. Submit your patches there or as a pull request.
 
 Once we know you a little better and trust your patches, we will give you commit access. You must agree with our licensing choice. All code is under GPL-2.0. If you want your copyright to appear in the code, put it in your patch.
 
-## Contributing to FOSSology
+But besides code, you may want to consider the following ways to support the project as well:
+
+* Star it on Github!
+* Give a presentation about FOSSology
+* Explain it to your friends, colleagues
+* If you are using FOSSology regularly consider putting your logo on the [FOSSology home page](https://www.fossology.org/)
+* Write documentation
+* Submit issues about what you found about it
+
+## Get Started with Development
 
 * [[Download Source via Git]]
 * [[Install from Source]]
