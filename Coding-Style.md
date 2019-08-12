@@ -293,12 +293,10 @@ function initPrioClick() {
       myKey = 0;
       myVal = 0;
       return;
-    }
-    else if (yourKey === myKey) {
+    } else if (yourKey === myKey) {
       myKey = 0;
       myVal = 0;
-    }
-    else {
+    } else {
       myKey = elementData[0];  //upload_pk
       myVal = elementData[1];  //priority
     }
