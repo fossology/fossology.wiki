@@ -3,7 +3,7 @@
 
 
 
-## More Useful SQL Commands
+## Useful SQL Commands
 
 These are examples of SQL statements you might find handy. Don't forget to substitute real values for the example values given. For example, if the query says "upload_fk=456", you need to replace 456 with your upload value.
 
@@ -37,7 +37,7 @@ delete from bucket_file where pfile_fk in (select distinct(pfile_fk) as pf from 
 delete from bucket_container where uploadtree_fk in (select uploadtree_pk from uploadtree where upload_fk=97);
 ```
 
-# Bucket Selects
+## Bucket SQL Commands
 
 Bucket results are stored in two tables, bucket_file and bucket_container.
 
