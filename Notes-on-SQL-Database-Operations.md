@@ -1,6 +1,16 @@
 ## Notes on Query Optimization
 
+When experiencing performance problems:
 
+* extract the query
+* try to run every element of the query alone and see which is taking most time
+* try to run the query with individual constraints deactivated and try to see which of the constraints is taking much time
+
+If the element that takes out time is identified:
+
+* check the indices
+* check if columns a,b can be made an index
+* check if columns a,b,c can be made an index
 
 
 ## Useful SQL Commands
