@@ -97,8 +97,7 @@ Infrastructure for the application is comprised by the database, the Web server,
 * [[Database]], the general setup.
 * [[fossology-gold the master database schema]]
 * [[License Ref Table]]
-* [[Useful SQL Commands for Buckets]]
-* [[More Useful SQL Commands]]
+* [[Notes on SQL Database Operations]]
 * [[DbManager]] for PHP
 * [[DbManager-c]], for the C-Agents
 
