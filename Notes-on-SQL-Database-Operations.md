@@ -47,7 +47,7 @@ Table bucket_container is used to relate uploadtree_pk's to a bucket. This table
 
 is used when the uploadtree_pk has no pfile. For example, directories.
 
-## Selecting bucket_file records
+### Selecting bucket_file records
 
 ```SQL
 select distinct bucket_file.pfile_fk, ufile_name, bucket_fk
@@ -117,7 +117,7 @@ select distinct bucket_file.pfile_fk, ufile_name, bucket_fk, bucket_name,
    and bucket_fk=bucket_pk;
 ```
 
-## Selecting bucket_container records
+### Selecting bucket_container records
 
 The same query for bucket_container is:
 
