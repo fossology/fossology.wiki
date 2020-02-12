@@ -36,7 +36,7 @@ On centos7 the fo-installdeps script does not (yet) install the development tool
 
 Composer is a PHP package management tool which is not installable as package on some Linux distros, therefore we need to install it at some versions of the fossology master (the composer installation needed some adjustments over some time):
 
-```bash
+```
 # ./utils/install_composer.sh
 ```
 
