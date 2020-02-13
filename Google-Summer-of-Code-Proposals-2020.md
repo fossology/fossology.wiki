@@ -80,7 +80,7 @@ Search in FOSSology needs to be enhanced: currently, it is not nice to search fo
 
 ### REST API
 
-Extend the REST API: align it with Richardson model level 3: t.b.d.
+Extend the REST API: align it with Richardson model level 3: https://martinfowler.com/articles/richardsonMaturityModel.html#level3
 
 ### License change detection
 
