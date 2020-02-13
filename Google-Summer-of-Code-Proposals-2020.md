@@ -82,13 +82,6 @@ Search in FOSSology needs to be enhanced: currently, it is not nice to search fo
 
 Extend the REST API: align it with Richardson model level 3: t.b.d.
 
-### Snippet scanner (experimental)
-
-A snippet scanner is used to do code plagiarism check which can show which part of file has been seen in some other file. The knowledge base required for such project can be huge thus for now, we can reuse the files stored in FOSSology itself from previous uploads.
-So, if a file is seen by FOSSology before (partial or full match) then a flag will be generated linking to the matched file.
-
-**Note:** FOSSology already have integration with Software Heritage where a full match with an Open Source file is done.
-
 ### License change detection
 
 As the software evolves in time, so does their licensing. A scenario where a package (say "mylib-v1.2") was scanned by FOSSology and cleaned by a clearing team. The new version of the package (say "mylib-v1.5") was released and uploaded again to FOSSology for clearing. Now, another metric can be generated showing the files from both packages against the change in licensing per file (addition, removal, change of license or new file).
