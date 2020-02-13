@@ -19,6 +19,7 @@ If you are interested in an application - great! We encourage your application. 
 * try to install fossology, either using vagrant or docker
 * read the proposed topics
 * use the mailing list fossology-devel@fossology.org or contact proposed mentors for further steps
+* [Slack invite link](https://join.slack.com/t/fossology/shared_invite/enQtNzI0OTEzMTk0MjYzLTYyZWQxNDc0N2JiZGU2YmI3YmI1NjE4NDVjOGYxMTVjNGY3Y2MzZmM1OGZmMWI5NTRjMzJlNjExZGU2N2I5NGY)
 * if you are interested in trying to make contributions, see out issues with the label [ready for newbies](https://github.com/fossology/fossology/issues?q=is%3Aopen+is%3Aissue+label%3A%22ready+for+newbies%22). Maybe you could sort out the workflow and make a first pull request.
 
 #### Mentors
