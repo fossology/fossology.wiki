@@ -23,7 +23,7 @@ If you are interested in an application - great! We encourage your application. 
 
 #### Mentors
 
-So far, the following users have oouted themselves
+So far, the following users have opted themselves
 
 * @ag4ums
 * @GMishx
