@@ -57,8 +57,8 @@ But besides code, you may want to consider the following ways to support the pro
 * [[Git basic commands]]
 * [Chris Beam's Intro on Git Comments](http://chris.beams.io/posts/git-commit/)
 * [[New-at-FOSSology,-You-Could-...]]
-* GSOC 2019! - Find Our [[Google Summer of Code Proposals]] here
-
+* GSOC 2019! - Find Our [[Google Summer of Code Proposals 2019]] here
+* GSOC 2020! - Find Our [[Google Summer of Code Proposals 2020]] here
 ## Using FOSSology
 
 * [[Obligations management]]
