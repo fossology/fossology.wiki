@@ -36,7 +36,7 @@ Interested in becoming a mentor? please reach out to us!
   
 ## Topic Proposals
 
-### License compatibility Agent
+### License Compatibility Agent
 
 FOSSology finds licensing statements in OSS Software. In some cases, multiple licenses are found. Then there can be a problem if licensing is not compatible with each other in the same package. See following cases:
 
@@ -48,6 +48,14 @@ FOSSology finds licensing statements in OSS Software. In some cases, multiple li
 Since the FOSSology agents find licenses and also the user can conclude licensees, there will be a definitive set of licenses for a package. Then, functionality could compute conflicts between the licenses and show this in the UI as well write it to the unified report.
 
 Good read: https://dwheeler.com/essays/floss-license-slide.html
+
+| Category | Rating |
+| ---- | ---- |
+| Low Hanging Fruit | - |
+| Risk/Exploratory | *** |
+| Fun/Periphial | **|
+| Core Developemnt | *|
+| Infrastructure | - |
 
 ### Dashboard
 
