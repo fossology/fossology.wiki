@@ -1,0 +1,101 @@
+(transferred from https://github.com/fossology/fossology/issues/1587)
+
+## Intro
+
+We from the fossology project would like to apply for GSOC. Please see two main resources for finding out more FOSSology in general:
+
+* https://www.fossology.org
+* https://github.com/fossology/fossology/wiki
+
+## Interested in Application? - Getting Grip
+
+If you are interested in an application - great! We encourage your application. So the question is how to get started with the topic, just a few points:
+
+* check https://www.fossology.org and these Github pages
+* maybe check some initial intro at https://github.com/fossology/fossology/wiki/New-at-FOSSology%2C-You-Could-...
+* https://www.fossology.org/get-started/basic-workflow/
+* https://www.fossology.org/get-started/basic-training/
+* https://fossology.github.io/
+* try to install fossology, either using vagrant or docker
+* read the proposed topics
+* use the mailing list fossology-devel@fossology.org or contact proposed mentors for further steps
+* if you are interested in trying to make contributions, see out issues with the label [ready for newbies](https://github.com/fossology/fossology/issues?q=is%3Aopen+is%3Aissue+label%3A%22ready+for+newbies%22). Maybe you could sort out the workflow and make a first pull request.
+
+#### Mentors
+
+So far, the following users have oouted themselves
+
+* @ag4ums
+* @GMishx
+* @shaheemazmalmmd 
+* @mcjaeger
+* @sandipbhuyan
+
+Interested in becoming a mentor? please reach out to us!
+  
+## Topic Proposals
+
+### License compatibility Agent
+
+FOSSology finds licensing statements in OSS Software. In some cases, multiple licenses are found. Then there can be a problem if licensing is not compatible with each other in the same package. See following cases:
+
+* https://en.wikipedia.org/wiki/License_compatibility
+* https://wiki.creativecommons.org/wiki/Wiki/cc_license_compatibility
+* https://www.gnu.org/licenses/license-compatibility.html
+* https://github.com/Open-Source-Compliance/Sharing-creates-value/blob/defining-capability-map/Tooling-Landscape/Unanimous-Understanding/OC-Reference-Tooling-Capabilities-Glossary.md#compliance-checker
+
+Since the FOSSology agents find licenses and also the user can conclude licensees, there will be a definitive set of licenses for a package. Then, functionality could compute conflicts between the licenses and show this in the UI as well write it to the unified report.
+
+Good read: https://dwheeler.com/essays/floss-license-slide.html
+
+### Dashboard
+
+FOSSology generates large set of data which can be exported to some time-series database and visualized with help of different visualizer software.
+
+The basic idea is to write a script/agent which will run periodically on FOSSology DB and export following data which can be consumed by a time-series DB like Prometheus or InfluxDB:
+- No. of uploads stored in FOSSology at the time
+    - Upload should contain extra meta data like which group uploaded it, size, etc.
+- No. of unique upload hashes in FOSSoloy at the time
+- No. of times an agent was run.
+
+With help of such data, following visualizations will be easier on a tool like Grafana:
+- Line graph of uploads
+    - Which can be filtered based on group
+    - Also can show total file size stored by FOSSology for uploads
+- Line graph for agents (combined and individual)
+    - Can also show agent run duration
+
+### Rewrite FOSSology UI with Angular/bootstrap
+
+FOSSology is using jQuery-UI, datatable, etc. to generate the pages. These are running for long and FOSSology needs a fresh view. Idea is to rewrite the UI using new technologies like Angular, Bootstrap, Vue.js or ReactJS.
+
+FOSSology already have template based UI with the help of Symfony-Twig. May be it can be reused and improved.
+
+## More Proposals (Partly Work-in-Progress)
+
+### New Search
+
+Search in FOSSology needs to be enhanced: currently, it is not nice to search for a file / folder / upload. Not even considering "all packages which contain a license X", right now the search only applies to file based search and both the interface for posing queries as well as the result view is "very technical". Another area of search enhancements would be a search REST interface.
+
+### REST API
+
+Extend the REST API: align it with Richardson model level 3: t.b.d.
+
+### Snippet scanner (experimental)
+
+A snippet scanner is used to do code plagiarism check which can show which part of file has been seen in some other file. The knowledge base required for such project can be huge thus for now, we can reuse the files stored in FOSSology itself from previous uploads.
+So, if a file is seen by FOSSology before (partial or full match) then a flag will be generated linking to the matched file.
+
+**Note:** FOSSology already have integration with Software Heritage where a full match with an Open Source file is done.
+
+### License change detection
+
+As the software evolves in time, so does their licensing. A scenario where a package (say "mylib-v1.2") was scanned by FOSSology and cleaned by a clearing team. The new version of the package (say "mylib-v1.5") was released and uploaded again to FOSSology for clearing. Now, another metric can be generated showing the files from both packages against the change in licensing per file (addition, removal, change of license or new file).
+
+It can generated a table like:
+| File path | mylib-v1.2 | mylib-v1.5 |
+| :--- | :--- | :--- |
+| path/to/file| MIT | MIT |
+| path/to/file2 | MIT,BSD | MIT |
+| path/to/file3 | GPL-2.0 | GPL-3.0 |
+| path/to/new-file | | BSD |
