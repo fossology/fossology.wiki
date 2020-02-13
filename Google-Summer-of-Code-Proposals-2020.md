@@ -54,7 +54,7 @@ Good read: https://dwheeler.com/essays/floss-license-slide.html
 | Low Hanging Fruit | - |
 | Risk/Exploratory | *** |
 | Fun/Periphial | **|
-| Core Developemnt | *|
+| Core Development | *|
 | Infrastructure | - |
 
 ### Dashboard
@@ -74,11 +74,25 @@ With help of such data, following visualizations will be easier on a tool like G
 - Line graph for agents (combined and individual)
     - Can also show agent run duration
 
+| Category | Rating |
+| ---- | ---- |
+| Low Hanging Fruit | - |
+| Risk/Exploratory | *** |
+| Fun/Periphial | *** |
+| Core Development | *|
+| Project Infrastructure | - |
+
 ### Rewrite FOSSology UI with Angular/bootstrap
 
-FOSSology is using jQuery-UI, datatable, etc. to generate the pages. These are running for long and FOSSology needs a fresh view. Idea is to rewrite the UI using new technologies like Angular, Bootstrap, Vue.js or ReactJS.
+FOSSology already have template based UI with the help of Symfony-Twig. In addition, FOSSology is using jQuery-UI, datatable, etc. to generate the pages. These are running for long and FOSSology needs a fresh view. Idea is to rewrite the UI using new technologies like Angular, Bootstrap, Vue.js or ReactJS. The twig-based templating could be considered for reuse.
 
-FOSSology already have template based UI with the help of Symfony-Twig. May be it can be reused and improved.
+| Category | Rating |
+| ---- | ---- |
+| Low Hanging Fruit | - |
+| Risk/Exploratory | * |
+| Fun/Periphial | * |
+| Core Development | *** |
+| Project Infrastructure | - |
 
 ## More Proposals (Partly Work-in-Progress)
 
