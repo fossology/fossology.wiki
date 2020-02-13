@@ -94,11 +94,41 @@ FOSSology already have template based UI with the help of Symfony-Twig. In addit
 | Core Development | *** |
 | Project Infrastructure | - |
 
-## More Proposals (Partly Work-in-Progress)
-
 ### New Search
 
-Search in FOSSology needs to be enhanced: currently, it is not nice to search for a file / folder / upload. Not even considering "all packages which contain a license X", right now the search only applies to file based search and both the interface for posing queries as well as the result view is "very technical". Another area of search enhancements would be a search REST interface.
+Search in FOSSology needs to be enhanced: currently, it is not nice to search for a file / folder / upload. Not even considering "all packages which contain a license X".
+
+Right now the search only applies to filename-based search and both the interface for posing queries as well as the result view is "very technical". Moreover criteria cannot be combined.
+
+Another additional area of search enhancements would be a search REST interface.
+
+| Category | Rating |
+| ---- | ---- |
+| Low Hanging Fruit | ** |
+| Risk/Exploratory | * |
+| Fun/Periphial | ** |
+| Core Development | ** |
+| Project Infrastructure | - |
+
+### Autoversioning and Packaging
+
+This is a bigger infrastructure topic which is tied also to the technologies already used by the project (Github, travis-ci): Two basic things:
+
+* every commit to master creates a new version, at patch level. Project can manually decide to make a minor/major version jump. 
+
+* Every version generates package that should be made available somehow.
+
+While this can be done quickly at a minimum level, there are a number of details to make this right.
+
+| Category | Rating |
+| ---- | ---- |
+| Low Hanging Fruit | ** |
+| Risk/Exploratory | * |
+| Fun/Periphial | ** |
+| Core Development | - |
+| Project Infrastructure | *** |
+
+## Other Proposals (Partly Work-in-Progress)
 
 ### REST API
 
