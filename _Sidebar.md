@@ -11,3 +11,7 @@
 # Administration
 
 # Development
+
+# GSoC Proposals
+- [[Google Summer of Code Proposals 2020]]
+- [[Google Summer of Code Proposals 2019]]
