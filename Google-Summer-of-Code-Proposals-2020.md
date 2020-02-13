@@ -114,11 +114,11 @@ Another additional area of search enhancements would be a search REST interface.
 
 This is a bigger infrastructure topic which is tied also to the technologies already used by the project (Github, travis-ci): Two basic things:
 
-* every commit to master creates a new version, at patch level. Project can manually decide to make a minor/major version jump. 
+* Every commit to master creates a new version, at patch level. Project can manually decide to make a minor/major version jump. 
 
 * Every version generates package that should be made available somehow.
 
-While this can be done quickly at a minimum level, there are a number of details to make this right.
+While this can be done quickly at a minimum level, there are a number of details to make this right. For example, the packaging should also pull changelog and documentation (user documentation and REST) automatically into the distributed software.
 
 | Category | Rating |
 | ---- | ---- |
