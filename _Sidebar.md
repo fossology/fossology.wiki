@@ -1,17 +1,17 @@
-# Getting Started
+## Getting Started
 
-# Installation
+## Installation
 - [[Install from Source]]
 - [[Composer]]
 - [[Building Fossology using pbuilder]]
 - [[FOSSology Debian Package Process]]
 
-# Using
+## Using
 
-# Administration
+## Administration
 
-# Development
+## Development
 
-# GSoC Proposals
+## GSoC Proposals
 - [[Google Summer of Code Proposals 2020]]
 - [[Google Summer of Code Proposals 2019]]
