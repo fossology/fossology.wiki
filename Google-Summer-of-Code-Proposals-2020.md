@@ -96,7 +96,7 @@ With help of such data, following visualizations will be easier on a tool like G
 | Core Development | *|
 | Project Infrastructure | - |
 
-### Rewrite FOSSology UI with Angular/bootstrap
+### Rewrite FOSSology UI, for example, using Angular, Bootstrap, Vue.js or ReactJS
 
 FOSSology already have template based UI with the help of Symfony-Twig. In addition, FOSSology is using jQuery-UI, datatable, etc. to generate the pages. These are running for long and FOSSology needs a fresh view. Idea is to rewrite the UI using new technologies like Angular, Bootstrap, Vue.js or ReactJS. The twig-based templating could be considered for reuse.
 
