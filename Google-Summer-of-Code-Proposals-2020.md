@@ -2,7 +2,7 @@
 
 ## Important News!
 
-We will offer out first telco call on
+We will offer out first telco call "First Contact Session" on
 
 > Thursday, Feb 27th 2020 at 12:30 UTC, 13:30 CET, 18:00 IST, , 20:30 CST, 7:30 ET
 
