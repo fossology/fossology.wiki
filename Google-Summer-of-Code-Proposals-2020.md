@@ -166,7 +166,7 @@ It can generated a table like:
 | path/to/file3 | GPL-2.0 | GPL-3.0 |
 | path/to/new-file | | BSD |
 
-### Telco Call: Questions
+# Telco Call: Questions
 
 At the scheduled time click to join the voice, video or screen sharing session:
 
