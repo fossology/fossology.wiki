@@ -1,5 +1,15 @@
 (transferred from https://github.com/fossology/fossology/issues/1587)
 
+## Important News!
+
+We will offer out first telco call on
+
+> Thursday, Feb 27th 2020 at 12:30 UTC, 13:30 CET, 18:00 IST, , 20:30 CST, 7:30 ET
+
+If you have questions, please consider joining in. If it is does not work for you, consider contacting us via slack.
+
+Please see dial-in details at the end of this page.
+
 ## Intro
 
 We from the fossology project would like to apply for GSOC. Please see two main resources for finding out more FOSSology in general:
@@ -155,3 +165,252 @@ It can generated a table like:
 | path/to/file2 | MIT,BSD | MIT |
 | path/to/file3 | GPL-2.0 | GPL-3.0 |
 | path/to/new-file | | BSD |
+
+### Telco Call: Questions
+
+At the scheduled time click to join the voice, video or screen sharing session:
+
+Join using the Circuit Desktop App or mobile app: 
+circuit://circuit.siemens.com/guest?token=03c07e30-3e55-4bc1-a417-0ec418152055
+
+Join using the Circuit web client or mobile app:
+https://circuit.siemens.com/guest?token=03c07e30-3e55-4bc1-a417-0ec418152055
+
+To enjoy the best possible experience while working with Circuit on your desktop computer, try Circuit Desktop App, Chrome or Firefox.
+
+To participate in a voice-only conference, dial one of the following numbers.
+
+PIN 3965 9097 61 #
+
+Join via voice-only. Your microphone will be muted. Press *3 to unmute it.
+
+Frequently used dial-in numbers: 
+
+Canada (English): +19292704096 
+   tel:+19292704096,,3965909761#
+
+China, Peoples Republic (中文): 4008198763 
+   tel:4008198763,,3965909761#
+
+Germany (Deutsch): +498923128020 
+   tel:+498923128020,,3965909761#
+
+Spain (Español): +34912158038 
+   tel:+34912158038,,3965909761#
+
+United Kingdom (English): +442076606076 
+   tel:+442076606076,,3965909761#
+
+United States (English): +19292704096 
+   tel:+19292704096,,3965909761#
+
+
+
+All dial-in numbers:
+
+Argentina (Español): +541159842552 
+   tel:+541159842552,,3965909761#
+
+Australia (English): +61282784325 
+   tel:+61282784325,,3965909761#
+
+Austria (Deutsch): +4313602774621 
+   tel:+4313602774621,,3965909761#
+
+Belgium (English): +3226200317 
+   tel:+3226200317,,3965909761#
+
+Brazil (English): +551138788268 
+   tel:+551138788268,,3965909761#
+
+Bulgaria (English): +35929358238 
+   tel:+35929358238,,3965909761#
+
+Canada (Français): +18887768707 
+   tel:+18887768707,,3965909761#
+
+Canada (English): +18887768708 
+   tel:+18887768708,,3965909761#
+
+Canada (English): +19292704096 
+   tel:+19292704096,,3965909761#
+
+Canada (Français): +15148412132 
+   tel:+15148412132,,3965909761#
+
+Chile (Español): +56226188362 
+   tel:+56226188362,,3965909761#
+
+China, Peoples Republic (中文): 4008198763 
+   tel:4008198763,,3965909761#
+
+Colombia (Español): +5714864866 
+   tel:+5714864866,,3965909761#
+
+Costa Rica (Español): +50625397362 
+   tel:+50625397362,,3965909761#
+
+Croatia (English): +38517776197 
+   tel:+38517776197,,3965909761#
+
+Czech Republic (English): +420225382900 
+   tel:+420225382900,,3965909761#
+
+Denmark (English): +4535158116 
+   tel:+4535158116,,3965909761#
+
+Dominican Republic (Español): +18299566315 
+   tel:+18299566315,,3965909761#
+
+Ecuador (Español): +1800000742 
+   tel:+1800000742,,3965909761#
+
+El Salvador (Español): +50321367565 
+   tel:+50321367565,,3965909761#
+
+Estonia (English): +3726868885 
+   tel:+3726868885,,3965909761#
+
+Finland (English): +358981710072 
+   tel:+358981710072,,3965909761#
+
+France (Français): +33185148486 
+   tel:+33185148486,,3965909761#
+
+Germany (Deutsch): +498923128020 
+   tel:+498923128020,,3965909761#
+
+Greece (English): +302111809487 
+   tel:+302111809487,,3965909761#
+
+Guatemala (Español): +50223661200 
+   tel:+50223661200,,3965909761#
+
+Hungary (English): +3614292267 
+   tel:+3614292267,,3965909761#
+
+Indonesia (English): +622150851722 
+   tel:+622150851722,,3965909761#
+
+Ireland (English): +35315339866 
+   tel:+35315339866,,3965909761#
+
+Israel (English): +97237207564 
+   tel:+97237207564,,3965909761#
+
+Italy (Italiano): +390699748020 
+   tel:+390699748020,,3965909761#
+
+Japan (English): +81366344738 
+   tel:+81366344738,,3965909761#
+
+Kazakhstan (English): +77273122918 
+   tel:+77273122918,,3965909761#
+
+Korea South (English): +82264108576 
+   tel:+82264108576,,3965909761#
+
+Latvia (English): +37166163137 
+   tel:+37166163137,,3965909761#
+
+Lithuania (English): +37052141723 
+   tel:+37052141723,,3965909761#
+
+Luxembourg (Français): +35227300013 
+   tel:+35227300013,,3965909761#
+
+Malaysia (English): +60320535108 
+   tel:+60320535108,,3965909761#
+
+Mexico (Español): +525550912420 
+   tel:+525550912420,,3965909761#
+
+Morocco (English): +212520480311 
+   tel:+212520480311,,3965909761#
+
+Netherlands (English): +31207219093 
+   tel:+31207219093,,3965909761#
+
+Norway (English): +4723500290 
+   tel:+4723500290,,3965909761#
+
+Oman (English): +96880074490 
+   tel:+96880074490,,3965909761#
+
+Oman (English): 80074490 
+   tel:80074490,,3965909761#
+
+Pakistan (English): +92518108858 
+   tel:+92518108858,,3965909761#
+
+Peru (Español): +5117087113 
+   tel:+5117087113,,3965909761#
+
+Philippines (English): +63283953534 
+   tel:+63283953534,,3965909761#
+
+Poland (English): +48225048376 
+   tel:+48225048376,,3965909761#
+
+Portugal (English): +351210608117 
+   tel:+351210608117,,3965909761#
+
+Romania (English): +40311305020 
+   tel:+40311305020,,3965909761#
+
+Russian Federation (Русский): +73433511796 
+   tel:+73433511796,,3965909761#
+
+Russian Federation (Русский): +74232492964 
+   tel:+74232492964,,3965909761#
+
+Russian Federation (Русский): +74957459864 
+   tel:+74957459864,,3965909761#
+
+Russian Federation (Русский): +78127186937 
+   tel:+78127186937,,3965909761#
+
+Singapore (English): +6563131571 
+   tel:+6563131571,,3965909761#
+
+Slovakia (English): +421250112159 
+   tel:+421250112159,,3965909761#
+
+Slovenia (English): +38616002736 
+   tel:+38616002736,,3965909761#
+
+South Africa (English): +27118446101 
+   tel:+27118446101,,3965909761#
+
+Spain (Español): +34912158038 
+   tel:+34912158038,,3965909761#
+
+Sweden (English): +46851992037 
+   tel:+46851992037,,3965909761#
+
+Switzerland (English): +41225675325 
+   tel:+41225675325,,3965909761#
+
+Thailand (English): +6621040793 
+   tel:+6621040793,,3965909761#
+
+Turkey (English): +902123755830 
+   tel:+902123755830,,3965909761#
+
+United Arab Emirates (English): 800035704335 
+   tel:800035704335,,3965909761#
+
+United Kingdom (English): +442076606076 
+   tel:+442076606076,,3965909761#
+
+United States (English): +19292704096 
+   tel:+19292704096,,3965909761#
+
+Uruguay (Español): +59829028657 
+   tel:+59829028657,,3965909761#
+
+Venezuela (Español): +582123358895 
+   tel:+582123358895,,3965909761#
+
+Vietnam (English): +842844581451 
+   tel:+842844581451,,3965909761#
