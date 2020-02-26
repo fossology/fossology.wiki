@@ -1,5 +1,7 @@
 ### System Configuration and Tuning
 
+** IMPORTANT NOTICE ** if you see version numbers of Postgresql in the text or examples, it is just for the purpose of demonstration. It does not mean that you must install postgresql 8.4, for example. Postgresql version of current Debian and Ubuntu distros should do fine.
+
 This document is designed to help you get FOSSology installed and ready
 to use. Its intended audience is the system administrator who wants to
 quickly get a local FOSSology instance up and running, or a distribution
@@ -8,7 +10,7 @@ developer looking to create packages.
 For other system administrator documentation, see:
 http://www.fossology.org/projects/fossology/wiki/Sysadmin_Documentation
 
-#### Disk Space
+### Disk Space
 
 FOSSology stores uploaded data in a filesystem repository.  As you
 upload and analyze packages via FOSSology, the repository can grow very
