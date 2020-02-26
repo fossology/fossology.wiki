@@ -4,7 +4,7 @@
 
 We will offer out first telco call "First Contact Session" on
 
-> Thursday, Feb 27th 2020 at 12:30 UTC, 13:30 CET, 18:00 IST, , 20:30 CST, 7:30 ET
+> Thursday, Feb 27th 2020 at 12:30 UTC, 13:30 CET, 18:00 IST, 20:30 CST, 7:30 ET
 
 If you have questions, please consider joining in. If it is does not work for you, consider contacting us via slack.
 
@@ -147,6 +147,28 @@ While this can be done quickly at a minimum level, there are a number of details
 | Fun/Periphial | ** |
 | Core Development | - |
 | Project Infrastructure | *** |
+
+### Enhancement with ClearlyDefined.io (spasht)
+
+Clearly defined is a project for collecting metadata about published software. This metadata shall help, among other things, for achieving OSS license compliance. More info can be found at:
+* https://docs.clearlydefined.io
+* https://github.com/clearlydefined/clearlydefined
+* https://api.clearlydefined.io/api-docs/
+
+The spasht agent is already pulling the data from ClearlyDefined, following enhancements are required:
+1. Fetch the main license of the package.
+2. Push the curated data back to ClearlyDefined.io
+    * Would require understanding of the REST API
+
+**The goal of this project** is to contribute compliance metadata back to community.
+
+| Category | Rating |
+| ---- | ---- |
+| Low Hanging Fruit | ** |
+| Risk/Exploratory | - |
+| Fun/Periphial | *** |
+| Core Development | ** |
+| Project Infrastructure | * |
 
 ## Other Proposals (Partly Work-in-Progress)
 
