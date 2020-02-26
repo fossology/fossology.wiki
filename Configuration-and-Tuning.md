@@ -1,6 +1,6 @@
 ### System Configuration and Tuning
 
-** IMPORTANT NOTICE ** if you see version numbers of Postgresql in the text or examples, it is just for the purpose of demonstration. It does not mean that you must install postgresql 8.4, for example. Postgresql version of current Debian and Ubuntu distros should do fine.
+**IMPORTANT NOTICE** if you see version numbers of Postgresql in the text or examples, it is just for the purpose of demonstration. It does not mean that you must install postgresql 8.4, for example. Postgresql version of current Debian and Ubuntu distros should do fine.
 
 This document is designed to help you get FOSSology installed and ready
 to use. Its intended audience is the system administrator who wants to
