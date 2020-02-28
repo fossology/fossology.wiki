@@ -70,6 +70,7 @@ But besides code, you may want to consider the following ways to support the pro
 * [[Email notification configuration]]
 * [[Groups and Access Rights configuration]]
 * [[Improving IO performance]]
+* [[External authentication configuration]]
 
 ## Developer Documentation
 
