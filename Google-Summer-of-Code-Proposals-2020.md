@@ -170,6 +170,27 @@ The spasht agent is already pulling the data from ClearlyDefined, following enha
 | Core Development | ** |
 | Project Infrastructure | * |
 
+### FOSSology Server Job Dashboard
+
+FOSSology has a dashboard, but that is more for the data. In fact, if FOSSology runs as a server for multiple users. There are many jobs around. Depending on the utilisation, there are number of packages scanned and analysed and therefore plenty of jobs in the queue. Now comes the problem: FOSSology currently allows only to view own jobs or jobs with access rights for the referring upload. While this is consistent in terms of access restrictions, a normal user does not understand what is going on the Fossology server and why own tasks are being processed. Then, impatient users submit jobs again and again until they see some progress. But in fact they have worsened the Job situation.
+
+What would be required would be nice dashboard also for the tasks or scan jobs being processed in addition to the data / upload dashboard:
+
+* tasks in queue
+* which task are currently processed
+* who is doing what
+* better list, sort and filter capabilities than current job view
+
+In the ideal case some good UI elements are used to replace the flat tables without sorting and filtering currently in place.
+
+| Category | Rating |
+| ---- | ---- |
+| Low Hanging Fruit | ** |
+| Risk/Exploratory | - |
+| Fun/Periphial | ** |
+| Core Development | ** |
+| Project Infrastructure | - |
+
 ## Other Proposals (Partly Work-in-Progress)
 
 ### REST API
