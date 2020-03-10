@@ -220,6 +220,39 @@ It can generated a table like:
 | path/to/file3 | GPL-2.0 | GPL-3.0 |
 | path/to/new-file | | BSD |
 
+### Code Comment Extractor
+
+Currently used [comment extractor](https://github.com/amanjain97/code_comment/) for [atarashi](https://github.com/fossology/atarashi) is a fork of the [code comment](https://github.com/kelvintaywl/code_comment) that is not maintained anymore. So we would like to develop a new code comment extractor that can be used with atarashi as well as fossology.
+
+**The goal of this project**
+* Support for different other languages (eg.. python multiline comment, xml based languages)
+* removing control characters.
+* hosting it in pypi
+
+| Category | Rating |
+| ---- | ---- |
+| Low Hanging Fruit | - |
+| Risk/Exploratory | ** |
+| Fun/Periphial | * |
+| Core Development | *** |
+| Project Infrastructure | - |
+
+### Integrating Reuse
+
+Integrating [resue](https://reuse.software/) with fossology
+
+**The goal of this project**
+* check spdx compatible license and copyrights
+ 
+| Category | Rating |
+| ---- | ---- |
+| Low Hanging Fruit | - |
+| Risk/Exploratory | ** |
+| Fun/Periphial | ** |
+| Core Development | *** |
+| Project Infrastructure | - |
+
+
 # Telco Call: Questions
 
 At the scheduled time click to join the voice, video or screen sharing session:
