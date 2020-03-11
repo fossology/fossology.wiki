@@ -202,23 +202,10 @@ In the ideal case some good UI elements are used to replace the flat tables with
 | Core Development | ** |
 | Project Infrastructure | - |
 
-## Other Proposals (Partly Work-in-Progress)
-
 ### REST API
 
 Extend the REST API: align it with Richardson model level 3: https://martinfowler.com/articles/richardsonMaturityModel.html#level3
 
-### License change detection
-
-As the software evolves in time, so does their licensing. A scenario where a package (say "mylib-v1.2") was scanned by FOSSology and cleaned by a clearing team. The new version of the package (say "mylib-v1.5") was released and uploaded again to FOSSology for clearing. Now, another metric can be generated showing the files from both packages against the change in licensing per file (addition, removal, change of license or new file).
-
-It can generated a table like:
-| File path | mylib-v1.2 | mylib-v1.5 |
-| :--- | :--- | :--- |
-| path/to/file| MIT | MIT |
-| path/to/file2 | MIT,BSD | MIT |
-| path/to/file3 | GPL-2.0 | GPL-3.0 |
-| path/to/new-file | | BSD |
 
 ### Code Comment Extractor
 
@@ -249,7 +236,6 @@ Copyright and licensing is difficult, especially when reusing software from diff
 This specification defines a standardized method for declaring copyright and licensing for software projects.
 REUSE also helps in creating a bill of materials with just one simple command. 
 
-
 **The goal of this project**
 * check license and copyrights for each files of package.
 * List of files without licensing information, can to notified to the user of that package.  
@@ -266,6 +252,18 @@ Important links
 | Fun/Periphial | ** |
 | Core Development | *** |
 | Project Infrastructure | - |
+
+### License change detection
+
+As the software evolves in time, so does their licensing. A scenario where a package (say "mylib-v1.2") was scanned by FOSSology and cleaned by a clearing team. The new version of the package (say "mylib-v1.5") was released and uploaded again to FOSSology for clearing. Now, another metric can be generated showing the files from both packages against the change in licensing per file (addition, removal, change of license or new file).
+
+It can generated a table like:
+| File path | mylib-v1.2 | mylib-v1.5 |
+| :--- | :--- | :--- |
+| path/to/file| MIT | MIT |
+| path/to/file2 | MIT,BSD | MIT |
+| path/to/file3 | GPL-2.0 | GPL-3.0 |
+| path/to/new-file | | BSD |
 
 
 # Telco Call: Questions
