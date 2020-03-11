@@ -222,12 +222,16 @@ It can generated a table like:
 
 ### Code Comment Extractor
 
-Currently used [comment extractor](https://github.com/amanjain97/code_comment/) for [atarashi](https://github.com/fossology/atarashi) is a fork of the [code comment](https://github.com/kelvintaywl/code_comment) that is not maintained anymore. So we would like to develop a new code comment extractor that can be used with atarashi as well as fossology.
+Currently used [comment extractor](https://github.com/amanjain97/code_comment/) for [atarashi](https://github.com/fossology/atarashi) is a fork of the [code comment](https://github.com/kelvintaywl/code_comment) that is not maintained anymore. 
+So we would like to develop a new code comment extractor that can be used with atarashi as well as fossology.
 
 **The goal of this project**
-* Support for different other languages (eg.. python multiline comment, xml based languages)
-* removing control characters.
-* hosting it in pypi
+- (Initial goal)
+  * support for different other languages (eg.. python multiline comment, xml based languages)
+  * removing control characters.
+  * hosting it in pypi
+- (Final Goal)
+  * in fossology it should be able to separate out comments from code.
 
 | Category | Rating |
 | ---- | ---- |
@@ -239,10 +243,21 @@ Currently used [comment extractor](https://github.com/amanjain97/code_comment/) 
 
 ### Integrating Reuse
 
-Integrating [resue](https://reuse.software/) with fossology
+Integrating [REUSE](https://reuse.software/) with fossology
+
+Copyright and licensing is difficult, especially when reusing software from different projects that are released under         various different licenses. REUSE make it easier for you to declare the licenses under which your works are released, but they also make it easier for a computer to understand how your project is licensed.
+This specification defines a standardized method for declaring copyright and licensing for software projects.
+REUSE also helps in creating a bill of materials with just one simple command. 
+
 
 **The goal of this project**
-* check spdx compatible license and copyrights
+* check license and copyrights for each files of package.
+* List of files without licensing information, can to notified to the user of that package.  
+
+Important links
+- https://github.com/fsfe/reuse-tool
+- https://reuse.software/spec/
+- https://git.fsfe.org/reuse/tool
  
 | Category | Rating |
 | ---- | ---- |
