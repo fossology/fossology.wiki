@@ -2,9 +2,9 @@
 
 ## Important News!
 
-We will offer out first telco call "First Contact Session" on
+We will offer our telco call "GSoC Contact Session" on
 
-> Thursday, Feb 27th 2020 at 12:30 UTC, 13:30 CET, 18:00 IST, 20:30 CST, 7:30 ET
+> Every Thursday at 12:30 UTC, 13:30 CET, 18:00 IST, 20:30 CST, 7:30 ET
 
 If you have questions, please consider joining in. If it is does not work for you, consider contacting us via slack.
 
