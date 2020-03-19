@@ -202,11 +202,6 @@ In the ideal case some good UI elements are used to replace the flat tables with
 | Core Development | ** |
 | Project Infrastructure | - |
 
-### REST API
-
-Extend the REST API: align it with Richardson model level 3: https://martinfowler.com/articles/richardsonMaturityModel.html#level3
-
-
 ### Code Comment Extractor
 
 Currently used [comment extractor](https://github.com/amanjain97/code_comment/) for [atarashi](https://github.com/fossology/atarashi) is a fork of the [code comment](https://github.com/kelvintaywl/code_comment) that is not maintained anymore. 
@@ -264,7 +259,6 @@ It can generated a table like:
 | path/to/file2 | MIT,BSD | MIT |
 | path/to/file3 | GPL-2.0 | GPL-3.0 |
 | path/to/new-file | | BSD |
-
 
 # Telco Call: Questions
 
