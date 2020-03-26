@@ -100,6 +100,14 @@ $ rm -f php-vendor.tar.gz
 
 ##### 7. Start the fossology scheduler daemon
 
+On new systems with **systemd**
+
+```console
+# systemctl enable --now fossology
+```
+
+On old systems with **SysV**
+
 ```console
 # /etc/init.d/fossology start
 ```
