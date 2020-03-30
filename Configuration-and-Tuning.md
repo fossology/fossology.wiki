@@ -88,7 +88,6 @@ few of the more common settings you should consider changing. The integer
 values below are based on hypothetical system with *4GB* of RAM.
 
 ```
- #hba_file = 'ConfigDir/pg_hba.conf' # host-based authentication file
  listen_addresses = '*'              # listen to connections from all IPs
  max_connections = 50                # maximum number of client connections
                                      # allowed
