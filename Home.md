@@ -50,6 +50,7 @@ But besides code, you may want to consider the following ways to support the pro
 
 * [[Download Source via Git]]
 * [[Install from Source]]
+* [[Setup a Chroot environment]]
 * [[Documentation Generation]]
 * [[Reporting bugs]]
 * [[Definition of Done]]
