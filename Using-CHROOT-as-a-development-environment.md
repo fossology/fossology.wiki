@@ -1,8 +1,6 @@
-# Running Fossology inside a Chroot filesystem
-
 This page serves as guidelines to setup a Chroot environment to install and hack inside Fossology locally, on your own Linux machine.
 
-## Why ?
+# Why ?
 
 This how to lets you setup a working local Fossology environment on a Linux machine within minutes:
 - It's then easy to hack inside the source code and check the behaviour on your local host
@@ -10,7 +8,7 @@ This how to lets you setup a working local Fossology environment on a Linux mach
 - Your working state can be backed up, and shared
 - You can trash, refresh, maintain multiple Fossology setups simultaneously
 
-# Prepare
+# Prepare & Run
 
 ## Download and extract
 1. Setup a Debian based Chroot as pdescribed here: https://wiki.debian.org/chroot
@@ -52,7 +50,7 @@ make[1]: Entering directory '/opt/fossology/install'
 Regenerating variables list ...
 (...)
 ```
-
+# Run
 - You can start the services with `/root/start-stop.sh start` - see below
 - Browse to http://localhost/repo/
 - Login using default credentials: `fossy` / `fossy`
@@ -89,7 +87,7 @@ echo "Listening on port 80 ?"
 ss -lnp 'sport = 80'
 ```
 
-## Backup & share the Chroot
+# Backup & share the Chroot
 Before backing up, sharing, please consider that:
 - you may have installed you private SSH key
 - you may have configured Git with your credentials
