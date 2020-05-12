@@ -1,3 +1,7 @@
+# Note
+This page represents use cases and goals of REST API, not the REST API itself.
+To read about current REST API implementation, please refer to [FOSSology REST API](https://github.com/fossology/fossology/wiki/FOSSology-REST-API).
+
 ## API Use Cases
 
 For the beginning the focus use cases are:
