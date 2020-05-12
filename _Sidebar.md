@@ -7,6 +7,7 @@
 - [[FOSSology Debian Package Process]]
 
 ## Using
+- [[FOSSology REST API]]
 
 ## Administration
 
