@@ -25,6 +25,8 @@ The Username, email address and User description are taken from the environment 
 - `CONF_EXT_AUTH_ENV_MAIL=`
 - `CONF_EXT_AUTH_ENV_DESC=`
 
+Note that only the USER is mandatory for successful authentication.
+
 ### User auto-creation
 
 If the user logging in does not exist yet, it can be automatically added to the database.
