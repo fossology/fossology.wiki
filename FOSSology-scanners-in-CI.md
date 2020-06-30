@@ -1,8 +1,8 @@
-# License/Copyright scanning automation using FOSSology in GitLab CI
+# License/Copyright scanning automation using FOSSology in CI tools
 
 License and copyright scanning can be put into continuous job allowing developers to find out underlying license in the code and fix it as early as possible. This will greatly reduce the work at final clearance from OSS team and also will reduce rework need to be done in case of OSS license violation.
 
-To aid with the task, FOSSology CI runner image can be used with the GitLab CI. The image can be pulled from Docker Hub using `fossology/fossology:runner`
+To aid with the task, FOSSology CI scanner image can be used with the GitLab CI and Travis CI. The image can be pulled from Docker Hub using `fossology/fossology:scanner`
 
 ## Scanners in CI
 The current runner image ships with following scanners:
@@ -51,7 +51,7 @@ The file is a JSON document with two arrays:
   "licenses": [
     "GPL-2.0+",
     "GPL-2.0",
-    "LGPL-2.0+"
+    "LGPL-2.1+"
   ],
   "exclude": [
     "*/agent_tests/*",
@@ -60,11 +60,11 @@ The file is a JSON document with two arrays:
 }
 ```
 The above whitelist file will have the following effects on the scanning:
-1. The licenses `GPL-2.0+`, `GPL-2.0` and `LGPL-2.0+` will be ignored if found during a scan. You should place your main licenses here.
+1. The licenses `GPL-2.0+`, `GPL-2.0` and `LGPL-2.1+` will be ignored if found during a scan. You should place your main licenses here.
 1. Any file with `/agent_tests/` in its path will be ignored from scanning. Example of test cases being ignored.
 1. Any file under `src/vendor/` folder will be ignored from scanning. Example of development artifacts.
 
-## Setting up CI
+## Setting up GitLab CI
 The CI setup is pretty simple. However, there are some constraints which must be taken care of.
 
 ### The diff for the Merge Requests
@@ -80,6 +80,19 @@ Repo scan does not interact with other entities and thus do not require any othe
 ### Sample configuration
 The sample CI file can be found at [`utils/automation/.gitlab-ci.sample.yml`](https://github.com/fossology/fossology/blob/master/utils/automation/.gitlab-ci.sample.yml).
 
+## Setting up Travis CI
+The Travis CI does not require additional steps to be followed for public projects.
+
+### The diff for Pull Requests
+The diff can only be fetched from GitHub API for now. So projects not hosted on GitHub will not work.
+
+### Repo scan
+Repo scan does not interact with APIs, so can be used by any repository.
+
+### Sample configuration
+The sample CI file can be found at [`utils/automation/.travis.sample.yml`](https://github.com/fossology/fossology/blob/master/utils/automation/.travis.sample.yml).
+
+## Docker image
 The CI jobs should use the image created by the `utils/automation/Dockerfile.ci` or pulled from Docker Hub as `fossology/fossology:runner` image to get the scanners.
 
 The scanner (at `/bin/fossologyscanner`) accept following parameters:
@@ -98,6 +111,9 @@ All the parameters can be used in any combination to get the desired functionali
 
 #### Merge commit scans
 To scan commits at creation of every merge request, you can all following step to your pipeline:
+
+**GitLab**
+
 ```yaml
 stages:
   - license
@@ -108,6 +124,11 @@ license_check:
   script:
     - /bin/fossologyscanner nomos ojo
   only: [merge_requests]
+  artifacts:
+    paths:
+    - results
+    expire_in: 1 week
+    when: on_failure
 
 copyright_check:
   stage: license
@@ -115,9 +136,44 @@ copyright_check:
   script:
     - /bin/fossologyscanner copyright keyword
   only: [merge_requests]
+  artifacts:
+    paths:
+    - results
+    expire_in: 1 week
+    when: on_failure
+```
+**Travis**
+
+```yaml
+    - stage: Compliance
+      name: copyright_check
+      services: docker
+      script:
+        - >-
+          if [ "$TRAVIS_PULL_REQUEST" != "false" ]; then
+          docker pull fossology/fossology:scanner
+          && docker run --name "fossologyscanner" -w "/opt/repo" -v ${PWD}:/opt/repo
+          -e TRAVIS=${TRAVIS} -e TRAVIS_REPO_SLUG=${TRAVIS_REPO_SLUG}
+          -e TRAVIS_PULL_REQUEST=${TRAVIS_PULL_REQUEST}
+          fossology/fossology:scanner "/bin/fossologyscanner" copyright keyword ;
+          fi
+    - stage: Compliance
+      name: license_check
+      services: docker
+      script:
+        - >-
+          if [ "$TRAVIS_PULL_REQUEST" != "false" ]; then
+          docker pull fossology/fossology:scanner
+          && docker run --name "fossologyscanner" -w "/opt/repo" -v ${PWD}:/opt/repo
+          -e TRAVIS=${TRAVIS} -e TRAVIS_REPO_SLUG=${TRAVIS_REPO_SLUG}
+          -e TRAVIS_PULL_REQUEST=${TRAVIS_PULL_REQUEST}
+          fossology/fossology:scanner "/bin/fossologyscanner" nomos ojo ;
+          fi
 ```
 
-It will create a new stage in your pipeline with two jobs namely `license_check` to scan for licenses using `nomos` and `ojo` scanner and `copyright_check` to scan with `copyright` and `keyword` scanner. Make sure you have the `only: [merge_requests]` in place otherwise the diff could not be recreated.
+It will create a new stage in your pipeline with two jobs namely `license_check` to scan for licenses using `nomos` and `ojo` scanner and `copyright_check` to scan with `copyright` and `keyword` scanner. Make sure you have the `only: [merge_requests]` in place otherwise the diff could not be recreated in GitLab.
+
+For Travis, the scan artifacts will be created under **results** folder.
 
 #### Repo scan
 Repo scan can be done in a similar way by just adding `repo` as another argument.
