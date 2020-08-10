@@ -1,6 +1,6 @@
 This is the an overview which was provided once as Excel file in the root directory of the project. It has been moved to this location, because a wiki page seems to be more appropriate for this information.
 
-{| {{table}}
+{| class="wikitable"
 ! FOSSology v2 file mapping !!  !!  !! 
 |-
 | . || V 1.4 file || V 2.0 file || Comment
