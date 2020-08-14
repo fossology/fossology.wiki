@@ -63,6 +63,7 @@ But besides code, you may want to consider the following ways to support the pro
 ## Using FOSSology
 
 * [[Obligations management]]
+* [[FOSSology scanners in CI]]
 
 ## Administration of FOSSology
 
