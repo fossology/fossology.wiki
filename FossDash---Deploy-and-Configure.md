@@ -42,6 +42,17 @@ Run: `fossology_defaultdocker-compose -p fossdash up`
 ## Configure Fossology
 The details to configure FossDash in Fossology can be found here: https://github.com/darshank15/GSoC_2020_FOSSOlogy/wiki/Fossdash-setup---Getting-started#fossdash-install-fossology-and-configure-the-fossdash
 
-***TODO*: Move the Doc, and update the *Token Generation* link in the Fossology configuration page
+***TODO*: Move the Doc, and update the *Token Generation* link in the Fossology configuration page**
 
 [[/img/FossDash/fossology_fossdash-config.png]]
+
+## Access Grafana
+Browse to <http://localhost:8080/grafana>
+In the Dashboards management page, two default dashboards are provided:
+- one global to all Fossology instances reporting to this FossDash service
+- another that will report data specifically for a selected instance
+
+[[img/FossDash/fossdash_manage-dashboards.png]]
+
+Example for Instance specific dashboard:
+[[img/FossDash/fossdash_instance-dashboard.png]]
