@@ -20,4 +20,4 @@ This guide will walk you through Docker deployment and configuration of the Foss
 
 Deploy Fossology as usual, and make sure the `Admin->Fossdash` menu entry is available
 
-![Admin->Fossdash menu entry](/home/dqxn4211/Pictures/Selection_650.png)
+[[img/FossDash/fossology_menu.png]]
