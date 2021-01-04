@@ -12,6 +12,7 @@
 ## Administration
 
 ## Development
+- [[Setup a Chroot environment]]
 
 ## GSoC Proposals
 - [[Google Summer of Code Proposals 2020]]
