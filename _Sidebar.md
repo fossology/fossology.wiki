@@ -5,6 +5,7 @@
 - [[Composer]]
 - [[Building Fossology using pbuilder]]
 - [[FOSSology Debian Package Process]]
+- [[FossDash - Setup|FossDash:-Deploy-and-Configure]]
 
 ## Using
 - [[FOSSology REST API]]
