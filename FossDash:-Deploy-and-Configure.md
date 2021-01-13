@@ -33,11 +33,14 @@ In the basic setup below, FossDash is expected to run on the same server as Foss
 The [docker-copose.yml](https://github.com/Orange-OpenSource/fossdash/blob/master/docker-compose.yml) file will run 3 containers:
 1. `grafana`: to build and show graphs
 1. `influxdb`: to collect and store the metrics
-1.  ̀apache-reverse-proxy`: used to access separately the Grafana and InfluxDB web pages on a single port. May also be used to configure an SSL layer.
+1. `apache-reverse-proxy`: to access separately the Grafana and InfluxDB web pages on a single port.
+   - View the dashboard at: _https://my-server/fossdash_
+   - Push metrics to _https://my-server/influxdb/write?db=fossology_db_
+   - May also be used to configure an SSL layer.
 
 The Docker network `fossology_default` is shared with the Fossology containers.
 
-Run: `fossology_defaultdocker-compose -p fossdash up`
+Run: `docker-compose -p fossdash up`
 
 ## Configure Fossology
 The details to configure FossDash in Fossology can be found here: https://github.com/darshank15/GSoC_2020_FOSSOlogy/wiki/Fossdash-setup---Getting-started#fossdash-install-fossology-and-configure-the-fossdash
