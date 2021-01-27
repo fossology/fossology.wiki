@@ -16,5 +16,6 @@
 - [[Setup a Chroot environment]]
 
 ## GSoC Proposals
+- [[Google Summer of Code Proposals 2021]]
 - [[Google Summer of Code Proposals 2020]]
 - [[Google Summer of Code Proposals 2019]]
