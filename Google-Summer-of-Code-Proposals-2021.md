@@ -1,0 +1,128 @@
+## Intro
+
+We from the fossology project would like to apply for GSOC. Please see two main resources for finding out more FOSSology in general:
+
+* https://www.fossology.org
+* https://github.com/fossology/fossology/wiki
+
+## Interested in Application? - Getting Grip
+
+If you are interested in an application - great! We encourage your application. So the question is how to get started with the topic, just a few points:
+
+* Check https://www.fossology.org and these Github pages https://github.com/fossology/fossology/wiki
+* Maybe check some initial intro at https://github.com/fossology/fossology/wiki/New-at-FOSSology%2C-You-Could-...
+    * https://www.fossology.org/get-started/basic-workflow/
+    * https://www.fossology.org/get-started/basic-training/
+    * https://fossology.github.io/
+* Try to install fossology, either using vagrant or docker
+* Read the proposed topics
+* Use the mailing list fossology-devel@fossology.org or contact proposed mentors for further steps
+* [Slack invite link](https://join.slack.com/t/fossology/shared_invite/enQtNzI0OTEzMTk0MjYzLTYyZWQxNDc0N2JiZGU2YmI3YmI1NjE4NDVjOGYxMTVjNGY3Y2MzZmM1OGZmMWI5NTRjMzJlNjExZGU2N2I5NGY)
+* If you are interested in trying to make contributions, see out issues with the label [good first issue](https://github.com/fossology/fossology/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22). Maybe you could sort out the workflow and make a first pull request.
+
+## Examples from Last Year
+
+We were awarded three slots last year, please see here what was the result of it:
+
+* Ayush and Kaushlendra's work on the [Atarashi](https://github.com/fossology/atarashi) license scanner and [Nirjas](https://github.com/fossology/Nirjas)
+    - https://github.com/hastagAB/GSoC-2020
+    - https://github.com/Kaushl2208/GSoC-2020
+* Darshan's work on Dashboard: https://github.com/darshank15/GSoC_2020_FOSSOlogy/wiki
+
+Also - very much fun - Ayush made a youtube video / interview style of his experience: 
+https://www.youtube.com/watch?v=C8f_etew-yc
+
+## Mentors
+
+So far, the following users have opted themselves
+
+* @ag4ums
+* @GMishx
+* @shaheemazmalmmd 
+* @mcjaeger
+* @viv9k
+
+Interested in becoming a mentor? please reach out to us!
+  
+## Topic Proposals
+
+Following are the topics from last year. Please edit this wiki/reach out to us to add more proposals for GSoC 2021.
+
+### Rewrite FOSSology UI, for example, using Angular, Bootstrap, Vue.js or ReactJS
+
+FOSSology already have template based UI with the help of Symfony-Twig. In addition, FOSSology is using jQuery-UI, datatable, etc. to generate the pages. These are running for long and FOSSology needs a fresh view. Idea is to rewrite the UI using new technologies like Angular, Bootstrap, Vue.js or ReactJS. The twig-based templating could be considered for reuse.
+
+The FOSSology UI initiated very HTML-90s style which works but does not look good today. A simple HTML has also the advantage that it runs from a variety of machines and different platform. Moreover, some of the PHP scripts even do not return HTML but just character streams. Today, the user base of FOSSology has grown and many persons use the Web UI. **The goal of this project** is to consistently provide a new UI technology to FOSSology which help to build more modern pages.
+
+| Category | Rating |
+| ---- | ---- |
+| Low Hanging Fruit | - |
+| Risk/Exploratory | * |
+| Fun/Periphial | * |
+| Core Development | *** |
+| Project Infrastructure | - |
+
+### New Search
+
+Search in FOSSology needs to be enhanced: currently, it is not nice to search for a file / folder / upload. Not even considering "all packages which contain a license X".
+
+Right now the search only applies to filename-based search and both the interface for posing queries as well as the result view is "very technical". Moreover criteria cannot be combined.
+
+Another additional area of search enhancements would be a search REST interface.
+
+**The goal of this project** is to provide the user with more search capabilities than searching for file names and maybe include wildcards. 
+
+| Category | Rating |
+| ---- | ---- |
+| Low Hanging Fruit | ** |
+| Risk/Exploratory | * |
+| Fun/Periphial | ** |
+| Core Development | ** |
+| Project Infrastructure | - |
+
+### Enhancement with ClearlyDefined.io (spasht)
+
+Clearly defined is a project for collecting metadata about published software. This metadata shall help, among other things, for achieving OSS license compliance. More info can be found at:
+* https://docs.clearlydefined.io
+* https://github.com/clearlydefined/clearlydefined
+* https://api.clearlydefined.io/api-docs/
+
+The spasht agent is already pulling the data from ClearlyDefined, following enhancements are required:
+1. Fetch the main license of the package.
+2. Push the curated data back to ClearlyDefined.io
+    * Would require understanding of the REST API
+
+**The goal of this project** is to contribute compliance metadata back to community.
+
+| Category | Rating |
+| ---- | ---- |
+| Low Hanging Fruit | ** |
+| Risk/Exploratory | - |
+| Fun/Periphial | *** |
+| Core Development | ** |
+| Project Infrastructure | * |
+
+### Integrating Reuse
+
+Integrating [REUSE](https://reuse.software/) with fossology
+
+Copyright and licensing is difficult, especially when reusing software from different projects that are released under         various different licenses. REUSE make it easier for you to declare the licenses under which your works are released, but they also make it easier for a computer to understand how your project is licensed.
+This specification defines a standardized method for declaring copyright and licensing for software projects.
+REUSE also helps in creating a bill of materials with just one simple command. 
+
+**The goal of this project**
+* check license and copyrights for each files of package.
+* List of files without licensing information, can to notified to the user of that package.  
+
+Important links
+- https://github.com/fsfe/reuse-tool
+- https://reuse.software/spec/
+- https://git.fsfe.org/reuse/tool
+ 
+| Category | Rating |
+| ---- | ---- |
+| Low Hanging Fruit | - |
+| Risk/Exploratory | ** |
+| Fun/Periphial | ** |
+| Core Development | *** |
+| Project Infrastructure | - |
