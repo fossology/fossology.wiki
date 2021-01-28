@@ -42,6 +42,7 @@ So far, the following users have opted themselves
 * @shaheemazmalmmd 
 * @mcjaeger
 * @viv9k
+* @NicolasToussaint
 
 Interested in becoming a mentor? please reach out to us!
   
@@ -107,7 +108,7 @@ The spasht agent is already pulling the data from ClearlyDefined, following enha
 
 Integrating [REUSE](https://reuse.software/) with fossology
 
-Copyright and licensing is difficult, especially when reusing software from different projects that are released under         various different licenses. REUSE make it easier for you to declare the licenses under which your works are released, but they also make it easier for a computer to understand how your project is licensed.
+Copyright and licensing is difficult, especially when reusing software from different projects that are released under various different licenses. REUSE make it easier for you to declare the licenses under which your works are released, but they also make it easier for a computer to understand how your project is licensed.
 This specification defines a standardized method for declaring copyright and licensing for software projects.
 REUSE also helps in creating a bill of materials with just one simple command. 
 
@@ -119,6 +120,11 @@ Important links
 - https://github.com/fsfe/reuse-tool
 - https://reuse.software/spec/
 - https://git.fsfe.org/reuse/tool
+
+Existing issues:
+- _Integrate REUSE standard_: #1592
+- _Support the `SPDX-FileCopyrightText` keyword explicitly in the copyright agent_ #1513 
+- _Detect 'foobar.license' files, as part of RESUE.Software standard_ #1833
  
 | Category | Rating |
 | ---- | ---- |
