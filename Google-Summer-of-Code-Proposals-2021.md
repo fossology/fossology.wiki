@@ -50,6 +50,11 @@ Interested in becoming a mentor? please reach out to us!
 
 Following are the topics from last year. Please edit this wiki/reach out to us to add more proposals for GSoC 2021.
 
+1. [Rewrite FOSSology UI](https://github.com/fossology/fossology/wiki/Google-Summer-of-Code-Proposals-2021#rewrite-fossology-ui-for-example-using-angular-bootstrap-vuejs-or-reactjs)
+2. [New Search](https://github.com/fossology/fossology/wiki/Google-Summer-of-Code-Proposals-2021#new-search)
+3. [Enhancement with ClearlyDefined.io](https://github.com/fossology/fossology/wiki/Google-Summer-of-Code-Proposals-2021#enhancement-with-clearlydefinedio-spasht)
+4. [Integrating Reuse](https://github.com/fossology/fossology/wiki/Google-Summer-of-Code-Proposals-2021#integrating-reuse)
+
 ### Rewrite FOSSology UI, for example, using Angular, Bootstrap, Vue.js or ReactJS
 
 FOSSology already have template based UI with the help of Symfony-Twig. In addition, FOSSology is using jQuery-UI, datatable, etc. to generate the pages. These are running for long and FOSSology needs a fresh view. Idea is to rewrite the UI using new technologies like Angular, Bootstrap, Vue.js or ReactJS. The twig-based templating could be considered for reuse.
