@@ -11,6 +11,7 @@
 - [[FOSSology REST API]]
 
 ## Administration
+- [[Email notification configuration]]
 
 ## Development
 - [[Setup a Chroot environment]]
