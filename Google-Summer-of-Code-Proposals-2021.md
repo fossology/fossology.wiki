@@ -57,6 +57,7 @@ Following are the topics from last year. Please edit this wiki/reach out to us t
 2. [New Search](https://github.com/fossology/fossology/wiki/Google-Summer-of-Code-Proposals-2021#new-search)
 3. [Enhancement with ClearlyDefined.io](https://github.com/fossology/fossology/wiki/Google-Summer-of-Code-Proposals-2021#enhancement-with-clearlydefinedio-spasht)
 4. [Integrating Reuse](https://github.com/fossology/fossology/wiki/Google-Summer-of-Code-Proposals-2021#integrating-reuse)
+5. [Generating OSS License dataset](https://github.com/fossology/fossology/wiki/Google-Summer-of-Code-Proposals-2021#generating-oss-license-dataset)
 
 ### Rewrite FOSSology UI, for example, using Angular, Bootstrap, Vue.js or ReactJS
 
@@ -142,4 +143,32 @@ Existing issues:
 | Risk/Exploratory | ** |
 | Fun/Periphial | ** |
 | Core Development | *** |
+| Project Infrastructure | - |
+
+### Generating OSS License dataset
+
+**Goal:** To create/generate OSS License dataset for [Atarashi](https://github.com/fossology/atarashi)
+
+To implement any Machine learning/Deep learning algorithm we need a better and bigger dataset of [SPDX Licences](https://spdx.org/licenses/). But unfortunately, there exists no such dataset for open source licenses on the web.
+
+There is a loose implementation of n-gramming different permutations and combinations of license text paragraphs. Ref: [SPDX-OSS Dataset](https://github.com/hastagAB/SPDX-OSS-Dataset). This method needs further improvement to make the dataset more accurate and realistic. 
+
+Few suggested improvements: 
+- Shifting from txt files to SPDX JSON endpoint
+- Differentiating License Header from Full Text
+- Adding FOSSology Nomos agent [STRINGS.in](https://github.com/fossology/fossology/blob/master/src/nomos/agent/STRINGS.in) regex in dataset creation
+- Apart from these we strongly encourage students to pitch in some new ideas/methods/algorithms to achieve more accurate results. 
+
+Resources: 
+- [Atarashi](https://github.com/fossology/atarashi)
+- [SPDX Licences](https://spdx.org/licenses/)
+- [SPDX-OSS Dataset](https://github.com/hastagAB/SPDX-OSS-Dataset)
+- [STRINGS.in](https://github.com/fossology/fossology/blob/master/src/nomos/agent/STRINGS.in) 
+ 
+| Category | Rating |
+| ---- | ---- |
+| Low Hanging Fruit | - |
+| Risk/Exploratory | ** |
+| Fun/Periphial | ** |
+| Core Development | ** |
 | Project Infrastructure | - |
