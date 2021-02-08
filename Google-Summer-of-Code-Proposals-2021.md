@@ -15,6 +15,7 @@ If you are interested in an application - great! We encourage your application. 
     * https://www.fossology.org/get-started/basic-training/
     * https://fossology.github.io/
 * Try to install fossology, either using vagrant or docker
+  + Check out our YouTube video for installation from source: https://youtu.be/q12KwmPYZG4
 * Read the proposed topics
 * Use the mailing list fossology-devel@fossology.org or contact proposed mentors for further steps
 * [Slack invite link](https://join.slack.com/t/fossology/shared_invite/enQtNzI0OTEzMTk0MjYzLTYyZWQxNDc0N2JiZGU2YmI3YmI1NjE4NDVjOGYxMTVjNGY3Y2MzZmM1OGZmMWI5NTRjMzJlNjExZGU2N2I5NGY)
