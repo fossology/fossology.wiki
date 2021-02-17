@@ -108,6 +108,18 @@ Last year, Sahil [proposed a design](https://xd.adobe.com/view/5a36e175-6496-48d
 
 ### Copyright False Positive Recognition with ML
 
+Fossology has copyright scanner to scan for the new copyrights from a file/packages. The current scanner findings are based on RegExp and has few false-positive findings as well.
+
+The goal of this project is to find a machine learning technique/s that shall improve the copyright finding by detecting the false-positives.
+
+| Category | Rating |
+| ---- | ---- |
+| Low Hanging Fruit | - |
+| Risk/Exploratory | *** |
+| Fun/Periphial | ** |
+| Core Development | *** |
+| Project Infrastructure | * |
+
 ### Migrate from Travis to Github Actions
 
 FOSSology already have template based UI with the help of Symfony-Twig. In addition, FOSSology is using jQuery-UI, datatable, etc. to generate the pages. These are running for long and FOSSology needs a fresh view. Idea is to rewrite the UI using new technologies like Angular, Bootstrap, Vue.js or ReactJS. The twig-based templating could be considered for reuse.
@@ -176,19 +188,3 @@ Existing issues:
 | Fun/Periphial | ** |
 | Core Development | *** |
 | Project Infrastructure | - |
-
-### Copyright false positive elimination using machine learning ###
-
-Fossology has copyright scanner to scan for the new copyrights from a file/packages. The current scanner findings are based on RegExp and has few false-positive findings as well.
-
-The goal of this project is to find a machine learning technique/s that shall improve the copyright finding by detecting the false-positives.
-
-| Category | Rating |
-| ---- | ---- |
-| Low Hanging Fruit | - |
-| Risk/Exploratory | *** |
-| Fun/Periphial | ** |
-| Core Development | *** |
-| Project Infrastructure | * |
-
-### Importing dependency ###
