@@ -60,7 +60,7 @@ Following are the topics from last year. Please edit this wiki/reach out to us t
 1. [Migrate from Travis Github Actions](https://github.com/fossology/fossology/wiki/Google-Summer-of-Code-Proposals-2021#Migrate-from-Travis-to-Github-Actions)
 1. [Integration of Open Source Review Toolkit](https://github.com/fossology/fossology/wiki/Google-Summer-of-Code-Proposals-2021#Integrating-Open-Source-Review-Toolkit)
 1. [Integration of Scancode Toolkit](https://github.com/fossology/fossology/wiki/Google-Summer-of-Code-Proposals-2021#Integrating-Scancode-Toolkit)
-1. [Integration of Reuse Project](https://github.com/fossology/fossology/wiki/Google-Summer-of-Code-Proposals-2021)
+1. [Integration of Reuse Project](https://github.com/fossology/fossology/wiki/Google-Summer-of-Code-Proposals-2021#Integration-of-Reuse-Project)
 
 ### Atarashi: Generating OSS License dataset
 
