@@ -147,7 +147,7 @@ Important links:
 | Core Development | ** |
 | Project Infrastructure | * |
 
-### Integrating Reuse
+### Integration of Reuse Project
 
 Integrating [REUSE](https://reuse.software/) with fossology
 
