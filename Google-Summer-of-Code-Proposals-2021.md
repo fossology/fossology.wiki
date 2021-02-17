@@ -124,11 +124,11 @@ Last year, Sahil [proposed a design](https://xd.adobe.com/view/5a36e175-6496-48d
 | Core Development | *** |
 | Project Infrastructure | - |
 
-### Integrating Open Source Review Tolkit
+### Integrating Open Source Review Toolkit
 
 
 
-### Integrating Scancode Tolkit
+### Integrating Scancode Toolkit
 
 The scancode toolkit is a very established license scanner similar to nomos or monk. It implements a number of different approaches and integrates these into one application for identify and classifying license relevant content in packages.
 
