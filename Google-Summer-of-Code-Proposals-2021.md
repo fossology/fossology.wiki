@@ -60,6 +60,7 @@ Following are the topics from last year. Please edit this wiki/reach out to us t
 4. [Integrating Reuse](https://github.com/fossology/fossology/wiki/Google-Summer-of-Code-Proposals-2021#integrating-reuse)
 5. [Generating OSS License dataset](https://github.com/fossology/fossology/wiki/Google-Summer-of-Code-Proposals-2021#generating-oss-license-dataset)
 6. [Making FOSSology more microservice friendly](https://github.com/fossology/fossology/wiki/Google-Summer-of-Code-Proposals-2021#making-fossology-architecture-more-microservice-friendly)
+7. [Copyright false positive elimination using machine learning](https://github.com/fossology/fossology/wiki/Google-Summer-of-Code-Proposals-2021#Copyright-false-positive-elimination-using-machine-learning)
 
 ### Rewrite FOSSology UI, for example, using Angular, Bootstrap, Vue.js or ReactJS
 
@@ -202,3 +203,5 @@ Resources:
 | Fun/Periphial | ** |
 | Core Development | ** |
 | Project Infrastructure | *** |
+
+### Copyright-false-positive-elimination-using-machine-learning ###
