@@ -54,12 +54,12 @@ Interested in becoming a mentor? please reach out to us!
 
 Following are the topics from last year. Please edit this wiki/reach out to us to add more proposals for GSoC 2021.
 
-1. [Atarashi: Generating OSS License dataset](https://github.com/fossology/fossology/wiki/Google-Summer-of-Code-Proposals-2021##Atarashi:-Generating-OSS-License-dataset)
-1. [Migrating more pages to new UI](https://github.com/fossology/fossology/wiki/Google-Summer-of-Code-Proposals-2021)
-1. [Copyright False Positive Recognition with ML](https://github.com/fossology/fossology/wiki/Google-Summer-of-Code-Proposals-2021)
-1. [Migrate from Travis Github Actions](https://github.com/fossology/fossology/wiki/Google-Summer-of-Code-Proposals-2021)
-1. [Integration of Open Source Review Toolkit](https://github.com/fossology/fossology/wiki/Google-Summer-of-Code-Proposals-2021)
-1. [Integration of Scancode Toolkit](https://github.com/fossology/fossology/wiki/Google-Summer-of-Code-Proposals-2021)
+1. [Atarashi: Generating OSS License dataset](https://github.com/fossology/fossology/wiki/Google-Summer-of-Code-Proposals-2021##Atarashi-Generating-OSS-License-dataset)
+1. [Migrating more pages to new UI](https://github.com/fossology/fossology/wiki/Google-Summer-of-Code-Proposals-2021#Migrating-more-pages-to-new-UI)
+1. [Copyright False Positive Recognition with ML](https://github.com/fossology/fossology/wiki/Google-Summer-of-Code-Proposals-2021#Copyright-False-Positive-Recognition-with-ML)
+1. [Migrate from Travis Github Actions](https://github.com/fossology/fossology/wiki/Google-Summer-of-Code-Proposals-2021#Migrate-from-Travis-to-Github-Actions)
+1. [Integration of Open Source Review Toolkit](https://github.com/fossology/fossology/wiki/Google-Summer-of-Code-Proposals-2021#Integrating-Open-Source-Review-Toolkit)
+1. [Integration of Scancode Toolkit](https://github.com/fossology/fossology/wiki/Google-Summer-of-Code-Proposals-2021#Integrating-Scancode-Toolkit)
 1. [Integration of Reuse Project](https://github.com/fossology/fossology/wiki/Google-Summer-of-Code-Proposals-2021)
 
 ### Atarashi: Generating OSS License dataset
