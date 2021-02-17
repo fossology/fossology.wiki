@@ -55,12 +55,12 @@ Interested in becoming a mentor? please reach out to us!
 Following are the topics from last year. Please edit this wiki/reach out to us to add more proposals for GSoC 2021.
 
 1. [Atarashi Continued: Generating OSS License dataset](https://github.com/fossology/fossology/wiki/Google-Summer-of-Code-Proposals-2021)
-1. [Migrating more page to new UI](https://github.com/fossology/fossology/wiki/Google-Summer-of-Code-Proposals-2021)
+1. [Migrating more pages to new UI](https://github.com/fossology/fossology/wiki/Google-Summer-of-Code-Proposals-2021)
 1. [Copyright False Positive Recognition with ML](https://github.com/fossology/fossology/wiki/Google-Summer-of-Code-Proposals-2021)
 1. [Migrate from Travis Github Actions](https://github.com/fossology/fossology/wiki/Google-Summer-of-Code-Proposals-2021)
 1. [Integration of Open Source Review Toolkit](https://github.com/fossology/fossology/wiki/Google-Summer-of-Code-Proposals-2021)
 1. [Integration of Scancode Toolkit](https://github.com/fossology/fossology/wiki/Google-Summer-of-Code-Proposals-2021)
-
+1. [Integration of Reuse Project](https://github.com/fossology/fossology/wiki/Google-Summer-of-Code-Proposals-2021)
 
 ### Atarashi: Generating OSS License dataset
 
@@ -90,7 +90,7 @@ Resources:
 | Core Development | ** |
 | Project Infrastructure | - |
 
-### Migrating more page to new UI
+### Migrating more pages to new UI
 
 FOSSology already have template based UI with the help of Symfony-Twig. In addition, FOSSology is using jQuery-UI, datatable, etc. to generate the pages. These are running for long and FOSSology needs a fresh view. Idea is to rewrite the UI using new technologies like Angular, Bootstrap, Vue.js or ReactJS. The twig-based templating could be considered for reuse.
 
@@ -105,6 +105,14 @@ Last year, Sahil [proposed a design](https://xd.adobe.com/view/5a36e175-6496-48d
 | Fun/Periphial | * |
 | Core Development | *** |
 | Project Infrastructure | - |
+
+### Copyright False Positive Recognition with ML
+
+### Migrate from Travis to Github Actions
+
+### Integrating Open Source Review Tolkit
+
+### Integrating Scancode Tolkit
 
 ### Integrating Reuse
 
@@ -135,34 +143,6 @@ Existing issues:
 | Fun/Periphial | ** |
 | Core Development | *** |
 | Project Infrastructure | - |
-
-### Making FOSSology architecture more microservice friendly
-
-FOSSology is designed in modular fashion but it certainly does not follow micro-service architecture. For example, if there is a change in monk's logic, the whole source code has to be built again and installed. Whereas in micro-service architecture, only monk needs to be built and installed/deployed.
-
-**Existing behavior:**
-In the current state, FOSSology is capable enough to run in a cluster mode. It can connect to other nodes in a cluster over SSH and execute agents. But it is not very flexible and has following drawbacks:
-- When adding or removing a node, scheduler needs to be restarted.
-- Every node needs to have same set of agents.
-  + For example, you can not have one machine running only monk and one running only copyright.
-- Because of the current version check mechanism on scheduler, for a single change, the whole code base needs to be redeployed to get new version string.
-- The current architecture requires `fo-postinstall` to run on every new deployment to ensure correct DB schema and migrations.
-  + Even though it is not a big push back, but it causes problems for some implementations. See #
-
-**Goal:**
-When the FOSSology follows more microservice friendly architecture, it can be deployed on Kubernetes and be able to scale-out or scale-in based on demand.
-
-Resources: 
-- Cluster setup documentation: https://github.com/fossology/fossology/blob/master/debian/fossology-common.README.Debian#L19
-- Further discussion: https://lists.fossology.org/g/fossology/topic/32746251
- 
-| Category | Rating |
-| ---- | ---- |
-| Low Hanging Fruit | - |
-| Risk/Exploratory | *** |
-| Fun/Periphial | ** |
-| Core Development | ** |
-| Project Infrastructure | *** |
 
 ### Copyright false positive elimination using machine learning ###
 
