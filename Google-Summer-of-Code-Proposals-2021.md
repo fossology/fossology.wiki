@@ -159,9 +159,10 @@ The basic idea is to use the command line interface from the scancode package in
 Major work will be required to adapt the existing integration of atrashi, in order reuse the efforts for a same integration with the scancode.
 
 Important links:
-https://github.com/nexB/scancode-toolkit
-https://scancode-toolkit.readthedocs.io/en/latest/
-https://scancode-toolkit.readthedocs.io/en/latest/getting-started/install.html
+* https://github.com/nexB/scancode-toolkit
+* https://scancode-toolkit.readthedocs.io/en/latest/
+* https://scancode-toolkit.readthedocs.io/en/latest/getting-started/install.html
+* PR with atarashi integratin that could serve as a blue print: https://github.com/fossology/fossology/pull/1634
 
 | Category | Rating |
 | ---- | ---- |
