@@ -162,7 +162,7 @@ Important links:
 * https://github.com/nexB/scancode-toolkit
 * https://scancode-toolkit.readthedocs.io/en/latest/
 * https://scancode-toolkit.readthedocs.io/en/latest/getting-started/install.html
-* PR with atarashi integratin that could serve as a blue print: https://github.com/fossology/fossology/pull/1634
+* PR with atarashi external software integration that could serve as a blue print: https://github.com/fossology/fossology/pull/1634
 
 | Category | Rating |
 | ---- | ---- |
