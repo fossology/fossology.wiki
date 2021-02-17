@@ -179,4 +179,16 @@ Existing issues:
 
 ### Copyright false positive elimination using machine learning ###
 
+Fossology has copyright scanner to scan for the new copyrights from a file/packages. The current scanner findings are based on RegExp and has few false-positive findings as well.
+
+The goal of this project is to find a machine learning technique/s that shall improve the copyright finding by detecting the false-positives.
+
+| Category | Rating |
+| ---- | ---- |
+| Low Hanging Fruit | - |
+| Risk/Exploratory | *** |
+| Fun/Periphial | ** |
+| Core Development | *** |
+| Project Infrastructure | * |
+
 ### Importing dependency ###
