@@ -138,7 +138,19 @@ Last year, Sahil [proposed a design](https://xd.adobe.com/view/5a36e175-6496-48d
 
 ### Integrating Open Source Review Toolkit
 
+Build systems fetch the required dependencies (library/artifact) for a project while building the project. Its important to get an insight of these dependencies for license compliance check.
 
+The [OSS Review Toolkit](https://github.com/oss-review-toolkit/ort) is an open source project helps to find dependencies in a project.
+ 
+the goal of this project is to render the project dependencies created by ort and display those in the fossology-UI. Dependencies can be scheduled directly from the UI and scan with fossology.
+
+| Category | Rating |
+| ---- | ---- |
+| Low Hanging Fruit | - |
+| Risk/Exploratory | - |
+| Fun/Periphial | ** |
+| Core Development | *** |
+| Project Infrastructure | * |
 
 ### Integrating Scancode Toolkit
 
