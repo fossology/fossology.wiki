@@ -122,15 +122,17 @@ The goal of this project is to find a machine learning technique/s that shall im
 
 ### Migrate from Travis to Github Actions
 
-FOSSology
+The FOSSology project needs a continuous integration system to automate builds and tests. Since the beginning on the github, FOSSology has used only the free travis service for OSS projects. 
+
+Now, it seems that using the Github Actions as general workflow automation will provide more versatile ways for implementing concrete continuous build and test services. As such, the current contious integration builds implemented with travis would be required to be migrated to Github Actions. In addition, it would be desirable to update the continuous build targets and used platforms to most recent versions.
 
 | Category | Rating |
 | ---- | ---- |
 | Low Hanging Fruit | - |
 | Risk/Exploratory | * |
 | Fun/Periphial | * |
-| Core Development | *** |
-| Project Infrastructure | - |
+| Core Development | * |
+| Project Infrastructure | *** |
 
 ### Integrating Open Source Review Toolkit
 
