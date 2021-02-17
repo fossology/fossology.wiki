@@ -110,9 +110,42 @@ Last year, Sahil [proposed a design](https://xd.adobe.com/view/5a36e175-6496-48d
 
 ### Migrate from Travis to Github Actions
 
+FOSSology already have template based UI with the help of Symfony-Twig. In addition, FOSSology is using jQuery-UI, datatable, etc. to generate the pages. These are running for long and FOSSology needs a fresh view. Idea is to rewrite the UI using new technologies like Angular, Bootstrap, Vue.js or ReactJS. The twig-based templating could be considered for reuse.
+
+The FOSSology UI initiated very HTML-90s style which works but does not look good today. A simple HTML has also the advantage that it runs from a variety of machines and different platform. Moreover, some of the PHP scripts even do not return HTML but just character streams. Today, the user base of FOSSology has grown and many persons use the Web UI. **The goal of this project** is to consistently provide a new UI technology to FOSSology which help to build more modern pages.
+
+Last year, Sahil [proposed a design](https://xd.adobe.com/view/5a36e175-6496-48d7-4b9b-3221c85df525-2c07/) which can be referred.
+
+| Category | Rating |
+| ---- | ---- |
+| Low Hanging Fruit | - |
+| Risk/Exploratory | * |
+| Fun/Periphial | * |
+| Core Development | *** |
+| Project Infrastructure | - |
+
 ### Integrating Open Source Review Tolkit
 
+
+
 ### Integrating Scancode Tolkit
+
+The scancode toolkit is a very established license scanner similar to nomos or monk. It implements a number of different approaches and integrates these into one application for identify and classifying license relevant content in packages.
+
+The basic idea is to use the command line interface from the scancode package in order to be called right from the fossology application. Fossology will pass a single file and takes the result from the scanscode command line call.
+
+Major work will be required to adapt the existing integration of atrashi, in order reuse the efforts for a same integration with the scancode.
+
+Important links:
+
+
+| Category | Rating |
+| ---- | ---- |
+| Low Hanging Fruit | ** |
+| Risk/Exploratory | * |
+| Fun/Periphial | ** |
+| Core Development | ** |
+| Project Infrastructure | * |
 
 ### Integrating Reuse
 
