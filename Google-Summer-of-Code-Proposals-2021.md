@@ -122,11 +122,7 @@ The goal of this project is to find a machine learning technique/s that shall im
 
 ### Migrate from Travis to Github Actions
 
-FOSSology already have template based UI with the help of Symfony-Twig. In addition, FOSSology is using jQuery-UI, datatable, etc. to generate the pages. These are running for long and FOSSology needs a fresh view. Idea is to rewrite the UI using new technologies like Angular, Bootstrap, Vue.js or ReactJS. The twig-based templating could be considered for reuse.
-
-The FOSSology UI initiated very HTML-90s style which works but does not look good today. A simple HTML has also the advantage that it runs from a variety of machines and different platform. Moreover, some of the PHP scripts even do not return HTML but just character streams. Today, the user base of FOSSology has grown and many persons use the Web UI. **The goal of this project** is to consistently provide a new UI technology to FOSSology which help to build more modern pages.
-
-Last year, Sahil [proposed a design](https://xd.adobe.com/view/5a36e175-6496-48d7-4b9b-3221c85df525-2c07/) which can be referred.
+FOSSology
 
 | Category | Rating |
 | ---- | ---- |
@@ -161,7 +157,9 @@ The basic idea is to use the command line interface from the scancode package in
 Major work will be required to adapt the existing integration of atrashi, in order reuse the efforts for a same integration with the scancode.
 
 Important links:
-
+https://github.com/nexB/scancode-toolkit
+https://scancode-toolkit.readthedocs.io/en/latest/
+https://scancode-toolkit.readthedocs.io/en/latest/getting-started/install.html
 
 | Category | Rating |
 | ---- | ---- |
