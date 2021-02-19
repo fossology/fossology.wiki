@@ -96,6 +96,8 @@ FOSSology already have template based UI with the help of Symfony-Twig. In addit
 
 The FOSSology UI initiated very HTML-90s style which works but does not look good today. A simple HTML has also the advantage that it runs from a variety of machines and different platform. Moreover, some of the PHP scripts even do not return HTML but just character streams. Today, the user base of FOSSology has grown and many persons use the Web UI. **The goal of this project** is to consistently provide a new UI technology to FOSSology which help to build more modern pages.
 
+We have already worked on few pages of UI using bootstrap, Look at [PR - 1774](https://github.com/fossology/fossology/pull/1774). This can be referred as well with Angular Or ReactJS.
+
 Last year, Sahil [proposed a design](https://xd.adobe.com/view/5a36e175-6496-48d7-4b9b-3221c85df525-2c07/) which can be referred.
 
 | Category | Rating |
