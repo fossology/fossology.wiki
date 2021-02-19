@@ -98,7 +98,7 @@ The FOSSology UI initiated very HTML-90s style which works but does not look goo
 
 We have already worked on few pages of UI using bootstrap, Look at [PR - 1774](https://github.com/fossology/fossology/pull/1774). This can be referred as well with Angular Or ReactJS.
 
-Last year, Sahil [proposed a design](https://xd.adobe.com/view/5a36e175-6496-48d7-4b9b-3221c85df525-2c07/) which can be referred.
+And last year, Sahil [proposed a design](https://xd.adobe.com/view/5a36e175-6496-48d7-4b9b-3221c85df525-2c07/) which can be referred for a fresh look.
 
 | Category | Rating |
 | ---- | ---- |
