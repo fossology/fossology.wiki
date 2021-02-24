@@ -208,7 +208,10 @@ Existing issues:
 ### Making FOSSology architecture more microservice friendly
 
 FOSSology is designed in modular fashion but it certainly does not follow micro-service architecture. For example, if there is a change in monk's logic, the whole source code has to be built again and installed. Whereas in micro-service architecture, only monk needs to be built and installed/deployed.
- @@ -200,4 +162,8 @@ Resources:
+
+| Category | Rating |
+| ---- | ---- |
+| Low Hanging Fruit | * |
 | Risk/Exploratory | *** |
 | Fun/Periphial | ** |
 | Core Development | ** |
