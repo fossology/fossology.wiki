@@ -61,7 +61,7 @@ Following are the topics from last year. Please edit this wiki/reach out to us t
 1. [Integration of Open Source Review Toolkit](https://github.com/fossology/fossology/wiki/Google-Summer-of-Code-Proposals-2021#Integrating-Open-Source-Review-Toolkit)
 1. [Integration of Scancode Toolkit](https://github.com/fossology/fossology/wiki/Google-Summer-of-Code-Proposals-2021#Integrating-Scancode-Toolkit)
 1. [Integration of Reuse Project](https://github.com/fossology/fossology/wiki/Google-Summer-of-Code-Proposals-2021#Integration-of-Reuse-Project)
-1. [Making FOSSology architecture more microservice friendly](https://github.com/fossology/fossology/wiki/Making-FOSSology-architecture-more-microservice-friendly)
+1. [Making FOSSology architecture more microservice friendly](https://github.com/fossology/fossology/wiki/Google-Summer-of-Code-Proposals-2021#making-fossology-architecture-more-microservice-friendly)
 
 ### Atarashi: Generating OSS License dataset
 
@@ -209,11 +209,26 @@ Existing issues:
 
 FOSSology is designed in modular fashion but it certainly does not follow micro-service architecture. For example, if there is a change in monk's logic, the whole source code has to be built again and installed. Whereas in micro-service architecture, only monk needs to be built and installed/deployed.
 
+**Existing behavior:** In the current state, FOSSology is capable enough to run in a cluster mode. It can connect to other nodes in a cluster over SSH and execute agents. But it is not very flexible and has following drawbacks:
+
+- When adding or removing a node, scheduler needs to be restarted.
+- Every node needs to have same set of agents.
+  + For example, you can not have one machine running only monk and one running only copyright.
+- Because of the current version check mechanism on scheduler, for a single change, the whole code base needs to be redeployed to get new version string.
+- The current architecture requires `fo-postinstall` to run on every new deployment to ensure correct DB schema and migrations.
+  + Even though it is not a big push back, but it causes problems for some implementations. See #
+
+**Goal:** When the FOSSology follows more microservice friendly architecture, it can be deployed on Kubernetes and be able to scale-out or scale-in based on demand.
+
+Resources:
+
+- Cluster setup documentation: https://github.com/fossology/fossology/blob/master/debian/fossology-common.README.Debian#L19
+- Further discussion: https://lists.fossology.org/g/fossology/topic/32746251
+ 
 | Category | Rating |
 | ---- | ---- |
-| Low Hanging Fruit | * |
+| Low Hanging Fruit | - |
 | Risk/Exploratory | *** |
 | Fun/Periphial | ** |
 | Core Development | ** |
-| Project Infrastructure | *** |
 | Project Infrastructure | *** |
