@@ -216,7 +216,7 @@ FOSSology is designed in modular fashion but it certainly does not follow micro-
   + For example, you can not have one machine running only monk and one running only copyright.
 - Because of the current version check mechanism on scheduler, for a single change, the whole code base needs to be redeployed to get new version string.
 - The current architecture requires `fo-postinstall` to run on every new deployment to ensure correct DB schema and migrations.
-  + Even though it is not a big push back, but it causes problems for some implementations. See #
+  + Even though it is not a big push back, but it causes problems for some implementations. See [#1841](https://github.com/fossology/fossology/issues/1841), [#1818](https://github.com/fossology/fossology/issues/1818) and [#1809](https://github.com/fossology/fossology/issues/1809).
 
 **Goal:** When the FOSSology follows more microservice friendly architecture, it can be deployed on Kubernetes and be able to scale-out or scale-in based on demand.
 
