@@ -61,6 +61,7 @@ Following are the topics from last year. Please edit this wiki/reach out to us t
 1. [Integration of Open Source Review Toolkit](https://github.com/fossology/fossology/wiki/Google-Summer-of-Code-Proposals-2021#Integrating-Open-Source-Review-Toolkit)
 1. [Integration of Scancode Toolkit](https://github.com/fossology/fossology/wiki/Google-Summer-of-Code-Proposals-2021#Integrating-Scancode-Toolkit)
 1. [Integration of Reuse Project](https://github.com/fossology/fossology/wiki/Google-Summer-of-Code-Proposals-2021#Integration-of-Reuse-Project)
+1. [Making FOSSology architecture more microservice friendly](https://github.com/fossology/fossology/wiki/Making-FOSSology-architecture-more-microservice-friendly)
 
 ### Atarashi: Generating OSS License dataset
 
@@ -203,3 +204,13 @@ Existing issues:
 | Fun/Periphial | ** |
 | Core Development | *** |
 | Project Infrastructure | - |
+
+### Making FOSSology architecture more microservice friendly
+
+FOSSology is designed in modular fashion but it certainly does not follow micro-service architecture. For example, if there is a change in monk's logic, the whole source code has to be built again and installed. Whereas in micro-service architecture, only monk needs to be built and installed/deployed.
+ @@ -200,4 +162,8 @@ Resources:
+| Risk/Exploratory | *** |
+| Fun/Periphial | ** |
+| Core Development | ** |
+| Project Infrastructure | *** |
+| Project Infrastructure | *** |
