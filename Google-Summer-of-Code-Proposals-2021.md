@@ -20,7 +20,7 @@ If you are interested in an application - great! We encourage your application. 
 * Use the mailing list fossology-devel@fossology.org or contact proposed mentors for further steps
 * [Slack invite link](https://join.slack.com/t/fossology/shared_invite/enQtNzI0OTEzMTk0MjYzLTYyZWQxNDc0N2JiZGU2YmI3YmI1NjE4NDVjOGYxMTVjNGY3Y2MzZmM1OGZmMWI5NTRjMzJlNjExZGU2N2I5NGY)
 * [GitHub discussion](https://github.com/fossology/fossology/discussions/1881)
-* If you are interested in trying to make contributions, see out issues with the label [good first issue](https://github.com/fossology/fossology/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22). Maybe you could sort out the workflow and make a first pull request.
+* If you are interested in trying to make contributions, see out issues with the label [good first issue](https://github.com/fossology/fossology/contribute). Maybe you could sort out the workflow and make a first pull request.
 
 ## Examples from Last Year
 
@@ -49,7 +49,7 @@ So far, the following users have opted themselves
 * @hastagAB
 
 Interested in becoming a mentor? please reach out to us!
-  
+
 ## Topic Proposals
 
 Following are the topics from last year. Please edit this wiki/reach out to us to add more proposals for GSoC 2021.
