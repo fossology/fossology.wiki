@@ -1,12 +1,12 @@
 # Introduction
 
-The Spasht Agent was started under the GSoC 2019 as an integration between FOSSology and ClearlyDefined projects.
+The Spasht Agent was started under the GSoC 2019 as an integration between FOSSology and [ClearlyDefined](https://clearlydefined.io/) projects.
 
 As a first step, the implementation to pull information from ClearlyDefined is ready. In future implementations, the plan is to share clearing data from FOSSology to ClearlyDefined project. This will really boost the collaboration in compliance space.
 
 ### Usage
 
-Since the information is pulled from ClearlyDefined server over REST API, an additional step to search the component on ClearlyDefined server is required.
+Since the information is pulled from ClearlyDefined server over [REST API](https://api.clearlydefined.io/api-docs/), an additional step to search the component on ClearlyDefined server is required.
 1. Upload a package on FOSSology.
 2. Select Spasht from top menu inside the package.
     ![Spasht View](https://i.imgur.com/V2YTOD7.png)
