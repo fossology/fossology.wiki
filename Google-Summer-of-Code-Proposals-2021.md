@@ -54,7 +54,7 @@ Interested in becoming a mentor? please reach out to us!
 
 Following are the topics from last year. Please edit this wiki/reach out to us to add more proposals for GSoC 2021.
 
-1. [Atarashi: Generating OSS License dataset](https://github.com/fossology/fossology/wiki/Google-Summer-of-Code-Proposals-2021##Atarashi-Generating-OSS-License-dataset)
+1. [Atarashi: Generating OSS License dataset](https://github.com/fossology/fossology/wiki/Google-Summer-of-Code-Proposals-2021#Atarashi-Generating-OSS-License-dataset)
 1. [Migrating more pages to new UI](https://github.com/fossology/fossology/wiki/Google-Summer-of-Code-Proposals-2021#Migrating-more-pages-to-new-UI)
 1. [Copyright False Positive Recognition with ML](https://github.com/fossology/fossology/wiki/Google-Summer-of-Code-Proposals-2021#Copyright-False-Positive-Recognition-with-ML)
 1. [Migrate from Travis Github Actions](https://github.com/fossology/fossology/wiki/Google-Summer-of-Code-Proposals-2021#Migrate-from-Travis-to-Github-Actions)
@@ -99,7 +99,7 @@ The FOSSology UI initiated very HTML-90s style which works but does not look goo
 
 We have already worked on few pages of UI using bootstrap, Look at [PR - 1774](https://github.com/fossology/fossology/pull/1774). This can be referred as well with Angular Or ReactJS.
 
-And last year, Sahil [proposed a design](https://xd.adobe.com/view/5a36e175-6496-48d7-4b9b-3221c85df525-2c07/) which can be referred for a fresh look.
+And last year, Sahil [proposed a design](https://xd.adobe.com/view/5a36e175-6496-48d7-4b9b-3221c85df525-2c07/) which can be referred for a fresh look. Also, Vivek has created a [proposal wiki](https://github.com/viv9k/fossology/wiki/Rewrite-fossology-UI-into-angular---proposal) which can give a good start into new approach.
 
 | Category | Rating |
 | ---- | ---- |
