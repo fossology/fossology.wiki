@@ -47,6 +47,7 @@ So far, the following users have opted themselves
 * @NicolasToussaint (Nicolas)
 * @sjha2048 (Sahil)
 * @hastagAB (Ayush)
+* @vasudevmaduri (Vasudev)
 
 Interested in becoming a mentor? please reach out to us!
 
