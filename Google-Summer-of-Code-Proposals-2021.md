@@ -48,6 +48,7 @@ So far, the following users have opted themselves
 * @sjha2048 (Sahil)
 * @hastagAB (Ayush)
 * @vasudevmaduri (Vasudev)
+* (Klaus Gmeinwieser)
 
 Interested in becoming a mentor? please reach out to us!
 
