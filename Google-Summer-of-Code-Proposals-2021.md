@@ -39,14 +39,14 @@ Also - very much fun - There are some YouTube videos created:
 
 So far, the following users have opted themselves
 
-* @ag4ums
-* @GMishx
-* @shaheemazmalmmd 
-* @mcjaeger
-* @viv9k
-* @NicolasToussaint
-* @sjha2048
-* @hastagAB
+* @ag4ums (Anupam)
+* @GMishx (Gaurav)
+* @shaheemazmalmmd (Shaheem)
+* @mcjaeger (Michael)
+* @viv9k (Vivek)
+* @NicolasToussaint (Nicolas)
+* @sjha2048 (Sahil)
+* @hastagAB (Ayush)
 
 Interested in becoming a mentor? please reach out to us!
 
