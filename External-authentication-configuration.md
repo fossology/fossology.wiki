@@ -104,51 +104,53 @@ Alias /repo /usr/local/share/fossology/www/ui
 The workaround is to redirect /api/*URL to a different port, where no authentication is configured.
 
 ```
-Listen 8880
+<Directory "/usr/local/share/fossology/www/ui">
+    <IfModule mod_rewrite.c>
+        RewriteEngine on
+        RewriteCond %{REQUEST_FILENAME} !-d
+        RewriteCond %{REQUEST_FILENAME} !-f
+        RewriteRule "^api/(.*)" "/repo/api/index.php" [QSA,L]
+        RewriteRule .* - [env=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+    </IfModule>
+</Directory>
 
 <VirtualHost *:80>
-
-    ServerName <fqdn>
+    ServerName https://fossology.fqdn
     Alias /repo /usr/local/share/fossology/www/ui
 
-    <Location "/api">
-        ProxyPass http://<fqdn>:8880/repo/api
-        ProxyPassReverse http://<fqdn>:8880/repo/api
+    php_flag display_errors on
+    php_value error_reporting 2039
+
+    <Location "/">
+        RedirectMatch "^/$" "http://fossology.fqdn/repo"
     </Location>
 
     <Location "/repo">
-        Options Indexes FollowSymLinks MultiViews ExecCGI
         AllowOverride None
-        Order allow,deny
-        allow from all
+        Options FollowSymLinks MultiViews
 
-        AuthLDAPBindDN ""
-        AuthLDAPBindPassword ""
-
+        AuthLDAPURL "ldap://..."
+        AuthLDAPBindDN "..."
+        AuthLDAPBindPassword "..."
+        AuthLDAPInitialBindAsUser on
+        AuthLDAPInitialBindPattern (.+) uid=$1,ou=...
         AuthType Basic
-        AuthName "Blah blah Credentials"
+        AuthName "Use LDAP Credentials"
         AuthBasicProvider ldap
-        AuthLDAPDereferenceAliases never
-        LDAPReferrals off
-        AuthLDAPUrl "ldap://..." NONE
-        AuthLDAPGroupAttributeIsDN on
-        AuthLDAPGroupAttribute member
-        AuthLDAPMaxSubGroupDepth 1
-        Require valid-user
         AuthUserFile /dev/null
         require valid-user
-</Location>
-</VirtualHost>
+    </Location>
 
-<VirtualHost 127.0.1.1:8880>
-    ServerName <fqdn>
-    Alias /repo /usr/local/share/fossology/www/ui
-    <Location "/repo">
+    <Location "/repo/api">
         Options Indexes FollowSymLinks MultiViews ExecCGI
         AllowOverride None
+        Require all granted
         Order allow,deny
         allow from all
     </Location>
+
+    ErrorLog /var/log/apache2/error.fossology.local.log
+    CustomLog /var/log/apache2/access.fossology.local.log combined
 </VirtualHost>
 ```
 
