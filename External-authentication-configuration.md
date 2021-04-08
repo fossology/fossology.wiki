@@ -60,9 +60,7 @@ However, REST calls are authenticated with a separate token mechanism should be 
 
 Several solutions exist, depending on your authentication provider, for example:
 - It may be possible to exclude a sub-space from authentication (see Shibboleth example below)
-- If not (like with LDAP), the trick is to:
-  - add a new VirtualHost, without authentication, listening on different port
-  - add an Apache rule to redirect the requests to `http://fossology.fqdn.org/api/` (outside `/repo/`) to this local port
+- If not (like with LDAP), the trick is to add a separate `Location` section where authentication is not required.
 
 # Apache configuration examples
 
