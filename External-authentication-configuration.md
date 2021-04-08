@@ -66,43 +66,6 @@ Several solutions exist, depending on your authentication provider, for example:
 
 # Apache configuration examples
 
-## LDAP, without REST API
-
-In this example:
-
-- Web site URL are: http://fossology.fqdn/repo/*
-- REST API URL are: http://fossology.fqdn/api/* -> the requests are redirected to /repo/api on local port 8880
-
-```
-<VirtualHost *:80>
-ServerName fossology.fqdn
-Alias /repo /usr/local/share/fossology/www/ui
-
-<Directory "/usr/local/share/fossology/www/ui">
-        AllowOverride None
-        Options FollowSymLinks MultiViews
-
-        AuthLDAPBindDN ""
-        AuthLDAPBindPassword ""
-
-        AuthType Basic
-        AuthName "AD Credentials"
-        AuthBasicProvider ldap
-        AuthLDAPDereferenceAliases never
-        LDAPReferrals off
-        AuthLDAPUrl "ldap://..." NONE
-        AuthLDAPGroupAttributeIsDN on
-        AuthLDAPGroupAttribute member
-        AuthLDAPMaxSubGroupDepth 1
-        Require valid-user
-        AuthUserFile /dev/null
-</Directory>
-</VirtualHost>
-```
-
-## LDAP, with REST API
-The workaround is to redirect /api/*URL to a different port, where no authentication is configured.
-
 ```
 <Directory "/usr/local/share/fossology/www/ui">
     <IfModule mod_rewrite.c>
