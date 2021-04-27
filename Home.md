@@ -60,6 +60,7 @@ But besides code, you may want to consider the following ways to support the pro
 * [[New-at-FOSSology,-You-Could-...]]
 * GSOC 2019! - Find Our [[Google Summer of Code Proposals 2019]] here
 * GSOC 2020! - Find Our [[Google Summer of Code Proposals 2020]] here
+* GSOC 2021! - Find Our [[Google Summer of Code Proposals 2021]] here
 ## Using FOSSology
 
 * [[Obligations management]]
