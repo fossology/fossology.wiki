@@ -1,11 +1,38 @@
 # Basic guide to FOSSology REST API
+
+1. [OAS3 document](https://github.com/fossology/fossology/wiki/FOSSology-REST-API#oas3-document)
+2. [Overview](https://github.com/fossology/fossology/wiki/FOSSology-REST-API#overview)
+    1. [HTTP Verbs](https://github.com/fossology/fossology/wiki/FOSSology-REST-API#http-verbs)
+    2. [Status Codes](https://github.com/fossology/fossology/wiki/FOSSology-REST-API#status-codes)
+    3. [Content-type](https://github.com/fossology/fossology/wiki/FOSSology-REST-API#content-type)
+    4. [Error message](https://github.com/fossology/fossology/wiki/FOSSology-REST-API#error-message)
+3. [Token](https://github.com/fossology/fossology/wiki/FOSSology-REST-API#token)
+    1. [JSON Web Token (JWT)](https://github.com/fossology/fossology/wiki/FOSSology-REST-API#json-web-token-jwt)
+    2. [JWT format](https://github.com/fossology/fossology/wiki/FOSSology-REST-API#jwt-format)
+    3. [Generating new token via POST call](https://github.com/fossology/fossology/wiki/FOSSology-REST-API#generating-new-token-via-post-call)
+    4. [Token life](https://github.com/fossology/fossology/wiki/FOSSology-REST-API#token-life)
+    5. [Authentication](https://github.com/fossology/fossology/wiki/FOSSology-REST-API#authentication)
+    6. [Selecting the group](https://github.com/fossology/fossology/wiki/FOSSology-REST-API#selecting-the-group)
+4. [Sample work flow](https://github.com/fossology/fossology/wiki/FOSSology-REST-API#sample-work-flow)
+    1. [Query folders](https://github.com/fossology/fossology/wiki/FOSSology-REST-API#1-query-folders)
+    2. [Uploading a new package](https://github.com/fossology/fossology/wiki/FOSSology-REST-API#2-uploading-a-new-package)
+    3. [Query accessible packages](https://github.com/fossology/fossology/wiki/FOSSology-REST-API#3-query-accessible-packages)
+    4. [Schedule scan agents](https://github.com/fossology/fossology/wiki/FOSSology-REST-API#4-schedule-scan-agents)
+    5. [Get upload summary](https://github.com/fossology/fossology/wiki/FOSSology-REST-API#5-get-upload-summary)
+    6. [Get upload license findings](https://github.com/fossology/fossology/wiki/FOSSology-REST-API#6-get-upload-license-findings)
+    7. [Generate and download report](https://github.com/fossology/fossology/wiki/FOSSology-REST-API#7-generate-and-download-report)
+5. [Editing REST Endpoints](https://github.com/fossology/fossology/wiki/FOSSology-REST-API#editing-rest-endpoints)
+    1. [Versioning scheme](https://github.com/fossology/fossology/wiki/FOSSology-REST-API#versioning-scheme)
+    2. [Notes](https://github.com/fossology/fossology/wiki/FOSSology-REST-API#notes)
+
 ## OAS3 document
-The API is documented in OpenAPISpecification 3.0.0 and the document is stored at [src/www/ui/api/documentation/openapi.yaml](https://github.com/fossology/fossology/blob/master/src/www/ui/api/documentation/openapi.yaml).
+The API is documented in OpenAPISpecification 3.0.2 and the document is stored at [src/www/ui/api/documentation/openapi.yaml](https://github.com/fossology/fossology/blob/master/src/www/ui/api/documentation/openapi.yaml).
 
 The document can be loaded directly in Swagger UI.
 
 ## Overview
-This guide will help you to get started with the FOSSology's REST API
+This guide will help you to get started with the FOSSology's REST API.
+
 ### HTTP Verbs
 The REST API tries to adhere to all the HTTP verbs as closely as possible.
 
@@ -42,7 +69,7 @@ FOSSology currently returns `application/json` data only.
 ### Error message
 When an error has occurred, REST API will try to return an informative payload in the following format:
 
-```
+```javascript
 {
   "code": 500,          /** HTTP status code **/
   "message": "string",  /** Brief description of the error **/
@@ -447,3 +474,33 @@ curl -L -X GET \
     "type": "INFO"
 }
 ```
+
+## Editing REST Endpoints
+The code related to REST API is written in PHP and uses [Slim framework v3](https://www.slimframework.com/docs/v3/) for the routing.
+
+The entire code resides under [src/www/ui/api](https://github.com/fossology/fossology/tree/master/src/www/ui/api) folder and is divided into following modules:
+```
+api/
+├─ Controllers/         <-- Controllers handle all incoming requests
+├─ Helper/              <-- Common helper classes/functions like RestHelper
+│  ├─ UploadHelper/     <-- Helpers related to upload endpoints only
+├─ Middlewares/         <-- Middlewares to do authentication and initialization of plugins
+├─ Models/              <-- The output models
+├─ documentation/
+│  ├─ openapi.yaml      <-- The OpenAPI specification document
+├─ index.php            <-- Main router using Slim framework to route calls to controllers
+```
+
+### Versioning scheme
+The REST API version is stored in the `openapi.yaml` file in the semver format (major.minor.patch). It is important to update the version whenever there is a change in the REST API. This helps various clients to keep in sync with the project using the `/version` endpoint.
++ The major version will be updated only if the there are major changes in the API so that the clients needs to be rewritten.
++ The minor version needs to be updated if there are some breaking changes in the API. The patch version will go back to 0.
+    - For example if the keys in JSON model are changed.
+    - The datatype inside the object changed.
++ The patch version needs to be updated if the changes are backward compatible.
+    - Like a new endpoint is added.
+    - The JSON model includes additional data.
+
+### Notes
+- Do make sure to check if the existing Helpers and library functions provide the functionality/data you are looking for before implementing a new function. This helps reduce code redundancy.
+- Try to add data validation wherever possible to keep the endpoints secure and in case there is some error, return the object of `Fossology\UI\Api\Models\Info` with appropriate `4xx` return code.
