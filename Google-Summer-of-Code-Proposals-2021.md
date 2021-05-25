@@ -5,6 +5,8 @@ We from the fossology project would like to apply for GSOC. Please see two main 
 * https://www.fossology.org
 * https://github.com/fossology/fossology/wiki
 
+Meetings: Checkout the [Meetings table](https://github.com/fossology/fossology/wiki/Google-Summer-of-Code-Proposals-2021#meetings-table)
+
 ## Interested in Application? - Getting Grip
 
 If you are interested in an application - great! We encourage your application. So the question is how to get started with the topic, just a few points:
@@ -234,3 +236,12 @@ Resources:
 | Fun/Periphial | ** |
 | Core Development | ** |
 | Project Infrastructure | *** |
+
+# Meetings table
+All the GSoC calls sorted on topics. Keeping the meetings open for everyone to join.
+
+| Topic(s) | Timings | Meeting link | ICS |
+| :--- | :--- | :---: | :--- |
+| [Atarashi – Minerva](https://summerofcode.withgoogle.com/projects/#6705523560284160) | *Wednesdays* 12:30 - 13:30 UTC | [Microsoft Teams](https://teams.microsoft.com/l/meetup-join/19%3ameeting_M2Y5NmVmMDMtMDg5Ni00YmJkLThlZTItMjQwYjJhNGI3ZTU0%40thread.v2/0?context=%7b%22Tid%22%3a%2238ae3bcd-9579-4fd4-adda-b42e1495d55a%22%2c%22Oid%22%3a%22a2c4f566-cad3-46d5-9146-26004cf4bc7c%22%7d) | [.ics](https://s.gmishx.in/7dww1) |
+| [Copyright False Positive Detection Using ML](https://summerofcode.withgoogle.com/projects/#5794572136873984) ||||
+| [Making FOSSology architecture microservice friendly](https://summerofcode.withgoogle.com/projects/#5361505685471232) ||||
