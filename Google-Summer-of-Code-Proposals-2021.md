@@ -243,8 +243,11 @@ All the GSoC calls sorted on topics. Keeping the meetings open for everyone to j
 | Topic(s) | Timings | Meeting link | ICS |
 | :--- | :--- | :---: | :--- |
 | General meeting | *Thursdays* 15:30 - 16:30 UTC | [Microsoft Teams](https://teams.microsoft.com/l/meetup-join/19%3ameeting_NGQ1M2JlYTQtNDZiYy00NDZiLWEyNzMtNWIyMTUyN2NkZWI3%40thread.v2/0?context=%7b%22Tid%22%3a%2238ae3bcd-9579-4fd4-adda-b42e1495d55a%22%2c%22Oid%22%3a%226e60847e-e7c5-42c4-afae-746f2471a53a%22%7d) | [.ics](https://s.gmishx.in/y5zd5) |
+| - | - | - | - |
 | [Atarashi – Minerva](https://summerofcode.withgoogle.com/projects/#6705523560284160) | *Wednesdays* 12:30 - 13:30 UTC | [Microsoft Teams](https://teams.microsoft.com/l/meetup-join/19%3ameeting_M2Y5NmVmMDMtMDg5Ni00YmJkLThlZTItMjQwYjJhNGI3ZTU0%40thread.v2/0?context=%7b%22Tid%22%3a%2238ae3bcd-9579-4fd4-adda-b42e1495d55a%22%2c%22Oid%22%3a%22a2c4f566-cad3-46d5-9146-26004cf4bc7c%22%7d) | [.ics](https://s.gmishx.in/7dww1) |
 | [Copyright False Positive Detection Using ML](https://summerofcode.withgoogle.com/projects/#5794572136873984) ||||
 | [Making FOSSology architecture microservice friendly](https://summerofcode.withgoogle.com/projects/#5361505685471232) ||||
+| - | - | - | - |
 | [New Build System and improving CI/CD workflow](https://summerofcode.withgoogle.com/projects/#4535841440923648) | *Fridays* 11:30 - 12:30 UTC | [Microsoft Teams](https://teams.microsoft.com/l/meetup-join/19%3ameeting_NWQ3YTE3ZGQtZTcyYi00ZTM2LWIxNTYtYTg5MDUzYmE0NGRh%40thread.v2/0?context=%7b%22Tid%22%3a%2238ae3bcd-9579-4fd4-adda-b42e1495d55a%22%2c%22Oid%22%3a%22a2c4f566-cad3-46d5-9146-26004cf4bc7c%22%7d) | [.ics](https://s.gmishx.in/mb12w) |
 | [Integrating ScanCode Toolkit](https://summerofcode.withgoogle.com/projects/#6550787498442752) ||||
+| - | - | - | - |
