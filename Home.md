@@ -125,7 +125,7 @@ Infrastructure for the application is comprised by the database, the Web server,
 * [[Monk]], a license scanner based on text comparison.
 * [[MonkBulk]], an extension to Monk for user-based phase searching.
 * [[Ojo]], detecting the [SPDX Short identifiers](https://spdx.github.io/spdx-spec/appendix-V-using-SPDX-short-identifiers-in-source-files/) identifying licenses and copyrights
-* [[ReSo]], implementing (part of) the [REUSE.Software](https://reuse.software/) standards 
+* [[ReSo]], implementing (part of) the [REUSE.Software](https://reuse.software/) standards, depends on the [[Ojo]] agent
 * [[Copyright]], an Agent searching for copyright, URL, e-mail and authorship statements.
 * [[ECC]], export control and customs as an extension to Copyright.
 * [[Package Agent]], an agent exporting metadata from installation packages.
