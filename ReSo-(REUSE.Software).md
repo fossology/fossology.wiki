@@ -40,5 +40,5 @@ For the moment only manual upload with web UI have been tested, however other va
 
 ## Testing
 
-Developments were tested against this project example: 
+Developments were tested against this [project example](data/reuse.software-02-v02.tgz)
 
