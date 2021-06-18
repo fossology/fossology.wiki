@@ -3,6 +3,12 @@
 | Name | Topic | Link |
 | --- | --- | --- |
 | Shruti Agarwal | UI | https://github.com/Shruti3004/fossology/wiki |
+| Avinal Kumar | Build system | https://github.com/avinal/fossology/wiki |
+| Aman Dwivedi | UI | https://github.com/Aman-Codes/fossology/wiki |
+| Shreya Singh | Minerva | https://github.com/SinghShreya05/fossology/wiki |
+| Sarita Singh | Scancode | https://github.com/itssingh/fossology/wiki |
+| Omar AbdelSamea | Microservice | https://github.com/OmarAbdelSamea/fossology/wiki |
+| Kaushlendra Pratap | Copyright | https://github.com/Kaushl2208/fossology/wiki |
 
 ## Intro
 
