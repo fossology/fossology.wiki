@@ -2,9 +2,13 @@
 
 This document is designed to help you get FOSSology configured and ready to use. Its intended audience is the system administrator who wants to quickly get a local FOSSology instance up and running from source, or a distribution developer looking to create packages.
 
-For other system administrator documentation, including where to download the source, see our [Sysadmin Documentation](http://www.fossology.org/projects/fossology/wiki/Sysadmin_Documentation). 
+For other system administrator documentation, including where to download the source, see our [Sysadmin Documentation](http://www.fossology.org/projects/fossology/wiki/Sysadmin_Documentation).
 
 (In examples, # is as root, $ is mortal) 
+
+#### Instructional Video
+
+We have also recorded a screen-cast installing FOSSology from Source on an Ubuntu machine. It is available at https://youtu.be/q12KwmPYZG4
 
 #### Short Installation Instructions
 
