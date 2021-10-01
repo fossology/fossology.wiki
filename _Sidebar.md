@@ -12,6 +12,8 @@
 
 ## Administration
 - [[Email notification configuration]]
+- [[Migration to UTF 8 DB]]
+- [[External authentication configuration]]
 
 ## Development
 - [[Setup a Chroot environment]]
