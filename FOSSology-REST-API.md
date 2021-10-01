@@ -98,7 +98,7 @@ A request similar to following cURL call can be used to generate a new token:
 #### Request
 ```bash
 curl -L -X POST \
-  "https://fossology-server.com/api/v1/tokens" \
+  "https://fossology-server.com/repo/api/v1/tokens" \
   -H  "Content-Type: application/json" \
   -d "{\"username\":\"john\",\"password\":\"awesomepassword\",\"token_name\":\"awesometoken\",\"token_scope\":\"read\",\"token_expire\":\"2019-04-24\"}"
 ```
@@ -123,7 +123,7 @@ Every API request by default executes with the group selected in UI. To change t
 
 #### Sample request
 ```bash
-curl -L -X GET "https://fossology-server.com/api/v1/uploads"
+curl -L -X GET "https://fossology-server.com/repo/api/v1/uploads"
   -H "groupName: group-2"
   -H "Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiIxMzIuMTg2LjEzNy4xOTAiLCJhdWQiOiIxMzIuMTg2LjEzNy4xOTAiLCJleHAiOjE1NTU1MjU3OTksIm5iZiI6MTU1NTI2NjYwMCwianRpIjoiTWk0eE5qQT0iLCJzY29wZSI6IndyaXRlIn0.IFKfYjOzroQSfRpkAnVf-bn-C1rTHquAK_QJt3Jie-A"
 ```
@@ -146,7 +146,7 @@ Let's generate a new JWT for the rest of the steps:
 ##### Request
 ```bash
 curl -L -X POST \
-  https://fossology-server.com/api/v1/tokens \
+  https://fossology-server.com/repo/api/v1/tokens \
   -H 'Content-Type: application/x-www-form-urlencoded' \
   -d 'username=fossy&password=fossy&token_name=myToken&token_scope=write&token_expire=2019-03-20'
 ```
@@ -162,7 +162,7 @@ Let's fetch the folders from the server.
 ##### Request
 ```bash
 curl -L -X POST \
-  "https://fossology-server.com/api/v1/uploads" \
+  "https://fossology-server.com/repo/api/v1/uploads" \
   -H  "Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE1NTEyOTIyMDAsIm5iZiI6MTU1MTIwNTgwMCwianRpIjoiTmk0eiIsInNjb3BlIjoicmVhZCJ9.v2RGTsELimbwF0aaHrJvDwC6bbz19oi1VlwTGq_6f0s"
 ```
 
@@ -197,7 +197,7 @@ Let's upload a package to the server inside **Folder3**. From the previous reque
 ##### Request
 ```bash
 curl -L -X POST \
-  "https://fossology-server.com/api/v1/uploads" \
+  "https://fossology-server.com/repo/api/v1/uploads" \
   -H  "folderId: 6" \
   -H  "uploadDescription: Test Upload" \
   -H  "public: public" \
@@ -210,7 +210,7 @@ curl -L -X POST \
 ##### Request
 ```bash
 curl -L -X POST \
-  "https://fossology-server.com/api/v1/uploads" \
+  "https://fossology-server.com/repo/api/v1/uploads" \
   -H 'folderId: 6' \
   -H 'uploadDescription: Test Upload' \
   -H 'uploadType: vcs' \
@@ -230,7 +230,7 @@ curl -L -X POST \
 ##### Request
 ```bash
 curl -L -X POST \
-  "https://fossology-server.com/api/v1/uploads" \
+  "https://fossology-server.com/repo/api/v1/uploads" \
   -H 'folderId: 6' \
   -H 'uploadDescription: Test Upload' \
   -H 'uploadType: url' \
@@ -260,7 +260,7 @@ You can query the jobs running on upload by calling `/jobs` and passing uploadid
 ##### Request
 ```bash
 curl -L -X GET \
-  "https://fossology-server.com/api/v1/jobs?upload=11" \
+  "https://fossology-server.com/repo/api/v1/jobs?upload=11" \
   -H  "Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE1NTEyOTIyMDAsIm5iZiI6MTU1MTIwNTgwMCwianRpIjoiTmk0eiIsInNjb3BlIjoicmVhZCJ9.v2RGTsELimbwF0aaHrJvDwC6bbz19oi1VlwTGq_6f0s"
 ```
 ##### Response
@@ -285,7 +285,7 @@ curl -L -X GET \
 ##### Request
 ```bash
 curl -L -X GET \
-  "https://fossology-server.com/api/v1/uploads" \
+  "https://fossology-server.com/repo/api/v1/uploads" \
   -H "Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJsb2NhbGhvc3QiLCJhdWQiOiJsb2NhbGhvc3QiLCJleHAiOjE1NTgzNzY5OTksIm5iZiI6MTU1NjEzMDYwMCwianRpIjoiTlM0eiIsInNjb3BlIjoid3JpdGUifQ.MaQ98AwRs6zlBgB8cEJJiLfzAX0MiJJqzlIgmRGEgR4"
 ```
 
@@ -331,7 +331,7 @@ Let's schedule all agents for the new upload.
 ##### Request
 ```bash
 curl -L -X POST \
-  https://fossology-server.com/api/v1/jobs \
+  https://fossology-server.com/repo/api/v1/jobs \
   -H 'Content-Type: application/json' \
   -H 'folderId: 1' \
   -H 'uploadId: 11' \
@@ -382,7 +382,7 @@ Once the scan on the upload is finished, you can get the summary about the uploa
 ##### Request
 ```bash
 curl -L -X GET \
-  "https://fossology-server.com/api/v1/uploads/11/summary" \
+  "https://fossology-server.com/repo/api/v1/uploads/11/summary" \
   -H  "Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE1NTEyOTIyMDAsIm5iZiI6MTU1MTIwNTgwMCwianRpIjoiTmk0eiIsInNjb3BlIjoicmVhZCJ9.v2RGTsELimbwF0aaHrJvDwC6bbz19oi1VlwTGq_6f0s"
 ```
 
@@ -411,7 +411,7 @@ Once the upload scanning is done, you can query the licenses found in the upload
 ##### Request
 ```bash
 curl -L -X GET \
-  "https://fossology-server.com/api/v1/uploads/11/licenses?agent=nomos,monk,ojo&containers=true"\
+  "https://fossology-server.com/repo/api/v1/uploads/11/licenses?agent=nomos,monk,ojo&containers=true"\
   -H "Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE1NTEyOTIyMDAsIm5iZiI6MTU1MTIwNTgwMCwianRpIjoiTmk0eiIsInNjb3BlIjoicmVhZCJ9.v2RGTsELimbwF0aaHrJvDwC6bbz19oi1VlwTGq_6f0s"
 ```
 Agents can be choosen from the list `nomos, monk, ninka, ojo, reportImport`. The containers (folders) can be skipped from the listing by setting the flag `containers` to `false`.
@@ -459,7 +459,7 @@ Generating and downloading reports is a two step process. The first request will
 ##### Request
 ```bash
 curl -L -X GET \
-  https://fossology-server.com/api/v1/report \
+  https://fossology-server.com/repo/api/v1/report \
   -H 'Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE1NTEyOTIyMDAsIm5iZiI6MTU1MTIwNTgwMCwianRpIjoiTmk0eiIsInNjb3BlIjoicmVhZCJ9.v2RGTsELimbwF0aaHrJvDwC6bbz19oi1VlwTGq_6f0s' \
   -H 'reportFormat: unifiedreport' \
   -H 'uploadId: 11'
@@ -470,7 +470,7 @@ curl -L -X GET \
 ```json
 {
     "code": 201,
-    "message": "fossology-server.com/api/v1/report/35",
+    "message": "fossology-server.com/repo/api/v1/report/35",
     "type": "INFO"
 }
 ```
