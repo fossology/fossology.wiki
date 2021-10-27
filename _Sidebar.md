@@ -23,3 +23,6 @@
 - [[Google Summer of Code Proposals 2021]]
 - [[Google Summer of Code Proposals 2020]]
 - [[Google Summer of Code Proposals 2019]]
+
+## Contacts
+- [Contact and Information](https://github.com/fossology/fossology/wiki#contact-and-information)
