@@ -203,14 +203,14 @@ Most Probable errors you can face while installing with WSL2 :
 
 2. psql : error(Postgresql isn't running) , To overcome this run the following commands :
 
-### Step 1 : Running "pg_lsclusters" will list all the Postgres Clusters running on your device 
+# Step 1 : Running "pg_lsclusters" will list all the Postgres Clusters running on your device 
 
 ```console
 # Ver  Cluster Port  Status  Owner     Data directory               Log file
   12   main    5432   down   postgres  /var/lib/postgresql/12/main  /var/log/postgresql/postgresql-12-main.log
 ```
 
-### Step 2 : Restart the "pg_ctlcluster"
+# Step 2 : Restart the "pg_ctlcluster"
 
 NOTE : VER is different in different systems , 12 here is used for examples only .
 
@@ -229,6 +229,6 @@ NOTE : VER is different in different systems , 12 here is used for examples only
  1. Create yourself a user with administrative privileges
  1. Change the default password for user fossy
 
-### (Then follow from step 6)[https://github.com/fossology/fossology/wiki/Install-from-Source#6-test-that-things-are-installed-correctly]
+(Then follow from step 6)[https://github.com/fossology/fossology/wiki/Install-from-Source#6-test-that-things-are-installed-correctly]
 
 
