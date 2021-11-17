@@ -185,3 +185,50 @@ Alternatively, you can use the adduser command:
 ```
 
 You can see the rest of what fo-postinstall does in [fossology/install/fo-postinstall](https://github.com/fossology/fossology/blob/master/install/fo-postinstall.in).
+
+### Install for WSL2(OPTIONAL)
+
+NOTE :" FOSSology does not officially support WSL "
+
+Follow all the steps from "Install From Source Section" 
+Also you can refer to the instructional video "https://youtu.be/q12KwmPYZG4"
+
+Most Probable errors you can face while installing with WSL2 :
+
+1. Apache server not running , To overcome this run :
+
+```console 
+# sudo service apache2 start
+```
+
+2. psql : error(Postgresql isn't running) , To overcome this run the following commands :
+
+### Step 1 : Running "pg_lsclusters" will list all the Postgres Clusters running on your device 
+
+```console
+# Ver  Cluster Port  Status  Owner     Data directory               Log file
+  12   main    5432   down   postgres  /var/lib/postgresql/12/main  /var/log/postgresql/postgresql-12-main.log
+```
+
+### Step 2 : Restart the "pg_ctlcluster"
+
+NOTE : VER is different in different systems , 12 here is used for examples only .
+
+```console
+# sudo pg_ctlcluster 12 main start
+
+```
+
+# Run the postinstall script , as mentioned as instructions in "Install From Source "
+
+```console
+# /usr/local/lib/fossology/fo-postinstall
+```
+
+# Login to FOSSology with the default fossy/fossy user and password and:
+ 1. Create yourself a user with administrative privileges
+ 1. Change the default password for user fossy
+
+### (Then follow from step 6)[https://github.com/fossology/fossology/wiki/Install-from-Source#6-test-that-things-are-installed-correctly]
+
+
