@@ -219,13 +219,13 @@ NOTE : VER is different in different systems , 12 here is used for examples only
 
 ```
 
-# Run the postinstall script , as mentioned as instructions in "Install From Source "
+ Run the postinstall script , as mentioned as instructions in "Install From Source "
 
 ```console
 # /usr/local/lib/fossology/fo-postinstall
 ```
 
-# Login to FOSSology with the default fossy/fossy user and password and:
+ Login to FOSSology with the default fossy/fossy user and password and:
  1. Create yourself a user with administrative privileges
  1. Change the default password for user fossy
 
