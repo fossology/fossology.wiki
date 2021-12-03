@@ -146,6 +146,18 @@ The perm_upload table gives groups permission to access an upload. The permissio
   </tr>
 </table>
 
+## User role permissions
+
+FOSSology users can have one of following access level defined in the table bellow. The table also displays permissions of each role.
+| Access level | Permission | View License clearing | Edit License clearing | Obligation Modification | Candidate License Creation | License Modification | User management |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| None | `PLUGIN_DB_NONE` | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| Read-only | `PLUGIN_DB_READ` | ✔️ | ❌ | ❌ | ❌ | ❌ | ❌ |
+| Read-write | `PLUGIN_DB_WRITE` | ✔️ | ✔️ | ❌ | ✔️ | ❌ | ❌ |
+| Clearing administrator | `PLUGIN_DB_WRITE` | ✔️ | ✔️ | ❌ | ✔️ | ❌ | ❌ |
+| Full administrator | `PLUGIN_DB_USERADMIN` | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ |
+
+**Note:** Only Clearing administrator and Full administrator can use the "Mark all the decisions for this upload as global" option under Conf tab of an upload. Otherwise, there is no difference between "Read-write" and "Clearing administrator".
 
 ## One-shot uploads
 
