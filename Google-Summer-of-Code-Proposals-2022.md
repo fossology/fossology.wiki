@@ -236,8 +236,9 @@ Resources:
 | Core Development | ** |
 | Project Infrastructure | *** |
 
-# Meetings table
-All the GSoC calls sorted on topics. Keeping the meetings open for everyone to join.
+# GSOC 2021 Meetings Table
+
+To coordinate work, we have had regular meetings for the different topics open for the community. For example for 2021, find all the GSoC calls sorted on topics. Keeping the meetings open for everyone to join.
 
 | Topic(s) | Timings | Meeting link | ICS |
 | :--- | :--- | :---: | :--- |
