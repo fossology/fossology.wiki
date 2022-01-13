@@ -1,12 +1,10 @@
 Welcome to the main page for all GSoC information until a dedicated page might have been deployed.
 
-**Current Status:** The fossology project would need to setup an application for being a mentor organisation.
+**Current Status:** The fossology project would need to setup an application for being a mentor organization.
 
 ## GSoC 2022 Run Students and Topic Links
 
-| Name | Topic | Link |
-| --- | --- | --- |
-| please apply! | please provide! | https://github.com/ |
+Currently we are gathering the ideas and GSoC related topics at https://github.com/fossology/fossology/discussions/2140
 
 ## Intro
 
@@ -36,7 +34,7 @@ If you are interested in an application - great! We encourage your application. 
 
 ## Examples from Last Year
 
-In 2020, we were awarded three slots, please see here what was the result of it:
+In 2020, we were awarded seven slots, please see here what was the result of it:
 
 * Ayush and Kaushlendra's work on the [Atarashi](https://github.com/fossology/atarashi) license scanner and [Nirjas](https://github.com/fossology/Nirjas)
     - https://github.com/hastagAB/GSoC-2020
@@ -56,6 +54,8 @@ Interested in becoming a mentor? please reach out to us!
 ## Topic Proposals
 
 Please edit this wiki/reach out to us to add more proposals for GSoC 2022.
+
+Currently discussion happening on https://github.com/fossology/fossology/discussions/2140
 
 ## Topic Proposals from 2021
 
