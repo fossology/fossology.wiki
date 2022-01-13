@@ -1,5 +1,7 @@
 Welcome to the main page for all GSoC information until a dedicated page might have been deployed.
 
+**Current Status:** The fossology project would need to setup an application for being a mentor organisation.
+
 ## GSoC 2022 Run Students and Topic Links
 
 | Name | Topic | Link |
