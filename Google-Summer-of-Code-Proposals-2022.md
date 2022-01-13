@@ -1,5 +1,7 @@
 Welcome to the main page for all GSoC information until a dedicated page might have been deployed.
 
+**Update:** Please check issue #2140 for topic updates: https://github.com/fossology/fossology/discussions/2140
+
 **Current Status:** The fossology project would need to setup an application for being a mentor organization.
 
 ## GSoC 2022 Run Students and Topic Links
