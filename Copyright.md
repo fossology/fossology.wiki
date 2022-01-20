@@ -87,3 +87,52 @@ This is the best choice if the copyright agent is missing an entire class of cop
 **Change names.dic**
 
 This is the best choice when there is a specific person that you are looking for. If you know that a piece of code has an author, but the copyright agent is unable to find any statements relating them, add that name to the names.dic file. As with changes to the copyright.dic file, simply run a "make install" and restart the scheduler. Then run the copyright agent on the files again. See [[Useful SQL]] for a method to delete the results for a particular upload.
+
+# Advance search and replace - UI
+
+Once you've uploaded a package and scanned it for Copyright, you might see additional information captured by the agent. Cleaning up this information for each entry is a daunting task. However, FOSSology allows you to select the effected copyrights and replace all of them with a new string.
+
+#### Basic replace
+
+If all rows have similar text, you can replace the text for all rows with following simple steps.
+1. Filter rows by using the "Search" bar on top.
+2. Select the effected rows you would like to be replaced.
+3. Put the new string in "Replace" field.
+4. Hit "Replace selected rows"
+![Basic replace](https://i.imgur.com/uat91b1.png)
+
+This feature, however, will replace the entire text. What if, you do not want to replace the entire row? For example, the year in all rows might be different. For such scenarios, "Advance Search" comes handy.
+
+#### Advance search and replace
+
+With advance search, you can have some placeholders in your search string. It allows working on rows where they differ only at some places.
+Let's take an example from our package and see how this feature can help you speedup your work. We are using [diffutils-3.5](https://ftp.gnu.org/gnu/diffutils/diffutils-3.5.tar.xz) for this example.
+![Example copyrights](https://i.imgur.com/EKfpwt6.png)
+
+In this example, valid/clean copyrights will be `Copyright (C) <year> Free Software Foundation, Inc.`. But we can not use "Basic replace" as each row has different year in string. To match such copyrights and remove anything following `, Inc.`, let's see how we can use the "Advance search" feature.
+1. We need to filter interesting strings to make our work bit easier.
+  - ![Filter](https://i.imgur.com/IXTZfqM.png)
+2. Now, we need to fabricate an Advance search string.
+  - Since our copyrights follow `Copyright <year> Free Software Foundation, Inc.` syntax, we can make use of placeholder `(*)`
+  - The string can be written as `Copyright (*) Free Software Foundation, Inc.`
+  - But, the filter matches complete string and will leave rows which have characters following `, Inc.` which we want to remove. Let's create placeholder for them as well.
+  - `Copyright (*) Free Software Foundation, Inc.(*)` <- **Note:** No space before last placeholder.
+3. Select rows which need update.
+  - You have control to select which rows you want to work with. But if your query is good, you can select all rows at once.
+  - ![Select rows to update](https://i.imgur.com/zZKTlpX.png)
+4. Put in the "Advance search" string and create replacement text.
+  - Put the Advance search string from step 2 in "Advance search" box.
+  - Hit "Create replacement text" button. Immediately, the search string will be copied into "Replace" field with every placeholder `(*)` replaced with it's position `$1` and `$2`.
+  - Whatever matches in our placeholder, is given a location like `$1` and `$2` which we can play with.
+5. Making changes in final replace string and testing it.
+  - If we remove the `$2` from "Replace" field, we remove everything from original string which is at our second placeholder `(*)`.
+  - Making other changes like replacing `Inc.` with `Incorporated`, the same change will be done in original string.
+  - After making changes we like, hitting "Test replacement" will take first row from all selected rows and perform the replace operation. The results will be displayed in a table bellow.
+  - Once you are satisfied with the changes, hit "Replace selected rows" to perform the replacement on all selected row.
+  - ![Test and replace](https://i.imgur.com/tAvneNu.png)
+6. After the operation, the copyrights look much neat.
+  - ![Search and replace result](https://i.imgur.com/fXLtuwT.png)
+
+It is advisable to test your replacements first with rows your want to replace and rows you do not want to replace before making final submission.
+
+The placeholders `(*)` will match everything are equivalent of `(.*)` match group from RegEx. Similarly, the replacement placeholders `$1` are equivalent of `\1` match group number from RegEx.
