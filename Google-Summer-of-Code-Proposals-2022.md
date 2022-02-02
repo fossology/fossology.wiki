@@ -110,6 +110,7 @@ Currently discussion happening on https://github.com/fossology/fossology/discuss
 ### REST API and UI improvements
 
 **Goal:** Bringing new [FOSSologyUI](https://github.com/fossology/FOSSologyUI) towards completion
+
 1. Continue work on React repo.
   - Bring in new features.
   - New design patterns.
@@ -130,6 +131,7 @@ Currently discussion happening on https://github.com/fossology/fossology/discuss
 ### Adopting REUSE standards in FOSSology
 
 **Goal:** Adopting [REUSE.software specs](https://reuse.software/spec/) in FOSSology codebase
+
 Copyright and licensing is difficult, especially when reusing software from different projects that are released under various different licenses. REUSE make it easier for you to declare the licenses under which your works are released, but they also make it easier for a computer to understand how your project is licensed. This specification defines a standardized method for declaring copyright and licensing for software projects. REUSE also helps in creating a bill of materials with just one simple command.
 
 FOSSology currently uses old methods of defining licenses on source files which can lead to some ambiguity. Following the REUSE specs, the code base of FOSSology should be updated with new licensing format.
@@ -149,6 +151,7 @@ FOSSology currently uses old methods of defining licenses on source files which 
 ### Improving FOSSology CI scanner image
 
 **Goal:** Enhancing current scanner image with new reports and features
+
 As a fun project, FOSSology started combining scanners in a simple and small Docker image which can be run on CI providers. The image is currently capable of understanding build environment (GitLab/GitHub Actions/Travis) and use their API's to fetch diff of a branch or scan the complete repo. The capabilities of image include license scanning with Nomos and ojo scanners, copyright and keyword scanning with respective scanners. The image makes use of a Python script to perform all the tasks.
 
 1. The script, however, currently prints report in text format on console and generate the same as an artifact. It can be improved by generating reports in other formats like SPDX reports. See [their Python API](https://github.com/spdx/tools-python).
@@ -176,6 +179,7 @@ As a fun project, FOSSology started combining scanners in a simple and small Doc
 ### Enhancement with ClearlyDefined.io (spasht)
 
 **Goal:** Contribute compliance metadata back to ClearlyDefined.io and community
+
 Clearly defined is a project for collecting metadata about published software. This metadata shall help, among other things, for achieving OSS license compliance. More info can be found at:
 - Docs -- https://docs.clearlydefined.io
 - GitHub -- https://github.com/clearlydefined/clearlydefined
@@ -232,6 +236,7 @@ The spasht agent is already pulling the data from ClearlyDefined, following enha
 ### Compatibility for PHP-8
 
 **Goal:** FOSSology should be compatible with the PHP-8 version
+
 1. Syntax compatibility for PHP-8
 2. Backward compatibility with PHP-7.2.24
 3. Omit all the deprecated features.
