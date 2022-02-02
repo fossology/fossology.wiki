@@ -136,7 +136,7 @@ Copyright and licensing is difficult, especially when reusing software from diff
 
 FOSSology currently uses old methods of defining licenses on source files which can lead to some ambiguity. Following the REUSE specs, the code base of FOSSology should be updated with new licensing format.
 
-**Note:** On its own, the project is very small for being a GSoC project. We can club it with other tasks, like working on issue #1592 
+**Note:** On its own, the project is very small for being a GSoC project. We can club it with other tasks, like working on [issue #1592](https://github.com/fossology/fossology/issues/1592)
 
 | Category | Rating |
 | :-- | :-- |
