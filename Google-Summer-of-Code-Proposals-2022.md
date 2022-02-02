@@ -41,7 +41,8 @@ Also - very much fun - There are some YouTube videos created:
 - Ayush made a youtube video / interview style of his experience: https://youtu.be/C8f_etew-yc
 - Hypnos invited Darshan for an interview: https://youtu.be/_KbQ83JK7Q0
 
-In 2021, the GSOC programme awarded the fossology project with 7 slots. It was a lot bigger and a lot of fun for 2021, a dedicated page has been set up. Please see the GOSC works at https://fossology.github.io/gsoc/ From this page you can can get also an idea about the work being carried out: check the weekly reporting, (for example for the UI project)[https://fossology.github.io/gsoc/docs/2021/ui/].
+In 2021, the GSOC program awarded the fossology project with 7 slots. It was a lot bigger and a lot of fun for 2021, a dedicated page has been set up. Please see the GOSC works at https://fossology.github.io/gsoc/
+<br />From this page you can can get also an idea about the work being carried out: check the weekly reporting, [for example for the UI project](https://fossology.github.io/gsoc/docs/2021/ui/).
 
 ## Mentors
 
