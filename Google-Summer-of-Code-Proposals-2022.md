@@ -48,6 +48,10 @@ In 2021, the GSOC program awarded the fossology project with 7 slots. It was a l
 
 Interested in becoming a mentor? Please reach out to us!
 
+#### Proposals so far:
+
+* Shruti Agarwal for FOSSologyUI
+
 ## Topic Proposals
 
 Please edit this wiki/reach out to us to add more proposals for GSoC 2022.
