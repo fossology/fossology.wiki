@@ -67,6 +67,7 @@ Currently discussion happening on https://github.com/fossology/fossology/discuss
 1. [Enhancement with ClearlyDefined.io (spasht)](https://github.com/fossology/fossology/wiki/Google-Summer-of-Code-Proposals-2022#enhancement-with-clearlydefinedio-spasht)
 1. [Compatibility for PHP-8](https://github.com/fossology/fossology/wiki/Google-Summer-of-Code-Proposals-2022#Compatibility-for-PHP-8)
 1. [Introduce concept of project in FOSSology](https://github.com/fossology/fossology/wiki/Google-Summer-of-Code-Proposals-2022#Introduce-concept-of-project-in-FOSSology)
+1. [Improve Minerva OSS Dataset and implement models for Atarashi](https://github.com/fossology/fossology/wiki/Google-Summer-of-Code-Proposals-2022#Improve-Minerva-OSS-Dataset-and-implement-models-for-Atarashi)
 
 ### SPDX naming updates and reporting
 
@@ -315,6 +316,31 @@ Practical use example:
 | Project Infrastructure | * |
 | Project size | Medium |
 | Preferred contributor | Student |
+
+### Improve Minerva OSS Dataset and implement models for Atarashi
+
+**Goal:** To implement a semantic text model for finding out OSS license similarity with best accuracy
+
+OSS Dataset Repository: [Minerva Dataset Generation](https://github.com/fossology/Minerva-Dataset-Generation)
+Atarashi Repository: [FOSSology/Atarashi](https://github.com/fossology/atarashi)
+
+In [GSoC 2021 @FOSSology](https://fossology.github.io/gsoc/docs/2021/) we have created our initial OSS License Dataset "[Minerva Dataset Generation](https://github.com/fossology/Minerva-Dataset-Generation)" which can be used to build Machine Learning models for license detection in [Atarashi](https://github.com/fossology/atarashi). We are now planning to try out few machine learning models to be trained on our dataset for the use case of Atarashi (OSS License Detection). As the open source license texts differ by very few tokens only which changes the meaning of the text. Semantic Similarity models might be the good place to try but we are open to discuss more about any other models that can fit our use case perfectly.
+
+### Tasks:
+* Improve [Minerva Dataset Generation](https://github.com/fossology/Minerva-Dataset-Generation) for more accurate license files
+* Research and suggest various ML/DL models to be implemented for [Atarashi](https://github.com/fossology/atarashi) (open for discussion)
+* Implement the best model discussed for [Atarashi](https://github.com/fossology/atarashi)
+* Improve the performance
+
+| Category | Rating |
+| :-- | :-- |
+| Low Hanging Fruit | ** |
+| Risk/Exploratory | * |
+| Fun/Periphial | *** |
+| Core Development | ** |
+| Project Infrastructure | * |
+| Project size | Medium |
+| Preferred contributor | Student/Professional |
 
 # GSOC 2022 Meetings Table
 
