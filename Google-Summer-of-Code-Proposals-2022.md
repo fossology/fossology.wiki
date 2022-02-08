@@ -50,7 +50,13 @@ Interested in becoming a mentor? Please reach out to us!
 
 #### Proposals so far:
 
-* Shruti Agarwal for FOSSologyUI
+* [Shruti Agarwal](https://github.com/Shruti3004) for FOSSologyUI
+* [Kaushlendra Pratap](https://github.com/Kaushl2208)
+* [Anupam Ghosh](https://github.com/ag4ums)
+* [Gaurav Mishra](https://github.com/GMishx)
+* [Ayush Bhardwaj](https://github.com/hastagAB)
+* [Shaheem Azmal M MD](https://github.com/shaheemazmalmmd)
+* [Nicolas Toussaint](https://github.com/NicolasToussaint)
 
 ## Topic Proposals
 
@@ -321,7 +327,7 @@ Practical use example:
 
 **Goal:** To implement a semantic text model for finding out OSS license similarity with best accuracy
 
-OSS Dataset Repository: [Minerva Dataset Generation](https://github.com/fossology/Minerva-Dataset-Generation)
+OSS Dataset Repository: [Minerva Dataset Generation](https://github.com/fossology/Minerva-Dataset-Generation);
 Atarashi Repository: [FOSSology/Atarashi](https://github.com/fossology/atarashi)
 
 In [GSoC 2021 @FOSSology](https://fossology.github.io/gsoc/docs/2021/) we have created our initial OSS License Dataset "[Minerva Dataset Generation](https://github.com/fossology/Minerva-Dataset-Generation)" which can be used to build Machine Learning models for license detection in [Atarashi](https://github.com/fossology/atarashi). We are now planning to try out few machine learning models to be trained on our dataset for the use case of Atarashi (OSS License Detection). As the open source license texts differ by very few tokens only which changes the meaning of the text. Semantic Similarity models might be the good place to try but we are open to discuss more about any other models that can fit our use case perfectly.
