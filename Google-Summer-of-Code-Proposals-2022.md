@@ -57,6 +57,7 @@ Interested in becoming a mentor? Please reach out to us!
 * [Ayush Bhardwaj](https://github.com/hastagAB)
 * [Shaheem Azmal M MD](https://github.com/shaheemazmalmmd)
 * [Nicolas Toussaint](https://github.com/NicolasToussaint)
+* [Avinal Kumar](https://github.com/avinal)
 
 ## Topic Proposals
 
