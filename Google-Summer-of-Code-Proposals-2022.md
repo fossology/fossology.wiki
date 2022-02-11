@@ -68,6 +68,7 @@ Currently discussion happening on https://github.com/fossology/fossology/discuss
 
 1. [SPDX naming updates and reporting](https://github.com/fossology/fossology/wiki/Google-Summer-of-Code-Proposals-2022#spdx-naming-updates-and-reporting)
 1. [REST API and UI improvements](https://github.com/fossology/fossology/wiki/Google-Summer-of-Code-Proposals-2022#rest-api-and-ui-improvements)
+1. [Integrating Open Source Review Toolkit](https://github.com/fossology/fossology/wiki/Google-Summer-of-Code-Proposals-2022#Integrating-Open-Source-Review-Toolkit)
 1. [Adopting REUSE standards in FOSSology](https://github.com/fossology/fossology/wiki/Google-Summer-of-Code-Proposals-2022#Adopting-REUSE-standards-in-FOSSology)
 1. [Improving FOSSology CI scanner image](https://github.com/fossology/fossology/wiki/Google-Summer-of-Code-Proposals-2022#Improving-FOSSology-CI-scanner-image)
 1. [Enhancement with ClearlyDefined.io (spasht)](https://github.com/fossology/fossology/wiki/Google-Summer-of-Code-Proposals-2022#enhancement-with-clearlydefinedio-spasht)
@@ -136,6 +137,28 @@ Currently discussion happening on https://github.com/fossology/fossology/discuss
 | Fun/Periphial | *** |
 | Core Development | ** |
 | Project Infrastructure | *** |
+| Project size | Large |
+| Preferred contributor | Student/Professional |
+
+## Integrating Open Source Review Toolkit
+
+**Goal:** Using ORT to fetch dependencies and generate SBOM
+
+Build systems fetch the required dependencies (library/artifact) for a project while building the project. Its important to get an insight of these dependencies for license compliance check.
+
+The [OSS Review Toolkit](https://github.com/oss-review-toolkit/ort) is an open source project helps to find dependencies in a project.
+
+The goal of this project is to render the project dependencies created by ort and display those in the fossology-UI. Dependencies can be scheduled directly from the UI and scan with fossology.
+
+Alternative: [oss-review-toolkit/ort#2694](https://github.com/oss-review-toolkit/ort/issues/2694)
+
+| Category | Rating |
+| :-- | :-- |
+| Low Hanging Fruit | - |
+| Risk/Exploratory | - |
+| Fun/Periphial | ** |
+| Core Development | *** |
+| Project Infrastructure | * |
 | Project size | Large |
 | Preferred contributor | Student/Professional |
 
