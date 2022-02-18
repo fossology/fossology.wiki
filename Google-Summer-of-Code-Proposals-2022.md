@@ -1,6 +1,6 @@
 Welcome to the main page for all GSoC 2022 related information.
 
-**Current Status:** The fossology project would need to setup an application for being a mentor organization.
+**Current Status:** The fossology project has applied to the GSoC 2022. We are waiting for the result announcements.
 
 ## Intro
 
@@ -76,6 +76,8 @@ Currently discussion happening on https://github.com/fossology/fossology/discuss
 1. [Compatibility for PHP-8](https://github.com/fossology/fossology/wiki/Google-Summer-of-Code-Proposals-2022#Compatibility-for-PHP-8)
 1. [Introduce concept of project in FOSSology](https://github.com/fossology/fossology/wiki/Google-Summer-of-Code-Proposals-2022#Introduce-concept-of-project-in-FOSSology)
 1. [Improve Minerva OSS Dataset and implement models for Atarashi](https://github.com/fossology/fossology/wiki/Google-Summer-of-Code-Proposals-2022#Improve-Minerva-OSS-Dataset-and-implement-models-for-Atarashi)
+1. [Overhauling scheduler design](https://github.com/fossology/fossology/wiki/Google-Summer-of-Code-Proposals-2022#Overhauling-scheduler-design)
+1. [Debian packaging for Debian repository](https://github.com/fossology/fossology/wiki/Google-Summer-of-Code-Proposals-2022#Debian-packaging-for-Debian-repository)
 
 ### SPDX naming updates and reporting
 
@@ -370,6 +372,74 @@ In [GSoC 2021 @FOSSology](https://fossology.github.io/gsoc/docs/2021/) we have c
 | Core Development | ** |
 | Project Infrastructure | * |
 | Project size | Medium |
+| Preferred contributor | Student/Professional |
+
+### Overhauling scheduler design
+
+**Goal:** Improving FOSSology scheduler or replacing with OTS solution
+
+The existing scheduler design is causing new issues which need to be addressed. Moreover, existing scheduler design is not touched in years.
+
+**Concerning points**
+1. The scheduler is written in C which makes it next to impossible to find cause of a failure.
+2. The C language does not support exception handling out of the box. It makes code less readable and prone to errors.
+3. The linear queue design causes issue when there should be only one instance of an agent running for an upload, but overall the agent is not mutually exclusive.
+    > For example, if the monkbulk has a limit set to 1, it should be implied for only single upload. But with linear queue, this monkbulk job will block all other agents from executing even when they are not effected by the results of monkbulk.
+    >
+    > This essentially makes the agent mutually exclusive even though, there is a special flag EXCLUSIVE for the very same purpose: https://github.com/fossology/fossology/wiki/Job-Scheduler#agentconfs
+  - One idea on redesigning the queue, it can be broken into buckets per upload each maintaining its own priority queue. There can be another queue for global operations like maintenance, delagent, etc.
+  - Doing so, each bucket can be traversed in round-robin and pick first pending job and check against host limit. This will eliminate the scenario mentioned in point 3. Also, exclusive agents can be sent to global queue.
+    ```
+      upload specific queue
+    |-<upload_2> -> nomos, copyright, ojo, keyword
+    |-<upload_3> -> monkbulk, decider, monkbulk, decider
+    |-<upload_4> -> reuser, decider
+    
+    global queue
+    -> delagent,
+    ```
+4. Since the FOSSology is released, there can be number of new scheduling libraries being released which needs to be explored. They can be a nice addition to the project.
+
+| Category | Rating |
+| :-- | :-- |
+| Low Hanging Fruit | - |
+| Risk/Exploratory | ** |
+| Fun/Periphial | *** |
+| Core Development | *** |
+| Project Infrastructure | * |
+| Project size | Large |
+| Preferred contributor | Professional |
+
+### Debian packaging for Debian repository
+
+**Goal:** Improve Debian packaging and make it acceptable for APT
+
+The existing effort to put FOSSology under Debian packaging list needs to be taken forward. A repository under Debian Salsa was setup initially but not maintained any more: https://salsa.debian.org/fossology-team/fossology<br />
+It is configured to use [gbp](https://honk.sigxcpu.org/piki/projects/git-buildpackage/).
+
+**Blockers**
+
+1. The Debian building mechanism does not allow installation from sources other than apt. The Composer packages need to be packed as Debian packages and shipped with FOSSology.
+2. Packaging and shipping other tools needs to satisfy their licensing terms.
+3. The versions of packages in APT and actual versions used are different.
+4. APT also provides JS libraries like JQuery and DataTables but RHL does not.
+
+**See also**
+* https://github.com/fossology/fossology/pull/2075
+* https://wiki.debian.org/PackagingWithGit
+* https://wiki.debian.org/SimplePackagingTutorial
+* https://wiki.debian.org/Diagrams
+* https://wiki.debian.org/PHP
+* https://peertube.debian.social/videos/watch/0fb2dbc4-f43d-477e-8b14-20c426f970de
+
+| Category | Rating |
+| :-- | :-- |
+| Low Hanging Fruit | * |
+| Risk/Exploratory | ** |
+| Fun/Periphial | *** |
+| Core Development | * |
+| Project Infrastructure | *** |
+| Project size | Small |
 | Preferred contributor | Student/Professional |
 
 # GSOC 2022 Meetings Table
