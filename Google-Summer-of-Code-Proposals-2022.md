@@ -143,7 +143,7 @@ Currently discussion happening on https://github.com/fossology/fossology/discuss
 | Project size | Large |
 | Preferred contributor | Student/Professional |
 
-## Integrating Open Source Review Toolkit
+### Integrating Open Source Review Toolkit
 
 **Goal:** Using ORT to fetch dependencies and generate SBOM
 
