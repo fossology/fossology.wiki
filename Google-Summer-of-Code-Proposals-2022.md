@@ -110,7 +110,7 @@ Currently discussion happening on https://github.com/fossology/fossology/discuss
 | Fun/Periphial | ** |
 | Core Development | *** |
 | Project Infrastructure | *** |
-| Project size | Medium |
+| Project size | 175 hour |
 | Preferred contributor | Student |
 
 ### Notes from SPDX DocFest:
@@ -140,7 +140,7 @@ Currently discussion happening on https://github.com/fossology/fossology/discuss
 | Fun/Periphial | *** |
 | Core Development | ** |
 | Project Infrastructure | *** |
-| Project size | Large |
+| Project size | 350 hour |
 | Preferred contributor | Student/Professional |
 
 ### Integrating Open Source Review Toolkit
@@ -162,7 +162,7 @@ Alternative: [oss-review-toolkit/ort#2694](https://github.com/oss-review-toolkit
 | Fun/Periphial | ** |
 | Core Development | *** |
 | Project Infrastructure | * |
-| Project size | Large |
+| Project size | 350 hour |
 | Preferred contributor | Student/Professional |
 
 ### Adopting REUSE standards in FOSSology
@@ -182,7 +182,7 @@ FOSSology currently uses old methods of defining licenses on source files which 
 | Fun/Periphial | * |
 | Core Development | * |
 | Project Infrastructure | *** |
-| Project size | Small |
+| Project size | 175 hour |
 | Preferred contributor | Student |
 
 ### Improving FOSSology CI scanner image
@@ -210,7 +210,7 @@ As a fun project, FOSSology started combining scanners in a simple and small Doc
 | Fun/Periphial | *** |
 | Core Development | ** |
 | Project Infrastructure | *** |
-| Project size | Large |
+| Project size | 350 hour |
 | Preferred contributor | Student/Professional |
 
 ### Enhancement with ClearlyDefined.io (spasht)
@@ -267,7 +267,7 @@ The spasht agent is already pulling the data from ClearlyDefined, following enha
 | Fun/Periphial | ** |
 | Core Development | ** |
 | Project Infrastructure | * |
-| Project size | Medium |
+| Project size | 175 hour |
 | Preferred contributor | Student/Professional |
 
 ### Compatibility for PHP-8
@@ -296,7 +296,7 @@ The spasht agent is already pulling the data from ClearlyDefined, following enha
 | Fun/Periphial | * |
 | Core Development | *** |
 | Project Infrastructure | *** |
-| Project size | Medium |
+| Project size | 175 hour |
 | Preferred contributor | Student |
 
 **Good to have:** Improving the MVC architecture of Fossology using Symfony
@@ -346,7 +346,7 @@ Practical use example:
 | Fun/Periphial | * |
 | Core Development | *** |
 | Project Infrastructure | * |
-| Project size | Medium |
+| Project size | 175 hour |
 | Preferred contributor | Student |
 
 ### Improve Minerva OSS Dataset and implement models for Atarashi
@@ -371,7 +371,7 @@ In [GSoC 2021 @FOSSology](https://fossology.github.io/gsoc/docs/2021/) we have c
 | Fun/Periphial | *** |
 | Core Development | ** |
 | Project Infrastructure | * |
-| Project size | Medium |
+| Project size | 175 hour |
 | Preferred contributor | Student/Professional |
 
 ### Overhauling scheduler design
@@ -407,7 +407,7 @@ The existing scheduler design is causing new issues which need to be addressed. 
 | Fun/Periphial | *** |
 | Core Development | *** |
 | Project Infrastructure | * |
-| Project size | Large |
+| Project size | 350 hour |
 | Preferred contributor | Professional |
 
 ### Debian packaging for Debian repository
@@ -439,7 +439,7 @@ It is configured to use [gbp](https://honk.sigxcpu.org/piki/projects/git-buildpa
 | Fun/Periphial | *** |
 | Core Development | * |
 | Project Infrastructure | *** |
-| Project size | Small |
+| Project size | 175 hour |
 | Preferred contributor | Student/Professional |
 
 # GSOC 2022 Meetings Table
