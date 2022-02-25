@@ -110,6 +110,7 @@ Currently discussion happening on https://github.com/fossology/fossology/discuss
 | Fun/Periphial | ** |
 | Core Development | *** |
 | Project Infrastructure | *** |
+| Possible mentors | Gaurav, Shaheem, Michael |
 | Project size | 175 hour |
 | Preferred contributor | Student |
 
@@ -140,6 +141,7 @@ Currently discussion happening on https://github.com/fossology/fossology/discuss
 | Fun/Periphial | *** |
 | Core Development | ** |
 | Project Infrastructure | *** |
+| Possible mentors | Shruti, Shaheem |
 | Project size | 350 hour |
 | Preferred contributor | Student/Professional |
 
@@ -162,6 +164,7 @@ Alternative: [oss-review-toolkit/ort#2694](https://github.com/oss-review-toolkit
 | Fun/Periphial | ** |
 | Core Development | *** |
 | Project Infrastructure | * |
+| Possible mentors | Gaurav, Shaheem, Avinal, Michael |
 | Project size | 350 hour |
 | Preferred contributor | Student/Professional |
 
@@ -182,6 +185,7 @@ FOSSology currently uses old methods of defining licenses on source files which 
 | Fun/Periphial | * |
 | Core Development | * |
 | Project Infrastructure | *** |
+| Possible mentors | Gaurav, Michael, Nicolas |
 | Project size | 175 hour |
 | Preferred contributor | Student |
 
@@ -210,6 +214,7 @@ As a fun project, FOSSology started combining scanners in a simple and small Doc
 | Fun/Periphial | *** |
 | Core Development | ** |
 | Project Infrastructure | *** |
+| Possible mentors | Gaurav, Anupam |
 | Project size | 350 hour |
 | Preferred contributor | Student/Professional |
 
@@ -267,6 +272,7 @@ The spasht agent is already pulling the data from ClearlyDefined, following enha
 | Fun/Periphial | ** |
 | Core Development | ** |
 | Project Infrastructure | * |
+| Possible mentors | Gaurav, Kaushlendra |
 | Project size | 175 hour |
 | Preferred contributor | Student/Professional |
 
@@ -296,6 +302,7 @@ The spasht agent is already pulling the data from ClearlyDefined, following enha
 | Fun/Periphial | * |
 | Core Development | *** |
 | Project Infrastructure | *** |
+| Possible mentors | Shaheem, Kaushlendra, Avinal |
 | Project size | 175 hour |
 | Preferred contributor | Student |
 
@@ -346,6 +353,7 @@ Practical use example:
 | Fun/Periphial | * |
 | Core Development | *** |
 | Project Infrastructure | * |
+| Possible mentors | Nicolas, Anupam |
 | Project size | 175 hour |
 | Preferred contributor | Student |
 
@@ -371,6 +379,7 @@ In [GSoC 2021 @FOSSology](https://fossology.github.io/gsoc/docs/2021/) we have c
 | Fun/Periphial | *** |
 | Core Development | ** |
 | Project Infrastructure | * |
+| Possible mentors | Anupam, Ayush, Kaushlendra |
 | Project size | 175 hour |
 | Preferred contributor | Student/Professional |
 
@@ -407,6 +416,7 @@ The existing scheduler design is causing new issues which need to be addressed. 
 | Fun/Periphial | *** |
 | Core Development | *** |
 | Project Infrastructure | * |
+| Possible mentors | Gaurav, Anupam, Michael |
 | Project size | 350 hour |
 | Preferred contributor | Professional |
 
@@ -439,6 +449,7 @@ It is configured to use [gbp](https://honk.sigxcpu.org/piki/projects/git-buildpa
 | Fun/Periphial | *** |
 | Core Development | * |
 | Project Infrastructure | *** |
+| Possible mentors | Gaurav, Michael |
 | Project size | 175 hour |
 | Preferred contributor | Student/Professional |
 
