@@ -436,6 +436,7 @@ It is configured to use [gbp](https://honk.sigxcpu.org/piki/projects/git-buildpa
 
 **See also**
 * https://github.com/fossology/fossology/pull/2075
+* Good example: https://salsa.debian.org/debian/reuse
 * https://wiki.debian.org/PackagingWithGit
 * https://wiki.debian.org/SimplePackagingTutorial
 * https://wiki.debian.org/Diagrams
