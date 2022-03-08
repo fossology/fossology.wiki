@@ -1,6 +1,6 @@
 Welcome to the main page for all GSoC 2022 related information.
 
-**Current Status:** The fossology project has applied to the GSoC 2022. We are waiting for the result announcements.
+**Current Status:** [The fossology project has been selected for GSoC 2022 program](https://summerofcode.withgoogle.com/programs/2022/organizations/fossology).
 
 ## Intro
 
