@@ -207,6 +207,11 @@ As a fun project, FOSSology started combining scanners in a simple and small Doc
     - If there are unidentified licenses left, provide a link for manual review.
     - This can be extended to integrate with ticket management systems like Jira and redmine.
 
+**Resources:**
+- Current documenation: https://gitlab.com/GMishx/fossology/-/merge_requests
+- Sample outputs: https://gitlab.com/GMishx/fossology/-/merge_requests
+- Sample implementaiton for GHA: https://github.com/GMishx/fossology-scan
+
 | Category | Rating |
 | :-- | :-- |
 | Low Hanging Fruit | - |
