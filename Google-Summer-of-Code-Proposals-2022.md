@@ -58,6 +58,7 @@ Interested in becoming a mentor? Please reach out to us!
 * [Shaheem Azmal M MD](https://github.com/shaheemazmalmmd)
 * [Nicolas Toussaint](https://github.com/NicolasToussaint)
 * [Avinal Kumar](https://github.com/avinal)
+* [Vasudev Maduri](https://github.com/vasudevmaduri)
 
 ## Topic Proposals
 
@@ -384,7 +385,7 @@ In [GSoC 2021 @FOSSology](https://fossology.github.io/gsoc/docs/2021/) we have c
 | Fun/Periphial | *** |
 | Core Development | ** |
 | Project Infrastructure | * |
-| Possible mentors | Anupam, Ayush, Kaushlendra |
+| Possible mentors | Anupam, Ayush, Kaushlendra, Vasudev |
 | Project size | 175 hour |
 | Preferred contributor | Student/Professional |
 
