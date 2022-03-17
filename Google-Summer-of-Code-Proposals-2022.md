@@ -59,6 +59,7 @@ Interested in becoming a mentor? Please reach out to us!
 * [Nicolas Toussaint](https://github.com/NicolasToussaint)
 * [Avinal Kumar](https://github.com/avinal)
 * [Vasudev Maduri](https://github.com/vasudevmaduri)
+* [Vivek Kumar](https://github.com/viv9k)
 
 ## Topic Proposals
 
