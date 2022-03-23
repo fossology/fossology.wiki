@@ -60,6 +60,7 @@ Interested in becoming a mentor? Please reach out to us!
 * [Avinal Kumar](https://github.com/avinal)
 * [Vasudev Maduri](https://github.com/vasudevmaduri)
 * [Vivek Kumar](https://github.com/viv9k)
+* [Sahil Jha](https://github.com/sjha2048)
 
 ## Topic Proposals
 
@@ -143,7 +144,7 @@ Currently discussion happening on https://github.com/fossology/fossology/discuss
 | Fun/Periphial | *** |
 | Core Development | ** |
 | Project Infrastructure | *** |
-| Possible mentors | Shruti, Shaheem |
+| Possible mentors | Shruti, Shaheem, Sahil, Vivek |
 | Project size | 350 hour |
 | Preferred contributor | Student/Professional |
 
