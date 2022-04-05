@@ -27,7 +27,7 @@ For the following process, we are using [Auth0](https://auth0.com) as an authent
   - OIDC Secret: "Client Secret" from Auth0
   - Redirect URL: This will be the callback URL (the URL where app is hosted)
   - OIDC Discovery URL: Available under "Advanced Settings > Endpoints" as "OpenID Configuration".
-    ![snap](https://user-images.githubusercontent.com/18077542/161733475-64beee1c-b749-4de7-8ec1-379559bbf52b.png)
+    ![snap](https://user-images.githubusercontent.com/18077542/161741819-2a552cf1-e73b-46dc-ab59-2a6ed6b02e73.png)
 3. Hit "Update" to save the changes. FOSSology will try to pull other URLs from the Discovery URL. Make sure all fields are filled.
   - "Logout URL" is optional and is used to redirect user once they logout.
     ![snap](https://user-images.githubusercontent.com/18077542/161736333-15772779-7bd3-4796-839a-100ed684744a.png)
