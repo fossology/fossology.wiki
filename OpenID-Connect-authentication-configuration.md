@@ -19,10 +19,10 @@ OpenID Connect is an authentication layer on top of OAuth 2.0 framework. Major a
     7. [Restrict REST API token type](#restrict-rest-api-token-type)
 
 ## Setting up UI authentication
-For the following process, we are using [Auth0](https://auth0.com) as an authentication provider.
+For the following process, we are using [Auth0](https://auth0.com) as an authentication provider. However, except for the registration process, everything else should be same for all providers.
 ### Prerequisites
-1. A provider which supports OpenID Connect Authorization Code Flow
-2. Network connectivity with provider
+1. A provider which supports OpenID Connect Authorization Code Flow ([Auth0](https://auth0.com) for example)
+2. Network connectivity with provider from the server (server will make some `GET` and `POST` requests to the provider)
 3. Administrative account on FOSSology
 ### Registering application
 1. Signup with Auth0 and add a new application as "Regular Web App":
@@ -30,15 +30,15 @@ For the following process, we are using [Auth0](https://auth0.com) as an authent
 2. Goto application "Settings" and fill out basic information.
     ![snap](https://user-images.githubusercontent.com/18077542/161729255-f2884202-73e0-4606-9722-5a1281468a77.png)
 3. Add "Application Login URI" and "Allowed Callback URLs" to point to your FOSSology homepage.
-    ![snap](https://user-images.githubusercontent.com/18077542/161729895-f99f4c44-d0a1-40fc-871b-2391088054a7.png)
+    ![snap](https://user-images.githubusercontent.com/18077542/161905167-a4ebbfd0-425d-429b-8a0e-bc14a5c4f374.png)
 4. Add the server domain to "Allowed Web Origins" and "Allowed Origins (CORS)".
 5. Under application setting, goto bottom in Advance Settings and make sure "Authorization Code" Grant Type is checked.
     ![snap](https://user-images.githubusercontent.com/18077542/161731593-90af2023-1607-4705-845f-dd4c4b153ee7.png)
 6. Under Applications, goto APIs and copy the "API Audience" URL.
     - Paste this copied URL in your account settings as "Default Audience".
     - Without this step, Auth0 generates a [proprietary access token](https://community.auth0.com/t/why-is-my-access-token-not-a-jwt-opaque-token/31028) and break the application.
-  ![snap](https://user-images.githubusercontent.com/18077542/161750550-4e7d8b18-2d3a-49c7-adfd-b42524f10b9e.png)
-  ![snap](https://user-images.githubusercontent.com/18077542/161750776-157e4938-b96e-4851-83d3-f476b6fabfc5.png)
+    ![snap](https://user-images.githubusercontent.com/18077542/161750550-4e7d8b18-2d3a-49c7-adfd-b42524f10b9e.png)
+    ![snap](https://user-images.githubusercontent.com/18077542/161750776-157e4938-b96e-4851-83d3-f476b6fabfc5.png)
 ### Configure FOSSology
 1. Login to FOSSology and head over to "Admin > Customize".
 2. Find following fields and fill them.
@@ -48,10 +48,12 @@ For the following process, we are using [Auth0](https://auth0.com) as an authent
     - Redirect URL: This will be the callback URL (the URL where app is hosted).
       - Make sure the redirect URL matches callback URL in Registering application section.
     - OIDC Discovery URL: Available under "Advanced Settings > Endpoints" as "OpenID Configuration".
-    ![snap](https://user-images.githubusercontent.com/18077542/161741819-2a552cf1-e73b-46dc-ab59-2a6ed6b02e73.png)
+    ![snap](https://user-images.githubusercontent.com/18077542/161906217-c14924fe-1402-40a7-a2a9-e39d6701f231.png)
 3. Hit "Update" to save the changes. FOSSology will try to pull other URLs from the Discovery URL. Make sure all fields are filled.
     - "Logout URL" is optional and is used to redirect user once they logout.
     ![snap](https://user-images.githubusercontent.com/18077542/161736333-15772779-7bd3-4796-839a-100ed684744a.png)
+4. If some of the fields are not populated from discovery url, make sure to fill them manually. All the fields (except Logout URL) are required for OIDC to work.
+    - The "OIDC Client Id Claim" is required for REST API authentication and is explained in [Verify client id claim](#verify-client-id-claim) section bellow.
 ### Test login
 1. Create a user in Auth0 under "User Management".
 2. Create user with the username as email entered in Auth0.
@@ -94,24 +96,25 @@ Since "Client Credentials" does not provide information about the user, FOSSolog
 2. As the intended user, login to FOSSology and navigate to "Admin > Users > Edit User Account".
 3. Find "Add new oauth client" and provide the client a name, paste the Client ID from auth provider and select a scope.
     * **Note:** Do copy the client id exactly from MyID Connect portal without any modifications, otherwise verification will always fail.
-    * **Note:** One client can have only one scope and can be registered only once. Do fill the scope with care.
+    * **Note:** One client can have only one scope and can be registered only once. Do fill the scope with care.<br />
     ![snap](https://user-images.githubusercontent.com/18077542/161755809-c622c00e-07cb-464f-90ce-4509d8da6c7e.png)
 4. After clicking "Add new client", you should see following message. And clicking on "Reveal" button should display the client id as well.
     ![snap](https://user-images.githubusercontent.com/18077542/161756026-20defcd1-2f5e-4b6f-b737-a77ecce67d26.png)
 ### Generating token
 1. From Quick Start, select an implementation in your language and get the `access_token`.
     - It requires sending a post request to Token endpoint.
-    - The request body should contain `"grant_type": "client_credentials"` and respective `client_id` and `client_secret`.
+    - The request body should contain `"grant_type": "client_credentials"` and respective `client_id` and `client_secret`.<br />
     ![snap](https://user-images.githubusercontent.com/18077542/161753475-e87bb19a-40c2-4b43-a27a-c285ee69b90a.png)
 2. Response will contain the `access_token` which can be used while calling FOSSology API.
     ![snap](https://user-images.githubusercontent.com/18077542/161754245-d0992f1e-08f9-4291-bd3e-4546b9b93b11.png)
 ### Verify client id claim
 Different implementations of auth providers exposes client id as different claim. Check the claim used by your provider and modify the default value.
-Currently, the name of claim is hard-coded and need to be updated. See issue https://github.com/fossology/fossology/issues/2204
-1. Copy the access token provided by the auth provider.
+1. Copy the access token provided by the auth provider as described in [Generating token](#generating-token) section.
 2. Paste it on a JWT analyzer tool like [jwt.io](https://jwt.io) and look for your client id in payload.
-    - As seen in the screenshot bellow, the claim is `azp` and same should be updated. (see issue [#2204](https://github.com/fossology/fossology/issues/2204))
+    - As seen in the screenshot bellow, the claim is `azp` and same should be updated.<br />
     ![snap](https://user-images.githubusercontent.com/18077542/161758613-084ca936-5901-4c0a-8f91-233319ebb192.png)
+3. Update the "OIDC Client Id Claim" under "Admin > Customize".
+    ![snap](https://user-images.githubusercontent.com/18077542/161905990-3b096ad2-09aa-43d9-b09e-8b7a2ea0c65a.png)
 ### Test connection
 1. Use the provided access token as the Bearer token.
 2. Request the endpoint `/api/v1/users/self`.
