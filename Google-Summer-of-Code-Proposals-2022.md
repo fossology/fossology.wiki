@@ -468,6 +468,6 @@ To coordinate work, we have had regular meetings for the different topics open f
 
 | Topic(s) | Timings | Meeting link | ICS |
 | :--- | :--- | :---: | :--- |
-| General meeting | *Thursdays* 15:30 - 16:30 UTC | [Microsoft Teams]() | [.ics]() |
+| General meeting | *Thursdays* 12:30 - 13:30 UTC | [Microsoft Teams]() | [.ics](https://fossology.github.io/gsoc/assets/files/gsoc_2022_weekly-cd50a5e3cb034ba946c900016258fb87.ics) |
 | Project 1 | *Wednesdays* 15:30 - 16:30 UTC | [Microsoft Teams]() | [.ics]() |
 | - | - | - | - |
