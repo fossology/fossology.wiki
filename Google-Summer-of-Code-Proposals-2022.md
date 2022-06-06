@@ -469,5 +469,6 @@ To coordinate work, we have had regular meetings for the different topics open f
 | Topic(s) | Timings | Meeting link | ICS |
 | :--- | :--- | :---: | :--- |
 | General meeting | *Thursdays* 12:30 - 13:30 UTC | [Microsoft Teams]() | [.ics](https://fossology.github.io/gsoc/assets/files/gsoc_2022_weekly-cd50a5e3cb034ba946c900016258fb87.ics) |
-| Project 1 | *Wednesdays* 15:30 - 16:30 UTC | [Microsoft Teams]() | [.ics]() |
-| - | - | - | - |
+| REUSE project | Tuesdays 12:00 - 12:30 UTC | [Microsoft Teams](https://teams.microsoft.com/l/meetup-join/19%3ameeting_ZWQyNjRlMmUtMzljNS00OWJlLThiNmEtYmRlM2IwNjRmMDI2%40thread.v2/0?context=%7b%22Tid%22%3a%2238ae3bcd-9579-4fd4-adda-b42e1495d55a%22%2c%22Oid%22%3a%22a2c4f566-cad3-46d5-9146-26004cf4bc7c%22%7d) | [.ics](https://fossology.github.io/gsoc/assets/files/gsoc_2022_reuse-bca23d35bbae63e79cf26905a63b221d.ics) |
+| Spasht | Wednesdays 11:00 - 11:30 UTC | [Microsoft Teams](https://teams.microsoft.com/l/meetup-join/19%3ameeting_ZjJmOGRmMjgtYWY3Zi00M2FiLWJhMGEtNTg4ZmVjM2FjMjhl%40thread.v2/0?context=%7b%22Tid%22%3a%2238ae3bcd-9579-4fd4-adda-b42e1495d55a%22%2c%22Oid%22%3a%22a2c4f566-cad3-46d5-9146-26004cf4bc7c%22%7d) | [.ics](https://fossology.github.io/gsoc/assets/files/gsoc_2022_spasht-f19637d57d136bb90b268622758c186a.ics) |
+| Concept of project | Thursdays 09:00 - 09:30 UTC | [Microsoft Teams](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MWE4YTRlMDEtODc4Yi00NjY4LWIzNGYtM2ViYWNmMDU3ZDVl%40thread.v2/0?context=%7b%22Tid%22%3a%2238ae3bcd-9579-4fd4-adda-b42e1495d55a%22%2c%22Oid%22%3a%22a2c4f566-cad3-46d5-9146-26004cf4bc7c%22%7d) | [.ics](https://fossology.github.io/gsoc/assets/files/gsoc_2022_project-d0c3e6d8b9e7466343af8099296f6abe.ics) |
