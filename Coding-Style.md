@@ -144,45 +144,29 @@ The current code base has sql scattered in each file that executes a sql stateme
 
 ## Default License and File Headers
 
-Each source file should have a GPL 2.0+ license header copyright notice.  For HP developers, this looks like
+Each source file should have a [valid SPDX License and copyright header](https://reuse.software/spec/#copyright-and-licensing-information). The [GPL-2.0-only](https://spdx.org/licenses/GPL-2.0-only.html) license header and copyright notice should be used in new files and will looks like
 
-    /***************************************************************
-    Copyright (C) 2008-2010 Hewlett-Packard Development Company, L.P.
+```c
+/*
+ SPDX-FileCopyrightText: © 2008-2010 Hewlett-Packard Development Company, L.P.
 
-    This program is free software; you can redistribute it and/or
-    modify it under the terms of the GNU General Public License
-    version 2 as published by the Free Software Foundation.
+ SPDX-License-Identifier: GPL-2.0-only
+ */
+```
 
-    This program is distributed in the hope that it will be useful,
-    but WITHOUT ANY WARRANTY; without even the implied warranty of
-    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-    GNU General Public License for more details.
+Please do not forget to update the year when a file is modified. If you feel like the license and copyright at the beginning of each file is too much - maybe also because a config file is not suitable for 'licensing'), please use that header:
 
-    You should have received a copy of the GNU General Public License along
-    with this program; if not, write to the Free Software Foundation, Inc.,
-    51 Franklin Street, Fifth Floor, Boston, MA  02110-1301, USA.
-    ***************************************************************/
-
-Please do not forget to update the year when a file is modified. If you feel like the license and copyright in the beginning of each file is too much - maybe also because a config file is not suitable for 'licensing'), please use that header:
-
-<pre style="white-space: pre-wrap; 
-white-space: -moz-pre-wrap; 
-white-space: -pre-wrap; 
-white-space: -o-pre-wrap; 
-word-wrap: break-word;">
-
+```c
 # properties file of the fossology xy agent
-# Copyright Siemens AG 2015, some.person@siemens.com
+# SPDX-FileCopyrightText: © 2015 Siemens AG
+# SPDX-FileCopyrightText: © 2015 some.person@siemens.com
 #
-# Copying and distribution of this file, with or without modification,
-# are permitted in any medium without royalty provided the copyright
-# notice and this notice are preserved.  This file is offered as-is,
-# without any warranty.
+# SPDX-License-Identifier: FSFAP
 #
 # Description: this amazing file hold the information about
-</pre>
+```
 
-After some time of using Fossology you will understand that explicit licensing in files are such a great help!
+After some time of using Fossology, you will understand that explicit licensing in files is such a great help!
 
 ## Coding Guidelines for PHP
 
