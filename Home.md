@@ -135,6 +135,7 @@ Infrastructure for the application is comprised by the database, the Web server,
 * [[Maintenance Agent]],  (new in 2.4.0)
 * [[Mimetype Agent]], running over files trying to determine the mimetype.
 * [[Buckets]], an agent to categorize files based un user-defineable definitions.
+* [[Spasht Agent]], agent designed to work with [ClearlyDefined.io](https://clearlydefined.io/)
 
 ### User Interface
 
