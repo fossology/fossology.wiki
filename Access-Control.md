@@ -146,6 +146,28 @@ The perm_upload table gives groups permission to access an upload. The permissio
   </tr>
 </table>
 
+## Upload Permissions (User Interface)
+
+Upload permissions page allows users to change permission of single upload/ a folder. you can also change public permissions.
+
+![screenShot52](https://user-images.githubusercontent.com/10155976/195001992-2e323986-6eb6-40e5-b928-02f268bd3f79.PNG)
+
+With reference to above screenshot.
+
+1. As the name suggests select a folder that contains upload you wish to change permission or whole folder.
+2. Check -> Apply same permissions to all uploads in this folder. if you want to change permissions for whole upload.
+3. in case you like to change permission of single upload. Select the upload you wish to edit.
+4. Select public permissions(Permissions for rest of users/groups in FOSSology).
+5. Now select the group for which you wish to have the selected upload/folder of uploads. with what permissions.
+6. Once you select the permissions FOSSology will automatically set them with out anything to submit.
+
+![screenShot53](https://user-images.githubusercontent.com/10155976/195004754-ff5d31d5-9a90-4f4f-9bb4-577e1bc7ee89.PNG)
+
+With reference to above screenshot.
+
+1. We can also view the users inside the group you wish of change permission.
+2. Just select the group name, List of all users will be loaded automatically.
+
 ## User role permissions
 
 FOSSology users can have one of following access level defined in the table bellow. The table also displays permissions of each role.
