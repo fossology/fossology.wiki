@@ -144,6 +144,7 @@ Infrastructure for the application is comprised by the database, the Web server,
 * [[Access Control]]
 * [[Permissions and Groups]]
 * [[License Browser filter]]
+* [[Manage candidate Licenses]]
 
 ### Testing
 
