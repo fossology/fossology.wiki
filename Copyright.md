@@ -122,4 +122,4 @@ In this example, valid/clean copyrights will be `Copyright (C) <year> Free Softw
 
 It is advisable to test your replacements first with rows your want to replace and rows you do not want to replace before making final submission.
 
-The placeholders `(*)` will match everything and are equivalent of `(.*)` match group from RegEx. Similarly, the replacement placeholders `$1` are equivalent of `\1` match group number from RegEx.
+The placeholders `(*)` will match everything and are equivalent to `(.*)` match group from RegEx. Similarly, the replacement placeholders `$1` are equivalent of `\1` match group number from RegEx.
