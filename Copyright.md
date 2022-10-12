@@ -4,7 +4,7 @@ This agent find statements within code that could indicate ownership of the copy
 
 * The copyright agent is written in C++, this is easier for handling regular expressions.
 * The regular expression are put into  file that parsed at agent startup. Note that agent startup means started by the scheduler service, not when you surf to the FOSSology Web pages.
-* File nme is ```src/copyright/agent/copyright.conf```
+* File name is ```src/copyright/agent/copyright.conf```
 * The regular expressions have been tested with the notorious FSF-copyright statements including really many years and going over up to three lines, check projects like libelf.
 
 In addition, the copyright agent can:
@@ -16,16 +16,15 @@ In addition, the copyright agent can:
 
 You can use the copyright agent for two main use cases:
 
-* review the findings (copyrights, author statements, e-mails, URLs) in the FOSSology Web UI.
-
-* For example, you could search for contributors from France to identify a bunch of French people, then you could check the top level domain of the found e-mail addresses on screen. See the screenshot as example also using the filter function in the upper left of each table.
+* Review the findings (copyrights, author statements, e-mails, URLs) in the FOSSology Web UI.
+    * For example, you could search for contributors from France to identify a bunch of French people, then you could check the top level domain of the found e-mail addresses on screen. See the screenshot as example also using the filter function in the upper left of each table.
 
 ![Copyright E-Mail Example](https://raw.githubusercontent.com/wiki/fossology/fossology/img/2015-10-15%2000_16_50-Copyright_Email_URL_Author%20Browser%20.png)
 
-* Edit the copyright statements for generation of a readme-/notice-file for your distribution or a SPDX file (or maybe a Debian copyright file for a package in future). You need to know that the listed copyright statements are there in a black list basis:
- * all statements you see will land in a report
- * you must delete statements rows with the red cross to get rid of them
- * or, as an alternative, you can edit or correct copyright statements, by clicking into the respective text line. Please do not forget to enter return to save your edited text.
+* Edit the copyright statements for generation of a readme-/notice-file for your distribution or a SPDX file (or maybe a Debian copyright file for a package in future). You need to know that the listed copyright statements can either be allowed or blocked:
+    * all statements you see will land in a report
+    * you must disable statements rows with the red cross to get rid of them
+    * or, as an alternative, you can edit or correct copyright statements, by clicking into the respective text line. Please do not forget to enter return to save your edited text.
 
 ## Fidelity
 
@@ -65,18 +64,6 @@ A section of the second dictionary used by the copyright agent:
 ... hartzel haruko harv harvard harvey harville harvison harwell harwerth harwilll harwood hasan ...
 
 ## Copyright doesn't find a specific copyright?
-
-If the copyright agent isn't finding a copyright that you know is present in a file, there are a couple simple changes that can be made to the dictionaries to cause it to find your copyright.
-
-**Change copyright.dic**
-
-This is the best choice if the copyright agent is missing an entire class of copyrights. If there is some word that whenever it is seen, the agent should look for a name match nearby then simply add it to this file. Run a "make install" on the directory and restart the scheduler. Then run the copyright agent on the files again. See [[Useful SQL]] for a method to delete the results for a particular upload.
-
-**Change names.dic**
-
-This is the best choice when there is a specific person that you are looking for. If you know that a piece of code has an author, but the copyright agent is unable to find any statements relating them, add that name to the names.dic file. As with changes to the copyright.dic file, simply run a "make install" and restart the scheduler. Then run the copyright agent on the files again. See [[Useful SQL]] for a method to delete the results for a particular upload.
-
-#### Copyright doesn't find a specific copyright?
 
 If the copyright agent isn't finding a copyright that you know is present in a file, there are a couple simple changes that can be made to the dictionaries to cause it to find your copyright.
 
@@ -135,4 +122,4 @@ In this example, valid/clean copyrights will be `Copyright (C) <year> Free Softw
 
 It is advisable to test your replacements first with rows your want to replace and rows you do not want to replace before making final submission.
 
-The placeholders `(*)` will match everything are equivalent of `(.*)` match group from RegEx. Similarly, the replacement placeholders `$1` are equivalent of `\1` match group number from RegEx.
+The placeholders `(*)` will match everything and are equivalent of `(.*)` match group from RegEx. Similarly, the replacement placeholders `$1` are equivalent of `\1` match group number from RegEx.
