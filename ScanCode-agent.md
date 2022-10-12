@@ -1,6 +1,8 @@
 # Introduction
 
-The ScanCode was added to the FOSSology under the GSoC 2021 as a wrapper on ScanCode toolkit from nexB.
+The ScanCode agent was added to FOSSology under the GSoC 2021 as a wrapper on ScanCode toolkit from nexB.
+
+Currently, the agent only provides license findings which end-up in the reports. The agent also captures copyrights and emails but they are stored only in the database and displayed for reference and are not used in any reports.
 
 Checkout the documentation of agent created during GSoC 2021: https://fossology.github.io/gsoc/docs/2021/scancode/
 Checkout ScanCode toolkit: https://scancode-toolkit.readthedocs.io/
@@ -49,9 +51,9 @@ However, we limit the results to only following options:
     - Results will be displayed under "Email/URL/Author" section -> "ScanCode" tab.
 
 ### Caveats
-The ScanCode toolkit itself is designed to scan the complete project at once. It is generally done by providing a source folder containing all files. Because of how FOSSology stores files in file system, it cannot be done.
+The ScanCode toolkit itself is designed to scan the complete project at once. It is generally done by providing a source folder containing all files. Because FOSSology stores files in the file system in a different way, it cannot be processed like the ScanCode toolkit expects.
 
-FOSSology scans the upload by scanning one file at a time with the ScanCode toolkit. Therefore, the is a heavy penalty of bootstraping the agent for each file. This accumulates to a large time required to scan an upload with huge number of files. A general evaluation of scan times can be checked in the following comment: https://github.com/fossology/fossology/pull/2074#issuecomment-902057799
+FOSSology scans the upload by scanning one file at a time with the ScanCode toolkit. Therefore, the bootstraping time of the agent which is expected for the whole project gets accumulated for each file in the project. Because of that, an upload with huge number of files will need a very long time to be scanned. Better plan running this agent with a large component when the system is not busy. A general evaluation of scan times can be checked in the following comment: https://github.com/fossology/fossology/pull/2074#issuecomment-902057799
 
 There are efforts to streamline the process and improving the scan times.
 
