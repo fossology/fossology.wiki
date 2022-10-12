@@ -54,3 +54,7 @@ The reuser agent provides following configurations:
 6. Upload to reuse
     - Selecting the upload to reuse the clearing decisions from.
     - The uploads are listed from the folder selection in option 1 above.
+
+### Caveats
+1. As noted above, the copyright decision reuse is little bit fiddly and might not work for all situations.
+2. While using the "Enhanced reuse" option, the agent uses Linux tools [diff](https://www.gnu.org/software/diffutils/) and [wc](https://www.gnu.org/software/coreutils/manual/html_node/wc-invocation.html#wc-invocation) to compare files which share same name in previous and current package. The `diff` tool operations to find difference in files is a compute heavy operation on its own. As the permutation and combination of files sharing same name can be big, running `diff` tool for each pair is going to increase the run time of agent. Better plan scheduling this agent with "Enhanced reuse" option on a large component when the system is not busy.
