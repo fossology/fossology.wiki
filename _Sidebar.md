@@ -15,6 +15,7 @@
 * [[Monk]]
 * [[MonkBulk]]
 * [[ReSo-(REUSE.Software)]]
+* [[Reuse clearing with reuser]]
 * [[ScanCode agent]]
 * [[Copyright]]
 * [[ECC]]
