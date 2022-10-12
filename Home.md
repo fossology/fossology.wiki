@@ -146,6 +146,7 @@ Infrastructure for the application is comprised by the database, the Web server,
 * [[License Browser filter]]
 * [[Manage candidate Licenses]]
 * [[Conf Page]]
+* [[Report Import]]
 
 ### Testing
 
