@@ -1,9 +1,9 @@
-This agent find statements within code that could indicate ownership of the copyright. This obviously includes a standard copyright statement, but can also include statements beginning with "written by" or "maintained by." This agent also finds emails and urls embedding in source code, since these can also indicate the ownership of the code.
+This agent finds statements within code that could indicate ownership of the copyright. This obviously includes a standard copyright statement, but can also include statements beginning with "written by" or "maintained by." This agent also finds emails and urls embedding in source code, since these can also indicate the ownership of the code.
 
 ## General Technical Remarks
 
 * The copyright agent is written in C++, this is easier for handling regular expressions.
-* The regular expression are put into  file that parsed at agent startup. Note that agent startup means started by the scheduler service, not when you surf to the FOSSology Web pages.
+* The regular expressions are put into file that parsed at agent startup. Note that agent startup means started by the scheduler service, not when you surf to the FOSSology Web pages.
 * File name is ```src/copyright/agent/copyright.conf```
 * The regular expressions have been tested with the notorious FSF-copyright statements including really many years and going over up to three lines, check projects like libelf.
 
@@ -28,7 +28,7 @@ You can use the copyright agent for two main use cases:
 
 ## Fidelity
 
-Since the copyright agent has changed with 2.6.2, the question rises, how are the findings. While a complete proof is impossible because this would involve a complete scan of all open source packages. Rather, a qualitative look has been performed at some heterogeneous package, OpenSSL 1.0.2.
+Since the copyright agent has changed with 2.6.2, the question rises, how good are the findings. While a complete proof is impossible because this would involve a complete scan of all open source packages. Rather, a qualitative look has been performed at some heterogeneous package, OpenSSL 1.0.2.
 
 The analysis has been done as part of solving ticket
 https://github.com/fossology/fossology/issues/352 (please scroll down for spreadsheet attachment)
@@ -63,7 +63,7 @@ A section of the second dictionary used by the copyright agent:
 
 ... hartzel haruko harv harvard harvey harville harvison harwell harwerth harwilll harwood hasan ...
 
-## Copyright doesn't find a specific copyright?
+## Copyright Agent doesn't find a specific copyright?
 
 If the copyright agent isn't finding a copyright that you know is present in a file, there are a couple simple changes that can be made to the dictionaries to cause it to find your copyright.
 
@@ -102,9 +102,9 @@ In this example, valid/clean copyrights will be `Copyright (C) <year> Free Softw
 2. Now, we need to fabricate an Advance search string.
   - Since our copyrights follow `Copyright <year> Free Software Foundation, Inc.` syntax, we can make use of placeholder `(*)`
   - The string can be written as `Copyright (*) Free Software Foundation, Inc.`
-  - But, the filter matches complete string and will leave rows which have characters following `, Inc.` which we want to remove. Let's create placeholder for them as well.
+  - But, the filter matches complete string and will leave rows which have the following characters `, Inc.` which we want to remove. Let's create placeholder for them as well.
   - `Copyright (*) Free Software Foundation, Inc.(*)` <- **Note:** No space before last placeholder.
-3. Select rows which need update.
+3. Select rows which needs to be update.
   - You have control to select which rows you want to work with. But if your query is good, you can select all rows at once.
   - ![Select rows to update](https://i.imgur.com/zZKTlpX.png)
 4. Put in the "Advance search" string and create replacement text.
@@ -120,6 +120,6 @@ In this example, valid/clean copyrights will be `Copyright (C) <year> Free Softw
 6. After the operation, the copyrights look much neat.
   - ![Search and replace result](https://i.imgur.com/fXLtuwT.png)
 
-It is advisable to test your replacements first with rows your want to replace and rows you do not want to replace before making final submission.
+It is advisable to test your replacements first with rows you want to replace and rows you do not want to replace before making final submission.
 
 The placeholders `(*)` will match everything and are equivalent to `(.*)` match group from RegEx. Similarly, the replacement placeholders `$1` are equivalent of `\1` match group number from RegEx.
