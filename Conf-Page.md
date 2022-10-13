@@ -18,7 +18,7 @@ Here we have two tables unified report settings and unified report configuration
 with reference to above screenshot.
 
 The above table is used for unified report configurations. On the left side we have unified report heading and on right side if this heading is enabled.
-one can rename the headings and remove the sections by unchecking the enabled.
+you can rename the headings and remove the sections by unchecking the enabled.
 Note: after the changes you need to submit the changes to backend using submit button from the bottom of the page.
 
 ![screenShot62](https://user-images.githubusercontent.com/10155976/195266959-0ab5ca93-cc7e-4d27-84de-2bdafa72b4a7.PNG)
