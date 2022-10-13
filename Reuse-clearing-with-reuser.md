@@ -1,21 +1,21 @@
 # Introduction
-FOSSology allows reusing clearing decisions from a previous package/upload. This is done by the agent called "Reuser". The agent is capable to bring license clearing decisions, copyright decisions, [[Conf Page]] settings and main license from the previously cleaned package.
+FOSSology allows reusing clearing decisions from a reused package/upload. This is done by the agent called "Reuser". The agent is capable to bring license clearing decisions, copyright decisions, [[Conf Page]] settings and main license from the previously cleared package.
 
 ### 1. Working
 
 #### Copying license clearing decisions
-The reuser agent compares the file tree of previous and current package to find same files. It uses the file checksums of files to match the file and understand which files from previous package are in current package. This behavior can be modified using the "Enhanced reuse" configuration explained bellow. Once a match is found, the agent will copy the clearing decisions from previous package to current package.
+The reuser agent compares the file tree of reused and current package to find same files. It uses the file checksums of files to match the file and understand which files from reused package are in current package. This behavior can be modified using the "Enhanced reuse" configuration explained bellow. Once a match is found, the agent will copy the clearing decisions from reused package to current package.
 
 #### Copyright decisions
-The reuser agent matches the copyright text's checksum between the previous and current package. If there are matches found between the versions, and if the copyright was deactivated in previous package, it will be deactivated in current package as well.
+The reuser agent matches the copyright text's checksum between the reused and current package. If there are matches found between the versions, and if the copyright was deactivated in reused package, it will be deactivated in current package as well.
 
 However, if the copyright content was modified, the text checksum will change and thus a match cannot be established anymore.
 
 #### Report configuration setting
-The reuser agent copies all of the [Unified report settings](https://github.com/fossology/fossology/wiki/Conf-Page#1-unified-report-settings) stored in the [[Conf page]] from previous package to current package.
+The reuser agent copies all of the [Unified report settings](https://github.com/fossology/fossology/wiki/Conf-Page#1-unified-report-settings) stored in the [[Conf page]] from reused package to current package.
 
 #### Main license
-If the main license(s) of the previous package will be copied as main license(s) of current package.
+If the main license(s) of the reused package will be copied as main license(s) of current package.
 
 ### 2. Scheduling
 The reuser agent can be scheduled while uploading a package or using the Schedule agent page.
@@ -44,7 +44,7 @@ The reuser agent provides following configurations:
     - When checked, this option will not limiting the file matching based on file checksum only, but get the number lines changed in files where names match.
     - If  files having same name in reused and current package have less than 5 lines changed, the decision will be copied.
 3. Reuse main license/s
-    - Reuse the main license(s) used in the previous package as main license(s) of current package.
+    - Reuse the main license(s) used in the reused package as main license(s) of current package.
 4. Reuse report configuration settings
     - Reuse the configurations saved in [[Conf Page]] from reused package to current package.
 5. Reuse deactivated copyrights
@@ -57,4 +57,4 @@ The reuser agent provides following configurations:
 
 ### Caveats
 1. As noted above, the copyright decision reuse is little bit fiddly and might not work for all situations.
-2. While using the "Enhanced reuse" option, the agent uses Linux tools [diff](https://www.gnu.org/software/diffutils/) and [wc](https://www.gnu.org/software/coreutils/manual/html_node/wc-invocation.html#wc-invocation) to compare files which share same name in previous and current package. The `diff` tool operations to find difference in files is a compute heavy operation on its own. As the permutation and combination of files sharing same name can be big, running `diff` tool for each pair is going to increase the run time of agent. Better plan scheduling this agent with "Enhanced reuse" option on a large component when the system is not busy.
+2. While using the "Enhanced reuse" option, the agent uses Linux tools [diff](https://www.gnu.org/software/diffutils/) and [wc](https://www.gnu.org/software/coreutils/manual/html_node/wc-invocation.html#wc-invocation) to compare files which share same name in reused and current package. The `diff` tool operations to find difference in files is a compute heavy operation on its own. As the permutation and combination of files sharing same name can be big, running `diff` tool for each pair is going to increase the run time of agent. Better plan scheduling this agent with "Enhanced reuse" option on a large component when the system is not busy.
