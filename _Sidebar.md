@@ -3,9 +3,12 @@
 ## Installation
 - [[Install from Source]]
 - [[Composer]]
+- [[Building Debian packages with CMake]]
+- [[FossDash - Setup|FossDash:-Deploy-and-Configure]]
+
+### Deprecated
 - [[Building Fossology using pbuilder]]
 - [[FOSSology Debian Package Process]]
-- [[FossDash - Setup|FossDash:-Deploy-and-Configure]]
 
 ## Using
 - [[FOSSology REST API]]
