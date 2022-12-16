@@ -1,4 +1,4 @@
-### Source Install
+## Source Install
 
 This document is designed to help you get FOSSology configured and ready to use. Its intended audience is the system administrator who wants to quickly get a local FOSSology instance up and running from source, or a distribution developer looking to create packages.
 
@@ -6,11 +6,11 @@ For other system administrator documentation, including where to download the so
 
 (In examples, # is as root, $ is mortal) 
 
-#### Instructional Video
+### Instructional Video
 
 We have also recorded a screen-cast installing FOSSology from Source on an Ubuntu machine. It is available at https://youtu.be/q12KwmPYZG4
 
-#### Short Installation Instructions
+### Short Installation Instructions
 
 If you have any old FOSSology installs you want to remove from the system you can run the fo-cleanold script
 
@@ -20,7 +20,11 @@ If you have any old FOSSology installs you want to remove from the system you ca
 
 If you have an existing install that you want to transition, be sure to back up your repository, database, and config files before proceeding.
 
-##### 1. Install dependencies
+#### 1. Install dependencies
+
+Install latest version of CMake (preferred >= 3.19.0) from https://www.cmake.org/download
+
+##### 1.a Install build dependencies
 
 ```console
 # utils/fo-installdeps
@@ -32,10 +36,17 @@ If you have an existing install that you want to transition, be sure to back up 
 # yum install redhat-lsb
 ```
 
-##### 2. Build FOSSology
+#### 2. Build FOSSology
+
+Configure CMake in `./build` folder, keeping it separate from source.
 
 ```console
-$ make
+$ cmake -S. -B./build -G Ninja
+```
+
+To enable testing, cmake requires additional flag.
+```console
+$ cmake -S. -B./build -DTESTING=ON -G Ninja
 ```
 If you want to do a non-standard build, see [[HACKING]]
 
@@ -45,7 +56,7 @@ On centos7 the fo-installdeps script does not (yet) install the development tool
 # yum groupinstall 'Development Tools'
 ```
 
-##### 2.5 Install Composer (optional, some versions prior 3.1-RC3)
+##### 2.a Install Composer (optional, some versions prior 3.1-RC3)
 
 Composer is a PHP package management tool which is not installable as package on some Linux distros, therefore we need to install it at some versions of the fossology master (the composer installation needed some adjustments over some time):
 
@@ -53,17 +64,18 @@ Composer is a PHP package management tool which is not installable as package on
 # ./utils/install_composer.sh
 ```
 
-##### 3. Install FOSSology
+#### 3. Build and install FOSSology
 
 To install (finally) FOSSology
 
 ```console
-# make install
+$ cmake --build ./build --parallel
+# ninja -C ./build install
 ```
 
-##### 3.1 Install FOSSology offline (without access to composer)
+##### 3.a Install FOSSology offline (without access to composer)
 
-The `Makefile` of FOSSology has a separate target called `composer_install` which is used at the end of `make install` target to download the composer dependencies. However, if you are behind a corporate network and do not have access to internet, FOSSology can be installed without downloading the composer dependencies and shipping the composer's vendor from a separate machine.
+The build steps of FOSSology has a separate target called `composer_install` which is used at the end of build target to download the composer dependencies. However, if you are behind a corporate network and do not have access to internet, FOSSology can be installed without downloading the composer dependencies and shipping the composer's vendor from a separate machine.
 
 To do so, download the composer dependencies on a computer with internet access and tar them.
 
@@ -75,7 +87,9 @@ $ tar -czvf php-vendor.tar.gz -C src vendor
 Ship this tar to the destination system and perform offline install
 
 ```console
-# make install_offline
+$ cmake -S. -B./build -G Ninja -DOFFLINE=ON
+$ cmake --build ./build --parallel
+# ninja -C ./build install
 ```
 
 Untar the composer dependencies
@@ -86,23 +100,23 @@ Untar the composer dependencies
 $ rm -f php-vendor.tar.gz
 ```
 
-##### 4. Run the postinstall script
+#### 4. Run the postinstall script
 
 ```console
 # /usr/local/lib/fossology/fo-postinstall
 ```
 
-##### 5. Login to FOSSology with the default fossy/fossy user and password and:
+#### 5. Login to FOSSology with the default fossy/fossy user and password and:
  1. Create yourself a user with administrative privileges
  1. Change the default password for user fossy
 
-##### 6. Test that things are installed correctly
+#### 6. Test that things are installed correctly
 
 ```console
 # /usr/local/etc/fossology/mods-enabled/scheduler/agent/fo_scheduler -t
 ```
 
-##### 7. Start the fossology scheduler daemon
+#### 7. Start the fossology scheduler daemon
 
 On new systems with **systemd**
 
@@ -118,7 +132,7 @@ On old systems with **SysV**
 
 You're done, point your web browser at the new install (http://yourhostname/repo/) and start using FOSSology! If the browser returns a not found, pls check if the fossology apache httpd configuration is actually loaded by the apache httpd. The installation places the original file at `/usr/local/etc/fossology/conf/src-install-apache-example.conf` from which a soft link is created during `# make install`.
 
-##### 8. [[Configure and tune the system|Configuration and Tuning]]
+#### 8. [[Configure and tune the system|Configuration and Tuning]]
 
 #### Dependencies
 
@@ -229,6 +243,6 @@ NOTE : VER is different in different systems , 12 here is used for examples only
  1. Create yourself a user with administrative privileges
  1. Change the default password for user fossy
 
-(Then follow from step 6)[https://github.com/fossology/fossology/wiki/Install-from-Source#6-test-that-things-are-installed-correctly]
+[Then follow from step 6](https://github.com/fossology/fossology/wiki/Install-from-Source#6-test-that-things-are-installed-correctly)
 
 
