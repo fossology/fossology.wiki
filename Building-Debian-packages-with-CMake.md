@@ -46,7 +46,7 @@ To add new packages to fossology, modify the file `cmake/FoPackaging.cmake`.
 1. Create the package variables (replace the `<>` placeholders following the upper/lower case)
 
 ```
-## FOSSOLOGY-<component_name> PACKAGE
+## FOSSOLOGY-<COMPONENT> PACKAGE
 set(CPACK_DEBIAN_FOSSOLOGY-<COMPONENT>_PACKAGE_NAME "fossology-<component>")
 set(CPACK_DEBIAN_FOSSOLOGY-<COMPONENT>_FILE_NAME "fossology-<component>_${FO_PACKAGE_VERSION}-1_amd64.deb")
 set(CPACK_DEBIAN_FOSSOLOGY-<COMPONENT>_DESCRIPTION
