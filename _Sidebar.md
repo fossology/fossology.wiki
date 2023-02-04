@@ -40,6 +40,7 @@
 - [[FOSSology REST API]]
 
 ## GSoC Proposals
+- [[Google Summer of Code Proposals 2023]]
 - [[Google Summer of Code Proposals 2022]]
 - [[Google Summer of Code Proposals 2021]]
 - [[Google Summer of Code Proposals 2020]]
