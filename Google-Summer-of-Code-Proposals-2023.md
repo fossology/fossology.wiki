@@ -1,7 +1,5 @@
 Welcome to the main page for all GSoC 2023 related information.
 
-**Current Status:** The fossology project has applied for GSoC 2023 program
-
 ## Intro
 
 We from the fossology project would like to apply for GSoC. Please see two main
