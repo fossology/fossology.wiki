@@ -55,11 +55,14 @@ Interested in becoming a mentor? Please reach out to us!
 
 #### Proposals so far:
 
-- [Kaushlendra Pratap](https://github.com/Kaushl2208)
 - [Anupam Ghosh](https://github.com/ag4ums)
-- [Gaurav Mishra](https://github.com/GMishx)
+- [Avinal Kumar](https://github.com/avinal)
 - [Ayush Bhardwaj](https://github.com/hastagAB)
+- [Gaurav Mishra](https://github.com/GMishx)
+- [Kaushlendra Pratap](https://github.com/Kaushl2208)
+- [Rohit Pandey](https://github.com/rohitpandey49)
 - [Shaheem Azmal M MD](https://github.com/shaheemazmalmmd)
+- [Shruthi Agarwal](https://github.com/Shruti3004)
 - [Vivek Kumar](https://github.com/viv9k)
 
 ## Topic Proposals
