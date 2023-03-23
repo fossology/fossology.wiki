@@ -70,7 +70,7 @@ To install (finally) FOSSology
 
 ```console
 $ cmake --build ./build --parallel
-# ninja -C ./build install
+# cmake --install ./build
 ```
 
 ##### 3.a Install FOSSology offline (without access to composer)
@@ -89,7 +89,7 @@ Ship this tar to the destination system and perform offline install
 ```console
 $ cmake -S. -B./build -G Ninja -DOFFLINE=ON
 $ cmake --build ./build --parallel
-# ninja -C ./build install
+# cmake --install ./build
 ```
 
 Untar the composer dependencies
@@ -244,5 +244,3 @@ NOTE : VER is different in different systems , 12 here is used for examples only
  1. Change the default password for user fossy
 
 [Then follow from step 6](https://github.com/fossology/fossology/wiki/Install-from-Source#6-test-that-things-are-installed-correctly)
-
-
