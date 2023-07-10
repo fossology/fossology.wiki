@@ -161,8 +161,8 @@ curl -L -X POST \
 Let's fetch the folders from the server.
 ##### Request
 ```bash
-curl -L -X POST \
-  "https://fossology-server.com/repo/api/v1/uploads" \
+curl -L -X GET \
+  "https://fossology-server.com/repo/api/v1/folders" \
   -H  "Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE1NTEyOTIyMDAsIm5iZiI6MTU1MTIwNTgwMCwianRpIjoiTmk0eiIsInNjb3BlIjoicmVhZCJ9.v2RGTsELimbwF0aaHrJvDwC6bbz19oi1VlwTGq_6f0s"
 ```
 
@@ -200,6 +200,7 @@ curl -L -X POST \
   "https://fossology-server.com/repo/api/v1/uploads" \
   -H  "folderId: 6" \
   -H  "uploadDescription: Test Upload" \
+  -H  "uploadType: file" \
   -H  "public: public" \
   -H  "Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE1NTEyOTIyMDAsIm5iZiI6MTU1MTIwNTgwMCwianRpIjoiTmk0eiIsInNjb3BlIjoicmVhZCJ9.v2RGTsELimbwF0aaHrJvDwC6bbz19oi1VlwTGq_6f0s" \
   -H  "Content-Type: multipart/form-data" \
