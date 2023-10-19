@@ -93,7 +93,7 @@ Repo scan does not interact with APIs, so can be used by any repository.
 The sample CI file can be found at [`utils/automation/.travis.sample.yml`](https://github.com/fossology/fossology/blob/master/utils/automation/.travis.sample.yml).
 
 ## Docker image
-The CI jobs should use the image created by the `utils/automation/Dockerfile.ci` or pulled from Docker Hub as `fossology/fossology:runner` image to get the scanners.
+The CI jobs should use the image created by the `utils/automation/Dockerfile.ci` or pulled from Docker Hub as `fossology/fossology:scanner` image to get the scanners.
 
 The scanner (at `/bin/fossologyscanner`) accept following parameters:
 1. `nomos`
@@ -120,7 +120,7 @@ stages:
 
 license_check:
   stage: license
-  image: fossology/fossology:runner
+  image: fossology/fossology:scanner
   script:
     - /bin/fossologyscanner nomos ojo
   only: [merge_requests]
@@ -132,7 +132,7 @@ license_check:
 
 copyright_check:
   stage: license
-  image: fossology/fossology:runner
+  image: fossology/fossology:scanner
   script:
     - /bin/fossologyscanner copyright keyword
   only: [merge_requests]
@@ -183,14 +183,14 @@ stages:
 
 repo_license_scan:
   stage: license
-  image: fossology/fossology:runner
+  image: fossology/fossology:scanner
   script:
     - /bin/fossologyscanner repo nomos ojo
   only: [tags]
 
 repo_copyright_check:
   stage: license
-  image: fossology/fossology:runner
+  image: fossology/fossology:scanner
   script:
     - /bin/fossologyscanner copyright keyword repo
   only: [tags]
