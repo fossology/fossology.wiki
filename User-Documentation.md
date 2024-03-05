@@ -5,11 +5,11 @@ The different Use Cases and functionalities of the UI are described in this User
 Uploading of files with the different options
 
 
-# 2.  Browse 
+# 2.  [Browse](https://github.com/fossology/fossology/wiki/_new)
 Describes the structure of the files and the different scanning options.
 This is the core of the tool and many different functionalities are available.
 
-# 3. Administration 
+# 3. [Administration from UI](https://github.com/fossology/fossology/wiki/Administration-from-UI)
 * Organize: Describes how to organize folders, licenses and obligations.
 * Admin: admin section
 * Jobs: organizing the jobs
