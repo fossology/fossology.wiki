@@ -16,7 +16,7 @@ Organize: Describes how to organize folders, licenses and obligations.
 
 # 5. [Admin](https://github.com/fossology/fossology/wiki/Admin)
 
-# 5. 
+
 
 
 
