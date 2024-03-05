@@ -1,4 +1,19 @@
-# Upload
+With FOSSology source code can be scanned to find out licenses, copyrights, ECC information and other individual information you are looking for.
+The different Use Cases and functionalities of the UI are described in this User documentation.
+
+# [Upload](https://github.com/fossology/fossology/wiki/Upload) 
+Uploading of files with the different options
+
+
+# Browse 
+Describes the structure of the files and the different scanning options.
+This is the core of the tool and many different functionalities are available.
+
+# Administration 
+* Organize: Describes how to organize folders, licenses and obligations.
+* Admin: admin section
+* Jobs: organizing the jobs
+
 
 
 
