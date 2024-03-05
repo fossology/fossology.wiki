@@ -9,10 +9,14 @@ Uploading of files with the different options
 Describes the structure of the files and the different scanning options.
 This is the core of the tool and many different functionalities are available.
 
-# 3. [Organize](https://github.com/fossology/fossology/wiki/Organize)
+# 3. [Jobs](https://github.com/fossology/fossology/wiki/Jobs)
+
+# 4. [Organize](https://github.com/fossology/fossology/wiki/Organize)
 Organize: Describes how to organize folders, licenses and obligations.
 
+# 5. [Admin](https://github.com/fossology/fossology/wiki/Admin)
 
+# 5. 
 
 
 
