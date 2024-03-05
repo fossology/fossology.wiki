@@ -9,7 +9,7 @@ Uploading of files with the different options
 Describes the structure of the files and the different scanning options.
 This is the core of the tool and many different functionalities are available.
 
-# 3. [Administration from UI](https://github.com/fossology/fossology/wiki/Administration-from-UI)
+# 3. [Organize](https://github.com/fossology/fossology/wiki/Administration-from-UI)
 * Organize: Describes how to organize folders, licenses and obligations.
 * Admin: admin section
 * Jobs: organizing the jobs
