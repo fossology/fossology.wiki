@@ -10,9 +10,8 @@ Describes the structure of the files and the different scanning options.
 This is the core of the tool and many different functionalities are available.
 
 # 3. [Organize](https://github.com/fossology/fossology/wiki/Organize)
-* Organize: Describes how to organize folders, licenses and obligations.
-* Admin: admin section
-* Jobs: organizing the jobs
+Organize: Describes how to organize folders, licenses and obligations.
+
 
 
 
