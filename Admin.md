@@ -68,8 +68,6 @@ Admin managment
 
 ## 11.2 Enable / Disable Tag
 
-## 11.2 
-
 # 12. Upload Permission
 
 # 13. Users
