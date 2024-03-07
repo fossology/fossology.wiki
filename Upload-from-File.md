@@ -113,7 +113,7 @@ Big Uploads can take a while to be uploaded, depending on the size of the packag
 
 # 2. Upload from Server
 Use this functionality if you want to upload more than one file or a whole folder
-The difference to **1.0 Upload File** is just the selection of the files.
+The difference to **1. Upload File** is just the selection of the files.
 
 ![image](https://github.com/fossology/fossology/assets/9692764/01cdc7ad-d006-41ec-a0f7-6674119fd50d)
 
@@ -123,3 +123,64 @@ Use this functionality to upload from a URL. Beside choosing the upload path, al
 
 ![image](https://github.com/fossology/fossology/assets/9692764/d32df64e-d247-4546-91d1-9f68e775a19b)
 
+* Enter the URL, where you want to upload a file or directory from
+* Enter a descriptive name. If no name is provided the file or directory name will be chosen.
+
+Optionally you can set:
+* Enter a comma-seperated list of file name suffixes or patterns to accept.
+**Example **
+* Enter a comma-seperated list of file name suffixes or patterns to reject.
+ **Example**
+* Enter maximum recursion depth 
+inf or 0 for infinite
+**Example**
+
+# 4. Upload from Version Control System
+There can be packages uploaded from Git or any other configured version control System (where to configure?)
+
+
+![image](https://github.com/fossology/fossology/assets/9692764/6f66e34b-5309-409c-a413-474112818d26)
+
+
+* Choose the version control system
+* Enter the URL or repo
+Use either HTTPS:// or HTTP:// If HTTPS:// fails, try HTTP://
+* Enter Git Branch name
+* Enter Username (if relevant)
+* Enter Password (if relevant)
+* Enter descriptive name for the upload
+If no name is provided the name of the file or directory is chosen.
+
+# 5. Import FOSSology Dump
+A FOSSology Dump can be imported from another system or an old version of your system.
+
+![image](https://github.com/fossology/fossology/assets/9692764/c5721880-3f81-4527-84ff-bcae99abb081)
+
+* Select the folder that contains the FOSSology upload.
+* Select the upload you want to import
+* Select the dump report file you want to upload (**???**)
+* Select the who should be the owner of the uploaded decisions.
+Any User can be chosen.
+
+# 6. Import Report
+![image](https://github.com/fossology/fossology/assets/9692764/15deb25a-6f49-4c17-a17c-a47b95d20425)
+
+# 7 Upload Instructions
+![image](https://github.com/fossology/fossology/assets/9692764/622f4854-9ad4-4016-9024-9bd19937874a)
+
+
+# 8. One-Shot Copyright/Email/URL
+A single file can be scanned in real time for Copyright/Emial/URL Analysis. Binaries are not unpacked. The result of this analysis is not stored!
+
+![image](https://github.com/fossology/fossology/assets/9692764/c628cb1a-166a-4857-be40-505496a0fe64)
+
+# 9. One-Shot Monk Analysis
+A single file can be scanned for licenses in real time. The result is not stored and binaries are not unpacked. 
+
+
+![image](https://github.com/fossology/fossology/assets/9692764/153de519-eb82-45a3-8ecb-c38ffb85668b)
+
+# 10 One-Shot Nomos Analysis
+A single file can be scanned for licenses in real time. The result is not stored and binaries are not unpacked. 
+
+![image](https://github.com/fossology/fossology/assets/9692764/e5fe6783-c115-41b6-9c0b-c5a2fa1376b7)
