@@ -109,5 +109,5 @@ Please choose with which information in ScanCode shall be compared to.
 
 ![image](https://github.com/fossology/fossology/assets/9692764/1c2a63dc-20b4-4868-ade8-9a50c06e268f)
 
-
+Big Uploads can take a while to be uploaded, depending on the size of the package.
 
