@@ -42,4 +42,34 @@ The visibility of your upload can be chosen. Either it is just the actual group 
 
 ![image](https://github.com/fossology/fossology/assets/9692764/203efb26-7f8f-4f38-ba3c-fa565ffd8168)
 
+## 1.7 Optional Analysis
+
+![image](https://github.com/fossology/fossology/assets/9692764/745003a0-bb1a-4fef-826c-127fab89448d)
+
+* Bucket Analysis
+**???**
+* Copyright/Email/URL/Author Analysis
+Scanning for all text fragments which can be relevant to copyright laws.
+* ECC Analysis
+Scanning for text fragments potentially relevant for export control
+* IPRA Analysis
+Scanning for test fragments potentially relevant for patent issues
+* Keyword Analysis
+Scanning for keywords, which are entered in adition
+* Mime-type Analysis
+Determines the mimetype of every file, which is not needed for licenses or buckets.**????**
+* Monk License Analysis
+Scanning for licenses by text comparison
+* Nomos License Analysis
+Scanning for Licenses using regular expressions
+* Ojo License Analysis
+Scanning for licenses using SPDX-License-Identifier
+* Package Analysis
+Parsing package headers for **???**
+* REUSE.Software Analysis
+**???** this forces the Ojo License Analysis
+* Software Heritage Anylsis 
+**???**
+
+
 
