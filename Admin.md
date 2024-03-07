@@ -29,6 +29,7 @@ Admin managment
 ## 6.2 Delete Groups
 
 ## 6.3 Manage Group Users
+## 6.4 [Access Control](https://github.com/fossology/fossology/wiki/Access-Control) 
 
 # 7. License Admin
 
@@ -82,4 +83,6 @@ Admin managment
 ## 13.4 Delete
 
 ## 13.5 Edit User Account
+
+## 13.6 [Access Control](https://github.com/fossology/fossology/wiki/Access-Control) 
 
