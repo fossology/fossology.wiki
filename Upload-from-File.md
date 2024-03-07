@@ -101,5 +101,13 @@ All deactivated copyrights from the previous version will be applied.
 * Upload to Reuse
 Finally the actual package to be compared with must be chosen
 
+## 1.10 ScanCode Toolkit
+ScanCode is integrated as a scanner in FOSSology and can be optionally be chosen.
+ScanCode provides a database with License, Copyrights, Emails and URLs. 
+A full comparison is made between this ScanCode database and the package the user has uploaded.
+Please choose with which information in ScanCode shall be compared to.
+
+![image](https://github.com/fossology/fossology/assets/9692764/1c2a63dc-20b4-4868-ade8-9a50c06e268f)
+
 
 
