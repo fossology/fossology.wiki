@@ -183,4 +183,5 @@ A single file can be scanned for licenses in real time. The result is not stored
 # 10 One-Shot Nomos Analysis
 A single file can be scanned for licenses in real time. The result is not stored and binaries are not unpacked. 
 
-![image](https://github.com/fossology/fossology/assets/9692764/e5fe6783-c115-41b6-9c0b-c5a2fa1376b7)
+![image](https://github.com/fossology/fossology/assets/9692764/60bd9d63-e742-4647-baa1-bb2182a029dd)
+
