@@ -42,7 +42,8 @@ Admin managment
 
 ## 7.5 CSV Import
 
-## 7.6 Candidates
+## 7.6 [Candidate Licenses](https://github.com/fossology/fossology/wiki/Manage-candidate-Licenses)
+
 
 ## 7.7 Select License
 
