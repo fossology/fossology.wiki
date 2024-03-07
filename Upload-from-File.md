@@ -111,3 +111,15 @@ Please choose with which information in ScanCode shall be compared to.
 
 Big Uploads can take a while to be uploaded, depending on the size of the package.
 
+# 2. Upload from Server
+Use this functionality if you want to upload more than one file or a whole folder
+The difference to **1.0 Upload File** is just the selection of the files.
+
+![image](https://github.com/fossology/fossology/assets/9692764/01cdc7ad-d006-41ec-a0f7-6674119fd50d)
+
+# 3. Upload from URL
+Use this functionality to upload from a URL. Beside choosing the upload path, all other options are the same like **'1. Upload File'**
+
+
+![image](https://github.com/fossology/fossology/assets/9692764/d32df64e-d247-4546-91d1-9f68e775a19b)
+
