@@ -15,7 +15,7 @@ When uploading different agents can be chosen to process the data.
 
 ## 5. Import FOSSology Dump
 
-## 6. Import Report
+## 6. [Import Report](https://github.com/fossology/fossology/wiki/Report-Import)
 
 ## 7. Import Instructions
 
