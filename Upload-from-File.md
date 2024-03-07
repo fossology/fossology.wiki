@@ -166,7 +166,8 @@ Any User can be chosen.
 ![image](https://github.com/fossology/fossology/assets/9692764/15deb25a-6f49-4c17-a17c-a47b95d20425)
 
 # 7 Upload Instructions
-![image](https://github.com/fossology/fossology/assets/9692764/622f4854-9ad4-4016-9024-9bd19937874a)
+![image](https://github.com/fossology/fossology/assets/9692764/e6ff2e98-d46a-4cc2-b8af-eea99db33266)
+
 
 
 # 8. One-Shot Copyright/Email/URL
