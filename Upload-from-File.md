@@ -2,28 +2,28 @@
 
 ![image](https://github.com/fossology/fossology/assets/9692764/41c74d28-7a52-48f4-8cac-eb3bc1fbb656)
 
-## 1.1 Rights
+## 1.0 Rights
 Every upload stored in a specific group and the rights are managed per group.
 So please make sure that you have sufficient rights for your planned use case.
 Please see [Access Control](https://github.com/fossology/fossology/wiki/Access-Control)
 
 The maximal allowed file size is 700 MB.
 
-## 1.2 Select a folder
+## 1.1 Select a folder
 First a folder must be selected, where the component shall be uploaded. 
 The folder structure can be managed according to the the rules of the clearing process.
 
 ![image](https://github.com/fossology/fossology/assets/9692764/3af6b60d-af57-4c78-94f6-f83d07c1f412)
 When clicking on folder repository the menu opens, where you can either search for your folder or scroll down to select it.
 
-## 1.3 Select a File
+## 1.2 Select a File
 Clicking on 'select a file' the file can be searched in your directory.
 You can choose the following kind of files iso, tar, rpm, jar, zip, bz2, msi, cab, etc.
 As soon as you have uploaded the file, the name is shown next to the box.
 
 ![image](https://github.com/fossology/fossology/assets/9692764/b81bc447-a519-4e49-a754-269eebb0c52f)
 
-## 1.4 Descriptions
+## 1.3 Descriptions
 Optionally any description can be added to the file.
 
 ## 1.4 Apply global decisions
@@ -70,6 +70,36 @@ Parsing package headers for **???**
 **???** this forces the Ojo License Analysis
 * Software Heritage Anylsis 
 **???**
+
+## 1.8 Automated Concluded License Decider
+To support automation the auto deciders can be chosen, but only for the files they apply for. Be aware that the decisions can be wrong according to very specific license conditions in the files.
+
+
+![image](https://github.com/fossology/fossology/assets/9692764/e83c164a-11a4-4cd1-974b-b6417dbb6876)
+
+* If the all results of the Monk and the Nomos agent match
+* if Ojos or REUSE.Software findings do not contradict with other findings
+* Bulk phrases from reused package match **(please see reuse and bulk functionality)**
+* If decisions were marked 'work in progress' and new scanner findings are found (**???**)
+
+## 1.9 Reuse of existing uploads
+This functionality can be used optionally if you have uploaded and cleared an earlier version of the package already.
+All previous decisions on licenses, copyrights etc. can be applied, if the files are the same in the new version of the package.
+
+![image](https://github.com/fossology/fossology/assets/9692764/74bac82c-1f55-434c-9b6b-a104886ee03e)
+
+* Check the box 'select an already uploaded package for reuse in a specific folder.
+A repository can be searched and selected, in which the package is located.
+* Enhanced Reuse
+This option can be slow, since a diff tool compares all files of the previous version with the actual version. As long if the difference is not bigger than 1 line, all decisions will be applied to the new version.
+* Main License
+Will apply only the main license of the previous version of the package, if there is one.
+* Reuse Report Configuration Settings
+All information from the conf page will be copied, if there are any.
+* Reuse deactivated copyrights
+All deactivated copyrights from the previous version will be applied.
+* Upload to Reuse
+Finally the actual package to be compared with must be chosen
 
 
 
