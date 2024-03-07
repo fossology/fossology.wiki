@@ -1,5 +1,7 @@
 # 1. Structure
 
+[old page](https://github.com/fossology/fossology/wiki/License-Browser-filter)
+
 # 2. License Clearing
 
 # 3. Copyright Finding
