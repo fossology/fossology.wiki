@@ -24,7 +24,7 @@ You can switch to flat view to see all plain files that are anywhere in the brow
 ![flat view](img/LicenseBrowser/browse_license_filter_flat.png)
 
 
-## 1.3 Searching of files
+# 2. Search
 Any unqualified search filters for files (or directories) starting with this search string. Note that this is case-insensitive.
 
 ![flat view](img/LicenseBrowser/browse_license_filter_any.png)
