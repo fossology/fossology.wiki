@@ -70,7 +70,3 @@ You can also sort the license view.
 ![image](https://github.com/fossology/fossology/assets/9692764/7c74f2cf-ab70-4c9b-93a7-4e59b1c844f2)
 
 
-
-
-It is also possible to combine filters by separating them with spaces.
-![flat view](img/LicenseBrowser/browse_license_filter_combi.png)
