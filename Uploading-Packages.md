@@ -87,7 +87,8 @@ To support automation the auto deciders can be chosen, but only for the files th
 This functionality can be used optionally if you have uploaded and cleared an earlier version of the package already.
 All previous decisions on licenses, copyrights etc. can be applied, if the files are the same in the new version of the package.
 
-![image](https://github.com/fossology/fossology/assets/9692764/74bac82c-1f55-434c-9b6b-a104886ee03e)
+![reuse](https://github.com/fossology/fossology/assets/9692764/f8754e08-6bd7-4b43-a45e-421642e7db91)
+
 
 * Check the box 'select an already uploaded package for reuse in a specific folder.
 A repository can be searched and selected, in which the package is located.
