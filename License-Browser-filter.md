@@ -1,29 +1,40 @@
-The browse view uses the jQuery data tables element which already brings paging and other features such as column-sorting for free. This view got also extended and now, some more functionality is available:
+# 0. Introduction
 
-* change between flat and hierarchical file view
-* enter plain text filter terms
-* enter filter terms with qualifiers (such as "ext:" for file extensions)
-* filter by licenses when clicking the license name in the histogram
-* and multiple filter terms at the same time ...
+The Browse View is the main view to perform the decisions on the findings of Licenses, Copyrights, etc.
 
-### Details
+_**relevant?**_
+_uses the jQuery data tables element which already brings paging and other features such as column-sorting for free. This view got also extended and now, some more functionality is available:_
 
+_* change between flat and hierarchical file view_
+_* enter plain text filter terms_
+_* enter filter terms with qualifiers (such as "ext:" for file extensions)_
+_* filter by licenses when clicking the license name in the histogram_
+_* and multiple filter terms at the same time ..._
+
+# 1. Views
+
+### Tree View
 By default, you see the tree view, e.g., all files and directories which are immediately in the browsed path. The results are ordered by the adj2nest agent, hence directories come first and all files follow in alphabetically order. Directories are displayed in bold font. 
 
 ![tree view](img/LicenseBrowser/browse_license_filter_tree.png)
 
-
+### Flat View
 
 You can switch to flat view to see all plain files that are anywhere in the browsed path, e.g., also the files in subpaths. The results are sorted alphabetically hiding the nested structure.
 ![flat view](img/LicenseBrowser/browse_license_filter_flat.png)
 
+
+## 1.3 Searching of files
 Any unqualified search filters for files (or directories) starting with this search string. Note that this is case-insensitive.
+
 ![flat view](img/LicenseBrowser/browse_license_filter_any.png)
 
 This is equivalent to a search with the qualifier head, e.g., **foo** and **head:foo** yield the same selection.
+
 ![flat view](img/LicenseBrowser/browse_license_filter_head.png)
 
 You can use the qualifier **ext** to filter for file extensions. Note that the full extension must match, hence "ext:c" won't find class files.
+
 ![flat view](img/LicenseBrowser/browse_license_filter_ext.png)
 
 Click on the license name in the left table to insert a search term which filters for files where the license is found by scanners.
