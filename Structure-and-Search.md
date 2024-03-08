@@ -11,7 +11,13 @@ _* enter filter terms with qualifiers (such as "ext:" for file extensions)_
 _* filter by licenses when clicking the license name in the histogram_
 _* and multiple filter terms at the same time ..._
 
-# 1. Views
+# 1. Overview
+
+![browse](https://github.com/fossology/fossology/assets/9692764/889ee414-2226-4f36-9062-b503492a5d8d)
+
+### 1 
+
+# 2. Views
 
 ### Tree View
 By default, you see the tree view, e.g., all files and directories which are in the browsed path. The results are ordered by the adj2nest agent, hence directories come first and all files follow in alphabetically order. Directories are displayed in bold font. 
@@ -34,7 +40,7 @@ Filter by the the conclusion status. To see all files, where the license is not 
 ![image](https://github.com/fossology/fossology/assets/9692764/72ee7557-acfd-47d7-8f43-88ee9f145c71)
 
 
-# 2. Search
+# 3. Search
 
 ### Unqualified search
 Enter a string in the search field, so files and directories starting with this string will be visible. 
