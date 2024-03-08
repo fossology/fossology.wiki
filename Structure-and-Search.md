@@ -15,7 +15,41 @@ _* and multiple filter terms at the same time ..._
 
 ![browse](https://github.com/fossology/fossology/assets/9692764/889ee414-2226-4f36-9062-b503492a5d8d)
 
-### 1 
+### 1 The User you are logged in with and the chosen group.
+
+### 2 Folder ans subfolders you are currently seeing
+
+### 3 The different Folders in the Browser View, wich are explained in the License Clearing _(to be linked_).
+
+### 4 Different views to be selected, like number of entries, tree view or flat view
+
+### 5 Search field to search files and folders
+
+### 6 Files and Folders, which can be sorted
+
+### 7 Search results of the different scanners. The field can contain several licenses.
+
+### 8 Decisions on the licenses per file or folder. The field can contain several licenses.
+
+### 9 Clearing status of the file and the checkbox to search just files with and clearing status 'open'. 
+
+### 10 Number licenses found in a file or folder. 
+* Cleared: number of files with a license decision
+* Open: number of files without a license decision
+* Total: Number of total files
+
+### 11 Actions to perform clearing decisions based on folder structures. This is described in the license clearing Section (to be linked)
+
+### 12 License View
+All licenses which are found by the Scanners are listed here.
+They can be searched in the field. 
+Table contents:
+* Scanner Count: Number of findings of a specific license
+* Concluded License Count: Number of decisions for a specific license
+* License Name
+Below the table you find the sum of all licenses. There can be different pages of licenses, depending how many licenses you chose to show in the table.
+
+
 
 # 2. Views
 
