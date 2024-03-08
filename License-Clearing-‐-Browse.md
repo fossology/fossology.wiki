@@ -14,18 +14,20 @@ _* and multiple filter terms at the same time ..._
 # 1. Views
 
 ### Tree View
-By default, you see the tree view, e.g., all files and directories which are immediately in the browsed path. The results are ordered by the adj2nest agent, hence directories come first and all files follow in alphabetically order. Directories are displayed in bold font. 
+By default, you see the tree view, e.g., all files and directories which are in the browsed path. The results are ordered by the adj2nest agent, hence directories come first and all files follow in alphabetically order. Directories are displayed in bold font. 
 
 ![tree view](img/LicenseBrowser/browse_license_filter_tree.png)
 
 ### Flat View
 
 You can switch to flat view to see all plain files that are anywhere in the browsed path, e.g., also the files in subpaths. The results are sorted alphabetically hiding the nested structure.
+
 ![flat view](img/LicenseBrowser/browse_license_filter_flat.png)
 
 
 # 2. Search
-Any unqualified search filters for files (or directories) starting with this search string. Note that this is case-insensitive.
+Any unqualified search filters for files (or directories) starting with a search string. Note that this is case-insensitive.
+In this example the search string is **t**.
 
 ![flat view](img/LicenseBrowser/browse_license_filter_any.png)
 
