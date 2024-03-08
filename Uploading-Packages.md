@@ -1,3 +1,8 @@
+# General Instructions
+
+![instructions](https://github.com/fossology/fossology/assets/9692764/2cca6301-1530-4331-9bbd-7454806be9f8)
+
+
 # 1. Uploading a file
 
 ![Uploadfromfile](https://github.com/fossology/fossology/assets/9692764/e5fad593-335d-4431-a9ae-ceccc9716cd3)
