@@ -1,6 +1,7 @@
 # 1. Uploading a file
 
-![image](https://github.com/fossology/fossology/assets/9692764/04f079b0-de0b-4c01-a0ae-53973f2bff0f)
+![Uploadfromfile](https://github.com/fossology/fossology/assets/9692764/e5fad593-335d-4431-a9ae-ceccc9716cd3)
+
 
 ## 1.0 Rights
 Every upload stored in a specific group and the rights are managed per group.
