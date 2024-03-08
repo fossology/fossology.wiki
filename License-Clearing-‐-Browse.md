@@ -56,6 +56,8 @@ In the license field on the right side you can click on the license and will see
 
 ![image](https://github.com/fossology/fossology/assets/9692764/333860c5-ff52-4144-8751-2a92c4c6672c)
 
+### Searching a license
+
 In the license search field you can search for example for **GPL** and will see all GPL findings.
 You can also sort the license view.
 
@@ -63,13 +65,6 @@ You can also sort the license view.
 
 
 
-
-
-The corresponding qualifier for filtering by concluded results is **con**.
-![flat view](img/LicenseBrowser/browse_license_filter_con.png)
-
-Use **open:1** to look for files that still needs to be cleared.
-![flat view](img/LicenseBrowser/browse_license_filter_open.png)
 
 It is also possible to combine filters by separating them with spaces.
 ![flat view](img/LicenseBrowser/browse_license_filter_combi.png)
