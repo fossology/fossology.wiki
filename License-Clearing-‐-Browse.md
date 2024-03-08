@@ -16,31 +16,46 @@ _* and multiple filter terms at the same time ..._
 ### Tree View
 By default, you see the tree view, e.g., all files and directories which are in the browsed path. The results are ordered by the adj2nest agent, hence directories come first and all files follow in alphabetically order. Directories are displayed in bold font. 
 
-![tree view](img/LicenseBrowser/browse_license_filter_tree.png)
+![image](https://github.com/fossology/fossology/assets/9692764/34a10cdc-5448-43a7-bcfb-98b9d42845b3)
 
 ### Flat View
 
 You can switch to flat view to see all plain files that are anywhere in the browsed path, e.g., also the files in subpaths. The results are sorted alphabetically hiding the nested structure.
 
-![flat view](img/LicenseBrowser/browse_license_filter_flat.png)
+![image](https://github.com/fossology/fossology/assets/9692764/f7ede9f0-7852-465c-b351-8c07bc487c5a)
 
 
 # 2. Search
-Any unqualified search filters for files (or directories) starting with a search string. Note that this is case-insensitive.
-In this example the search string is **t**.
 
-![flat view](img/LicenseBrowser/browse_license_filter_any.png)
+### Unqualified search
+Enter a string in the search field, so files and directories starting with this string will be visible. 
 
-This is equivalent to a search with the qualifier head, e.g., **foo** and **head:foo** yield the same selection.
+![image](https://github.com/fossology/fossology/assets/9692764/39b81304-cc3f-491d-a556-e75b56660177)
 
-![flat view](img/LicenseBrowser/browse_license_filter_head.png)
+This is equivalent to a search with the qualifier head, e.g., **foo** and **head:t** yield the same selection.
+
+![image](https://github.com/fossology/fossology/assets/9692764/274b1b20-6563-4967-a7f1-e62402864ea1)
+
+### Searching for Extensions
 
 You can use the qualifier **ext** to filter for file extensions. Note that the full extension must match, hence "ext:c" won't find class files.
 
-![flat view](img/LicenseBrowser/browse_license_filter_ext.png)
+![image](https://github.com/fossology/fossology/assets/9692764/0b5c2d3f-9a02-4956-9b67-8479218d1fcd)
 
-Click on the license name in the left table to insert a search term which filters for files where the license is found by scanners.
-![flat view](img/LicenseBrowser/browse_license_filter_scan.png)
+### Searching by licenses
+
+In the license field on the right side you can click on the license and will see all files with this specific license.
+
+![image](https://github.com/fossology/fossology/assets/9692764/333860c5-ff52-4144-8751-2a92c4c6672c)
+
+In the license search field you can search for example for **GPL** and will see all GPL findings.
+You can also sort the license view.
+
+![image](https://github.com/fossology/fossology/assets/9692764/7c74f2cf-ab70-4c9b-93a7-4e59b1c844f2)
+
+
+
+
 
 The corresponding qualifier for filtering by concluded results is **con**.
 ![flat view](img/LicenseBrowser/browse_license_filter_con.png)
