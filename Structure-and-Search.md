@@ -24,6 +24,10 @@ You can switch to flat view to see all plain files that are anywhere in the brow
 
 ![image](https://github.com/fossology/fossology/assets/9692764/f7ede9f0-7852-465c-b351-8c07bc487c5a)
 
+Select the number of entries you want to see.
+
+![image](https://github.com/fossology/fossology/assets/9692764/f1ac0d1f-3734-4fc8-ab82-8592db8d4c21)
+
 
 # 2. Search
 
@@ -60,6 +64,11 @@ The same you can achieve by choosing the specific license in the pulldown menu.
 Here you can search for licenses which are found by the scanners (left) or licenses which are concluded already (right).
 
 ![image](https://github.com/fossology/fossology/assets/9692764/9e0881c2-b89e-4846-92c3-ed3509074d35)
+
+To see all findings and conclusions, select **filter for edited results**.
+
+![image](https://github.com/fossology/fossology/assets/9692764/ea78d3b7-8391-41b2-8ea0-16733eb46d70)
+
 
 
 ### Searching a license
