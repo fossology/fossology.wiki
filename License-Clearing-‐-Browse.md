@@ -56,6 +56,12 @@ In the license field on the right side you can click on the license and will see
 
 ![image](https://github.com/fossology/fossology/assets/9692764/333860c5-ff52-4144-8751-2a92c4c6672c)
 
+The same you can achieve by choosing the specific license in the pulldown menu.
+Here you can search for licenses which are found by the scanners (left) or licenses which are concluded already (right).
+
+![image](https://github.com/fossology/fossology/assets/9692764/9e0881c2-b89e-4846-92c3-ed3509074d35)
+
+
 ### Searching a license
 
 In the license search field you can search for example for **GPL** and will see all GPL findings.
