@@ -13,6 +13,8 @@ _* and multiple filter terms at the same time ..._
 
 # 1. Overview
 
+### File and License View
+
 ![browse](https://github.com/fossology/fossology/assets/9692764/889ee414-2226-4f36-9062-b503492a5d8d)
 
 * 1 The User you are logged in with and the chosen group.
@@ -50,6 +52,24 @@ Table contents:
 
 Below the table you find the sum of all licenses. There can be different pages of licenses, depending how many licenses you chose to show in the table.
 
+![image](https://github.com/fossology/fossology/assets/9692764/4d3ab62b-509e-4be3-9fb3-b47c42ba3826)
+
+* Summary of License Decisions
+  * Number of Unique Licenses  in the number of file 
+  * Number of Unique Licenses detected by the scanner and number of concluded unique licenses (with decisions).
+  * Overall licenses found (also the ones which are found several times) and number of concluded licenses (all concluded licenses count)
+  * Files with no detected license (files without any license) and concluded files with no license.
+
+* REUSE Standard report
+![image](https://github.com/fossology/fossology/assets/9692764/e4e4a864-c233-453d-93b8-c36537f4a818)
+
+Results of the REUSE agent.**???**
+
+* Scanner Information
+
+![image](https://github.com/fossology/fossology/assets/9692764/89f4402b-2edc-4d09-bc39-ff87e9e73daa)
+
+Information about the Agent wich did run on your package. Here also the Schedulers can be started to run an agent in addition.
 
 
 # 2. Views
