@@ -29,6 +29,11 @@ Select the number of entries you want to see.
 ![image](https://github.com/fossology/fossology/assets/9692764/f1ac0d1f-3734-4fc8-ab82-8592db8d4c21)
 
 
+Filter by the the conclusion status. To see all files, where the license is not concluded yes, check the **Open** checkbox.
+
+![image](https://github.com/fossology/fossology/assets/9692764/72ee7557-acfd-47d7-8f43-88ee9f145c71)
+
+
 # 2. Search
 
 ### Unqualified search
@@ -68,8 +73,6 @@ Here you can search for licenses which are found by the scanners (left) or licen
 To see all findings and conclusions, select **filter for edited results**.
 
 ![image](https://github.com/fossology/fossology/assets/9692764/ea78d3b7-8391-41b2-8ea0-16733eb46d70)
-
-
 
 ### Searching a license
 
