@@ -61,6 +61,7 @@ Below the table you find the sum of all licenses. There can be different pages o
   * Files with no detected license (files without any license) and concluded files with no license.
 
 * REUSE Standard report
+
 ![image](https://github.com/fossology/fossology/assets/9692764/e4e4a864-c233-453d-93b8-c36537f4a818)
 
 Results of the REUSE agent.**???**
@@ -69,7 +70,7 @@ Results of the REUSE agent.**???**
 
 ![image](https://github.com/fossology/fossology/assets/9692764/89f4402b-2edc-4d09-bc39-ff87e9e73daa)
 
-Information about the Agent wich did run on your package. Here also the Schedulers can be started to run an agent in addition.
+Information about the Agents wich did run on your package. Here also the Schedulers can be started to run an agent in addition.
 
 
 # 2. Views
