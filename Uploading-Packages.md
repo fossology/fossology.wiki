@@ -176,16 +176,17 @@ Any User can be chosen.
 # 7. One-Shot Copyright/Email/URL
 A single file can be scanned in real time for Copyright/Emial/URL Analysis. Binaries are not unpacked. The result of this analysis is not stored!
 
-![image](https://github.com/fossology/fossology/assets/9692764/c628cb1a-166a-4857-be40-505496a0fe64)
+![image](https://github.com/fossology/fossology/assets/9692764/3dd7109f-fb6f-438a-8f54-9b0a08256dd6)
 
 # 8. One-Shot Monk Analysis
 A single file can be scanned for licenses in real time. The result is not stored and binaries are not unpacked. 
 
+![image](https://github.com/fossology/fossology/assets/9692764/74d7f919-43c7-4c6b-a085-213d12ca0ca2)
 
-![image](https://github.com/fossology/fossology/assets/9692764/153de519-eb82-45a3-8ecb-c38ffb85668b)
 
 # 9 One-Shot Nomos Analysis
 A single file can be scanned for licenses in real time. The result is not stored and binaries are not unpacked. 
 
-![image](https://github.com/fossology/fossology/assets/9692764/60bd9d63-e742-4647-baa1-bb2182a029dd)
+![image](https://github.com/fossology/fossology/assets/9692764/02be6c27-93af-4883-8f01-a0396bf8f156)
+
 
