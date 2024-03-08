@@ -42,6 +42,14 @@ You can use the qualifier **ext** to filter for file extensions. Note that the f
 
 ![image](https://github.com/fossology/fossology/assets/9692764/0b5c2d3f-9a02-4956-9b67-8479218d1fcd)
 
+
+### Sorting of files
+
+please click the sort button on the left side.
+
+![image](https://github.com/fossology/fossology/assets/9692764/2cd0b081-c42e-4a39-b576-1dbc22c310d8)
+
+
 ### Searching by licenses
 
 In the license field on the right side you can click on the license and will see all files with this specific license.
