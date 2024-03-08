@@ -172,23 +172,19 @@ Any User can be chosen.
 # 6. Import Report
 ![image](https://github.com/fossology/fossology/assets/9692764/15deb25a-6f49-4c17-a17c-a47b95d20425)
 
-# 7 Upload Instructions
-![image](https://github.com/fossology/fossology/assets/9692764/e6ff2e98-d46a-4cc2-b8af-eea99db33266)
 
-
-
-# 8. One-Shot Copyright/Email/URL
+# 7. One-Shot Copyright/Email/URL
 A single file can be scanned in real time for Copyright/Emial/URL Analysis. Binaries are not unpacked. The result of this analysis is not stored!
 
 ![image](https://github.com/fossology/fossology/assets/9692764/c628cb1a-166a-4857-be40-505496a0fe64)
 
-# 9. One-Shot Monk Analysis
+# 8. One-Shot Monk Analysis
 A single file can be scanned for licenses in real time. The result is not stored and binaries are not unpacked. 
 
 
 ![image](https://github.com/fossology/fossology/assets/9692764/153de519-eb82-45a3-8ecb-c38ffb85668b)
 
-# 10 One-Shot Nomos Analysis
+# 9 One-Shot Nomos Analysis
 A single file can be scanned for licenses in real time. The result is not stored and binaries are not unpacked. 
 
 ![image](https://github.com/fossology/fossology/assets/9692764/60bd9d63-e742-4647-baa1-bb2182a029dd)
