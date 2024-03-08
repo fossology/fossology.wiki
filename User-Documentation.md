@@ -3,7 +3,7 @@ The different Use Cases and functionalities of the UI are described in this User
 
 # 1. Introduction
 
-# 2.  [Upload](https://github.com/fossology/fossology/wiki/Upload) 
+# 2.  [Uploading Packages](https://github.com/fossology/fossology/wiki/Uploading-Packages)
 Uploading of files with the different options
 
 
