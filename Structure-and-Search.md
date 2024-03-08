@@ -32,7 +32,7 @@ Enter a string in the search field, so files and directories starting with this 
 
 ![image](https://github.com/fossology/fossology/assets/9692764/39b81304-cc3f-491d-a556-e75b56660177)
 
-This is equivalent to a search with the qualifier head, e.g., **foo** and **head:t** yield the same selection.
+This is equivalent to a search with the qualifier head, e.g., **head:t** yield the same selection.
 
 ![image](https://github.com/fossology/fossology/assets/9692764/274b1b20-6563-4967-a7f1-e62402864ea1)
 
