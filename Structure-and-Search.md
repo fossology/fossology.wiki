@@ -38,15 +38,15 @@ _* and multiple filter terms at the same time ..._
   * Open: number of files without a license decision
   * Total: Number of total files
 
-### 11 Actions to perform clearing decisions based on folder structures. This is described in the license clearing Section (to be linked)
+* 11 Actions to perform clearing decisions based on folder structures. This is described in the license clearing Section (to be linked)
 
-### 12 License View
+* 12 License View
 All licenses which are found by the Scanners are listed here.
 They can be searched in the field. 
 Table contents:
-* Scanner Count: Number of findings of a specific license
-* Concluded License Count: Number of decisions for a specific license
-* License Name
+  * Scanner Count: Number of findings of a specific license
+  * Concluded License Count: Number of decisions for a specific license
+  * License Name
 Below the table you find the sum of all licenses. There can be different pages of licenses, depending how many licenses you chose to show in the table.
 
 
