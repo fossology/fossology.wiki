@@ -67,6 +67,11 @@ Click on the file name.
 6. The Legend, which is colour coded
 
 * black: text of the file
-* Finding of the expression in the text
+* Finding of the export restriction in the text
 
+### Deciding on the finding
+
+Search for the purple marked text and decide on the finding.
+
+![image](https://github.com/fossology/fossology/assets/9692764/4273a438-d72e-4900-a2b9-4642878a0a13)
 
