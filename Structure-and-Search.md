@@ -8,7 +8,7 @@ The Browse View is the main view to start to perform Clearings on the upload.
 
 0. You see all folders and all uploads in this view, dependant on your user and the group.
 
-1. This is the overall folder structure. If you choose the root structure, you see all uploads, where you have access within your group.
+### 1. This is the overall folder structure. If you choose the root structure, you see all uploads, where you have access within your group.
 If you choose a folder without having the rights you will not see any content.
 All folder can be collapsed or expanded.
 2. In this column the upload can be searched by name and will be displayed in the column.
