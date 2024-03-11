@@ -15,20 +15,20 @@ All folder can be collapsed or expanded.
 3. Different actions can be performed for the upload.
 _to be described _
 4. The status of the license clearing can be added and also searched for.
-* Open (standard)
-* In progress
-* Closed
-* Rejected
+  * Open (standard)
+  * In progress
+  * Closed
+  * Rejected
 The status changed must be managed manually.
 5. Comment must be added when changing the status
 6. The main license is added in the view, if any is chosen.
 7. Upload date and time is set automatically
 8. A person (email address) can be assigned to the upload. It is also possible to search for the assigned person. 
 9. Different reports can be generated for a specific package (when clicking the checkbox) or for the whole upload
-* CLIXML Generation: generates a CLI file with all clearing results
-* CycloneDX Generation: generates a CycloneDX file with all clearing results
-* ReadmeOSS_Generation: Generates a Readme file (example) 
-* SPDX2 Generation: Generates a SPDX2 File (example)
+  * CLIXML Generation: generates a CLI file with all clearing results
+  * CycloneDX Generation: generates a CycloneDX file with all clearing results
+  * ReadmeOSS_Generation: Generates a Readme file (example) 
+  * SPDX2 Generation: Generates a SPDX2 File (example)
 All file creations generate jobs.
 
 When clicking on the Package Name the License View for this package opens.
