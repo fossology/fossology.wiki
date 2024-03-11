@@ -2,7 +2,7 @@
 The ECC agent searches for specific expressions in the file, which can be managed _where??_
 There can be many false positives, depending on the expressions you have set.
 
-# 1. Overview of the page
+# 2. Overview of the page
 
 ![ECC](https://github.com/fossology/fossology/assets/9692764/fc22bf3a-60b9-481b-93ea-211974dbe250)
 
@@ -24,5 +24,49 @@ There can be many false positives, depending on the expressions you have set.
 7.1. X for deactivating the finding
 7.2 a checkbox to check the finding and use further functionalities on it.
 
+![image](https://github.com/fossology/fossology/assets/9692764/db3aeaf2-0c88-44ca-bf92-04e15f1951ea)
+
+The deactivated ECC restrictions are in the same structure like the findings.
+
+The detailed search will be described in section **_xxx_**
+
+# 3. Analysing the Finding
+
+To analyse the finding in the specific file, please click on the number of the occurance of the finding.
+![image](https://github.com/fossology/fossology/assets/9692764/4c57fada-ddf1-48a4-8792-a7b090976212)
+
+A structure will open with all the trees of all files: 
+![image](https://github.com/fossology/fossology/assets/9692764/4eacc4c3-c0e2-4c61-bbe2-7964e910cad8)
+
+Click on the file name.
+
+![ECC-finding](https://github.com/fossology/fossology/assets/9692764/82baf176-d7a5-4df9-a744-b0821406b183)
+
+1. Text of the file
+
+2. The Legend (6) can be hidden
+
+3.1 Submit button: when the decision is done, click on this button
+3.2 Go through all files: the next file will be shown
+3.3 Go through all files with ECC export restricion (to be recommended, when you want to see all details of export restrictions)
+
+4. Issue Type: the possible reactions of to the finding
+
+* to be discussed: will be marked as to be discussed _**(which colour?)**_
+* Irrelevant: is a false positive and not relevant in regard of ECC
+* Identified: is identified as a ECC finding
+* Do not use: is a critical finding and the file should not be used. This will be marked in _**colour ???**_
+* Not functional: is not a functional file _**(e.g. test folder, example folder)**_
+
+5. More information about the finding
+
+* Description: The page is the same like for details on copyright statements and so on. So please add the kind of finding, here ECC
+* Text finding: add the complete expression of the finding here. Sometimes the finding by the agent is too short, sometimes to long.
+* Comment: add your comment
+
+6. The Legend, which is colour coded
+
+* black: text of the file
+* Finding of the expression in the text
 
 
