@@ -1,4 +1,4 @@
-# 1. [Structure and Search](https://github.com/fossology/fossology/wiki/License-Clearing-%E2%80%90-Browse)
+# 1. [Structure and Search](https://github.com/fossology/fossology/wiki/Structure-and-Search)
 
 
 # 2. License Clearing
