@@ -4,7 +4,7 @@ There can be many false positives, depending on the expressions you have set.
 
 # 1. Overview of the page
 
-![image](https://github.com/fossology/fossology/assets/9692764/c3e963ad-8e5a-4321-b1e7-4c263c904b3b)
+![ECC](https://github.com/fossology/fossology/assets/9692764/fc22bf3a-60b9-481b-93ea-211974dbe250)
 
 1. Package or Folder you are working in. 
 
