@@ -1,17 +1,39 @@
 # 0. Introduction
 
-The Browse View is the main view to perform the decisions on the findings of Licenses, Copyrights, etc.
+The Browse View is the main view to start to perform Clearings on the upload. 
 
-_**relevant?**_
-_uses the jQuery data tables element which already brings paging and other features such as column-sorting for free. This view got also extended and now, some more functionality is available:_
+# 1. Browse View
 
-_* change between flat and hierarchical file view_
-_* enter plain text filter terms_
-_* enter filter terms with qualifiers (such as "ext:" for file extensions)_
-_* filter by licenses when clicking the license name in the histogram_
-_* and multiple filter terms at the same time ..._
+![image](https://github.com/fossology/fossology/assets/9692764/c9689593-0d63-4851-8691-196ceefe53da)
 
-# 1. Overview
+0. You see all folders and all uploads in this view, dependant on your user and the group.
+
+1. This is the overall folder structure. If you choose the root structure, you see all uploads, where you have access within your group.
+If you choose a folder without having the rights you will not see any content.
+All folder can be collapsed or expanded.
+2. In this column the upload can be searched by name and will be displayed in the column.
+3. Different actions can be performed for the upload.
+_to be described _
+4. The status of the license clearing can be added and also searched for.
+* Open (standard)
+* In progress
+* Closed
+* Rejected
+The status changed must be managed manually.
+5. Comment must be added when changing the status
+6. The main license is added in the view, if any is chosen.
+7. Upload date and time is set automatically
+8. A person (email address) can be assigned to the upload. It is also possible to search for the assigned person. 
+9. Different reports can be generated for a specific package (when clicking the checkbox) or for the whole upload
+* CLIXML Generation: generates a CLI file with all clearing results
+* CycloneDX Generation: generates a CycloneDX file with all clearing results
+* ReadmeOSS_Generation: Generates a Readme file (example) 
+* SPDX2 Generation: Generates a SPDX2 File (example)
+All file creations generate jobs.
+
+When clicking on the Package Name the License View for this package opens.
+
+# 2. The License View
 
 ### File and License View
 
@@ -73,7 +95,7 @@ Results of the REUSE agent.**???**
 Information about the Agents wich did run on your package. Here also the Schedulers can be started to run an agent in addition.
 
 
-# 2. Views
+# 3. Views
 
 ### Tree View
 By default, you see the tree view, e.g., all files and directories which are in the browsed path. The results are ordered by the adj2nest agent, hence directories come first and all files follow in alphabetically order. Directories are displayed in bold font. 
@@ -96,7 +118,7 @@ Filter by the the conclusion status. To see all files, where the license is not 
 ![image](https://github.com/fossology/fossology/assets/9692764/72ee7557-acfd-47d7-8f43-88ee9f145c71)
 
 
-# 3. Search
+# 4. Search
 
 ### Unqualified search
 Enter a string in the search field, so files and directories starting with this string will be visible. 
