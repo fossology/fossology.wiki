@@ -15,7 +15,7 @@ All folder can be collapsed or expanded.
 3. Different actions can be performed for the upload.
 _to be described _
 4. The status of the license clearing can be added and also searched for.
-  * Open (standard)
+  4.1 Open (standard)
   * In progress
   * Closed
   * Rejected
