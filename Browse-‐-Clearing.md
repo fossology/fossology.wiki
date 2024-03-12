@@ -1,4 +1,4 @@
-# 1. [Browse View](https://github.com/fossology/fossology/wiki/Structure-and-Search)
+# 1. [Browse View](https://github.com/fossology/fossology/wiki/Browse-View)
 
 Browse Page: Folder Structure, Packages in the folders, Search and links to further functionalities
 
