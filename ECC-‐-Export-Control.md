@@ -1,6 +1,8 @@
 # 1. Introduction
-The ECC agent searches for specific expressions in the file, which can be managed _where??_
+The ECC agent searches for specific expressions in the file, which can be managed **_where??_**
+
 There can be many false positives, depending on the expressions you have set.
+The results will not appear in the License Clearing Reports.
 
 # 2. Overview of the page
 
@@ -9,12 +11,14 @@ There can be many false positives, depending on the expressions you have set.
 1. Package or Folder you are working in. 
 
 2. Selection which information you want to see
+
 * Show all
 * Files without a license
 
 3. Folder you are working in. A Folder tree can be seen here, when you work with subfolders
 
 4.1 You can select how many entries you want to see.
+
 4.2 The number of occurences of a specific expression
 
 5. Export restriction: shows the expressions which were found in the files
@@ -22,7 +26,8 @@ There can be many false positives, depending on the expressions you have set.
 6. Searching for specific expressions, or by checking the box, inverse search (all other topics are found, but not the expression, you have mentioned in the search field).
 
 7.1. X for deactivating the finding
-7.2 a checkbox to check the finding and use further functionalities on it.
+
+7.2 A checkbox to check the finding and use further functionalities on it.
 
 ![image](https://github.com/fossology/fossology/assets/9692764/db3aeaf2-0c88-44ca-bf92-04e15f1951ea)
 
@@ -30,7 +35,32 @@ The deactivated ECC restrictions are in the same structure like the findings.
 
 The detailed search will be described in section **_xxx_**
 
-# 3. Analysing the Finding
+# 3. Decide on ECC Findings
+
+All findings are activated by standard. To deactivate them you have several options.
+
+### Deactivate a single Finding
+
+![image](https://github.com/fossology/fossology/assets/9692764/867ce720-9963-4d56-8016-9271e6c7bcab)
+
+click on the **X** on the right side of the finding. Immediately the entry will change to **deactivated** with the possiblity to undo the decision. By clicking on **undo** the decision will be activated again.
+With a refresh of the page, the entries will be moved to the **Deactivated Eport Restriction Statements**.
+
+### Deactivating several findings at once
+
+![image](https://github.com/fossology/fossology/assets/9692764/333dc1ad-174e-4a44-b523-47bcc0ec5e69)
+
+Click on the check boxes on the right side of the finding, or even mark all by clicking on the check box on the top.
+
+![image](https://github.com/fossology/fossology/assets/9692764/3fad8835-248e-4615-ba58-714802ec1f72)
+
+Then choose **Deactivate selected rows** on the bottom of the list.
+Refresh the page to update the list.
+
+### Advanced Search
+Please look in the Copyright documentation to understand this functionality. Within ECC it is mostly not used.
+
+# 4. Analysing the Finding
 
 To analyse the finding in the specific file, please click on the number of the occurance of the finding.
 ![image](https://github.com/fossology/fossology/assets/9692764/4c57fada-ddf1-48a4-8792-a7b090976212)
