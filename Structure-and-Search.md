@@ -9,21 +9,20 @@ The Browse View is the main view to start to perform Clearings on the upload.
 0. You see all folders and all uploads in this view, dependant on your user and the group.
 
 1. This is the overall folder structure. If you choose the root structure, you see all uploads, where you have access within your group.
-If you choose a folder without having the rights you will not see any content.
-All folder can be collapsed or expanded.
-
+ If you choose a folder without having the rights you will not see any content.
+ All folder can be collapsed or expanded.
 2. In this column the upload can be searched by name and will be displayed in the column.
 
-3. Different actions can be performed for the upload.
+3.  Different actions can be performed for the upload.
 
-  * File Browser: jumps to the File Browser view (link)
+* File Browser: jumps to the File Browser view (link)
 * View: Shows the upload file itself
-* Conf: jumps to the configuration folder (link)
-* Info: jumps to the Info folder (link)
-* Compare: jumps to the File Picker to compare 2 uploads _(to be described)_
-* Copyright/Email jumps to the Copyright/Email/URL/author folder
-* Delete: deletes the upload
-* Download: downloads the upload
+* * Conf: jumps to the configuration folder (link)
+* * Info: jumps to the Info folder (link)
+* * Compare: jumps to the File Picker to compare 2 uploads _(to be described)_
+* * Copyright/Email jumps to the Copyright/Email/URL/author folder
+* * Delete: deletes the upload
+* * Download: downloads the upload
 * Export CLIXML: exports a CLIXML file with all clearing information (CLI- Component License Information)
 * Export CSV Report (SPDX): exports a csv report with the SPDX structure _(tbc)_
 * Export CycloneDX Report: export all license information in a CycloneDX structure
