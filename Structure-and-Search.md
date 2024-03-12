@@ -15,7 +15,8 @@ All folder can be collapsed or expanded.
 2. In this column the upload can be searched by name and will be displayed in the column.
 
 3. Different actions can be performed for the upload.
-* File Browser: jumps to the File Browser view (link)
+
+  * File Browser: jumps to the File Browser view (link)
 * View: Shows the upload file itself
 * Conf: jumps to the configuration folder (link)
 * Info: jumps to the Info folder (link)
