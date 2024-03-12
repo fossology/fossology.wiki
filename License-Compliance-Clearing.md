@@ -8,7 +8,7 @@ Browse Page: Folder Structure, Packages in the folders, Search and links to furt
 
 # 3. Copyright Finding
 
-# 4. ECC
+# 4. [ECC - Export Control](https://github.com/fossology/fossology/wiki/ECC-%E2%80%90-Export-Control)
 
 # 5. IPR
 
