@@ -17,12 +17,12 @@ The Browse View is the main view to start to perform Clearings on the upload.
 
 * File Browser: jumps to the File Browser view (link)
 * View: Shows the upload file itself
-* * Conf: jumps to the configuration folder (link)
-* * Info: jumps to the Info folder (link)
-* * Compare: jumps to the File Picker to compare 2 uploads _(to be described)_
-* * Copyright/Email jumps to the Copyright/Email/URL/author folder
-* * Delete: deletes the upload
-* * Download: downloads the upload
+* Conf: jumps to the configuration folder (link)
+* Info: jumps to the Info folder (link)
+* Compare: jumps to the File Picker to compare 2 uploads _(to be described)_
+* Copyright/Email jumps to the Copyright/Email/URL/author folder
+* Delete: deletes the upload
+* Download: downloads the upload
 * Export CLIXML: exports a CLIXML file with all clearing information (CLI- Component License Information)
 * Export CSV Report (SPDX): exports a csv report with the SPDX structure _(tbc)_
 * Export CycloneDX Report: export all license information in a CycloneDX structure
@@ -94,8 +94,10 @@ When clicking on the Package Name the License View for this package opens.
 * 11 Actions to perform clearing decisions based on folder structures. This is described in the license clearing Section (to be linked)
 
 * 12 License View
+
 All licenses which are found by the Scanners are listed here.
 They can be searched in the field. 
+
 Table contents:
   * Scanner Count: Number of findings of a specific license
   * Concluded License Count: Number of decisions for a specific license
