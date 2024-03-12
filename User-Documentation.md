@@ -7,7 +7,7 @@ The different Use Cases and functionalities of the UI are described in this User
 Uploading of files with the different options
 
 
-# 3.  [Browse - Clearing](https://github.com/fossology/fossology/wiki/Browse-%E2%80%90-Clearing)
+# 3.  [License Compliance Clearing](https://github.com/fossology/fossology/wiki/License-Compliance-Clearing)
 Describes the structure of the files and the different scanning options.
 This is the core of the tool and many different functionalities are available.
 
