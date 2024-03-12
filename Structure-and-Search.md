@@ -4,7 +4,7 @@ The Browse View is the main view to start to perform Clearings on the upload.
 
 # 1. Browse View
 
-![image](https://github.com/fossology/fossology/assets/9692764/c9689593-0d63-4851-8691-196ceefe53da)
+![Browse View](https://github.com/fossology/fossology/assets/9692764/ed11339c-770b-4333-8073-02d9a85a6716)
 
 0. You see all folders and all uploads in this view, dependant on your user and the group.
 
