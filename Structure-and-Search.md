@@ -1,8 +1,6 @@
-# 0. Introduction
 
-The Browse View is the main view to start to perform Clearings on the upload. 
 
-# 1. Browse View
+# Browse View
 
 ![Browse View](https://github.com/fossology/fossology/assets/9692764/ed11339c-770b-4333-8073-02d9a85a6716)
 
