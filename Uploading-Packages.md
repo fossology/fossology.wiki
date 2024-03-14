@@ -53,7 +53,7 @@ The visibility of your upload can be chosen. Either it is just the actual group 
 ![image](https://github.com/fossology/fossology/assets/9692764/745003a0-bb1a-4fef-826c-127fab89448d)
 
 * Bucket Analysis
-**???**
+Buckets are methods to classify or group license data.
 * Copyright/Email/URL/Author Analysis
 Scanning for all text fragments which can be relevant to copyright laws.
 * ECC Analysis
@@ -61,9 +61,9 @@ Scanning for text fragments potentially relevant for export control
 * IPRA Analysis
 Scanning for test fragments potentially relevant for patent issues
 * Keyword Analysis
-Scanning for keywords, which are entered in adition
+Scanning for keywords, which are entered in addition
 * Mime-type Analysis
-Determines the mimetype of every file, which is not needed for licenses or buckets.**????**
+Determines the mimetype of every file, which can be used to ignore specific file types.
 * Monk License Analysis
 Scanning for licenses by text comparison
 * Nomos License Analysis
@@ -71,11 +71,11 @@ Scanning for Licenses using regular expressions
 * Ojo License Analysis
 Scanning for licenses using SPDX-License-Identifier
 * Package Analysis
-Parsing package headers for **???**
+Parsing package headers for files ex. if files are rpm package listed, display their package information
 * REUSE.Software Analysis
-**???** this forces the Ojo License Analysis
-* Software Heritage Anylsis 
-**???**
+ReSo agent marks licensed files with a license found in the .license files (outside of the licensed files).
+* Software Heritage Analysis 
+Get file information from Software Heritage A significant amount of source code has already been ingested in the Software Heritage archive.
 
 ## 1.8 Automated Concluded License Decider
 To support automation the auto deciders can be chosen, but only for the files they apply for. Be aware that the decisions can be wrong according to very specific license conditions in the files.
@@ -86,7 +86,7 @@ To support automation the auto deciders can be chosen, but only for the files th
 * If the all results of the Monk and the Nomos agent match
 * if Ojos or REUSE.Software findings do not contradict with other findings
 * Bulk phrases from reused package match **(please see reuse and bulk functionality)**
-* If decisions were marked 'work in progress' and new scanner findings are found (**???**)
+* New scanner results, i.e., In case of new license findings by scanners add 'work in progress' decision.
 
 ## 1.9 Reuse of existing uploads
 This functionality can be used optionally if you have uploaded and cleared an earlier version of the package already.
@@ -134,9 +134,9 @@ Use this functionality to upload from a URL. Beside choosing the upload path, al
 * Enter a descriptive name. If no name is provided the file or directory name will be chosen.
 
 Optionally you can set:
-* Enter a comma-seperated list of file name suffixes or patterns to accept.
+* Enter a comma-separated list of file name suffixes or patterns to accept.
 **Example **
-* Enter a comma-seperated list of file name suffixes or patterns to reject.
+* Enter a comma-separated list of file name suffixes or patterns to reject.
  **Example**
 * Enter maximum recursion depth 
 inf or 0 for infinite
@@ -174,7 +174,7 @@ Any User can be chosen.
 
 
 # 7. One-Shot Copyright/Email/URL
-A single file can be scanned in real time for Copyright/Emial/URL Analysis. Binaries are not unpacked. The result of this analysis is not stored!
+A single file can be scanned in real time for Copyright/Email/URL Analysis. Binaries are not unpacked. The result of this analysis is not stored!
 
 ![image](https://github.com/fossology/fossology/assets/9692764/3dd7109f-fb6f-438a-8f54-9b0a08256dd6)
 
