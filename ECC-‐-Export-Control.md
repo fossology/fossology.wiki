@@ -1,8 +1,8 @@
 # 1. Introduction
+
 The ECC agent searches for specific expressions in the file, which can be managed **_where??_**
 
-There can be many false positives, depending on the expressions you have set.
-The results will not appear in the License Clearing Reports.
+There can be many false positives, depending on the expressions you have set. The results will not appear in the License Clearing Reports.
 
 # 2. Overview of the page
 
@@ -11,15 +11,14 @@ The results will not appear in the License Clearing Reports.
 1. Package or Folder you are working in. 
 
 2. Selection which information you want to see
-
-* Show all
-* Files without a license
+    * Show all
+    * Files without a license
 
 3. Folder you are working in. A Folder tree can be seen here, when you work with subfolders
 
 4.1 You can select how many entries you want to see.
 
-4.2 The number of occurences of a specific expression
+4.2 The number of occurrences of a specific expression
 
 5. Export restriction: shows the expressions which were found in the files
 
@@ -43,7 +42,7 @@ All findings are activated by standard. To deactivate them you have several opti
 
 ![image](https://github.com/fossology/fossology/assets/9692764/867ce720-9963-4d56-8016-9271e6c7bcab)
 
-click on the **X** on the right side of the finding. Immediately the entry will change to **deactivated** with the possiblity to undo the decision. By clicking on **undo** the decision will be activated again.
+click on the **X** on the right side of the finding. Immediately the entry will change to **deactivated** with the possibility to undo the decision. By clicking on **undo** the decision will be activated again.
 With a refresh of the page, the entries will be moved to the **Deactivated Eport Restriction Statements**.
 
 ### Deactivating several findings at once
@@ -60,12 +59,14 @@ Refresh the page to update the list.
 ### Advanced Search
 Please look in the Copyright documentation to understand this functionality. Within ECC it is mostly not used.
 
-# 4. Analysing the Finding
+# 4. Analyzing the Finding
 
-To analyse the finding in the specific file, please click on the number of the occurance of the finding.
+To analyze the finding in the specific file, please click on the number of the occurrence of the finding.
+
 ![image](https://github.com/fossology/fossology/assets/9692764/4c57fada-ddf1-48a4-8792-a7b090976212)
 
 A structure will open with all the trees of all files: 
+
 ![image](https://github.com/fossology/fossology/assets/9692764/4eacc4c3-c0e2-4c61-bbe2-7964e910cad8)
 
 Click on the file name.
@@ -78,30 +79,26 @@ Click on the file name.
 
 3.1 Submit button: when the decision is done, click on this button
 3.2 Go through all files: the next file will be shown
-3.3 Go through all files with ECC export restricion (to be recommended, when you want to see all details of export restrictions)
+3.3 Go through all files with ECC export restriction (to be recommended, when you want to see all details of export restrictions)
 
 4. Issue Type: the possible reactions of to the finding
-
-* to be discussed: will be marked as to be discussed _**(which colour?)**_
-* Irrelevant: is a false positive and not relevant in regard of ECC
-* Identified: is identified as a ECC finding
-* Do not use: is a critical finding and the file should not be used. This will be marked in _**colour ???**_
-* Not functional: is not a functional file _**(e.g. test folder, example folder)**_
+    * to be discussed: will be marked as to be discussed _**(which color?)**_
+    * Irrelevant: is a false positive and not relevant in regard of ECC
+    * Identified: is identified as a ECC finding
+    * Do not use: is a critical finding and the file should not be used. This will be marked in _**color ???**_
+    * Not functional: is not a functional file _**(e.g. test folder, example folder)**_
 
 5. More information about the finding
+    * Description: The page is the same like for details on copyright statements and so on. So please add the kind of finding, here ECC
+    * Text finding: add the complete expression of the finding here. Sometimes the finding by the agent is too short, sometimes to long.
+    * Comment: add your comment
 
-* Description: The page is the same like for details on copyright statements and so on. So please add the kind of finding, here ECC
-* Text finding: add the complete expression of the finding here. Sometimes the finding by the agent is too short, sometimes to long.
-* Comment: add your comment
-
-6. The Legend, which is colour coded
-
-* black: text of the file
-* Finding of the export restriction in the text
+6. The Legend, which is color coded
+    * black: text of the file
+    * Finding of the export restriction in the text
 
 ### Deciding on the finding
 
 Search for the purple marked text and decide on the finding.
 
 ![image](https://github.com/fossology/fossology/assets/9692764/4273a438-d72e-4900-a2b9-4642878a0a13)
-
