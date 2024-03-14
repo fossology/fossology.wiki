@@ -2,11 +2,9 @@
 
 ![instructions](https://github.com/fossology/fossology/assets/9692764/2cca6301-1530-4331-9bbd-7454806be9f8)
 
-
 # 1. Uploading a file
 
 ![Uploadfromfile](https://github.com/fossology/fossology/assets/9692764/e5fad593-335d-4431-a9ae-ceccc9716cd3)
-
 
 ## 1.0 Rights
 Every upload stored in a specific group and the rights are managed per group.
@@ -53,29 +51,29 @@ The visibility of your upload can be chosen. Either it is just the actual group 
 ![image](https://github.com/fossology/fossology/assets/9692764/745003a0-bb1a-4fef-826c-127fab89448d)
 
 * Bucket Analysis
-Buckets are methods to classify or group license data.
+> Buckets are methods to classify or group license data.
 * Copyright/Email/URL/Author Analysis
-Scanning for all text fragments which can be relevant to copyright laws.
+> Scanning for all text fragments which can be relevant to copyright laws.
 * ECC Analysis
-Scanning for text fragments potentially relevant for export control
+> Scanning for text fragments potentially relevant for export control
 * IPRA Analysis
-Scanning for test fragments potentially relevant for patent issues
+> Scanning for test fragments potentially relevant for patent issues
 * Keyword Analysis
-Scanning for keywords, which are entered in addition
+> Scanning for keywords, which are entered in addition
 * Mime-type Analysis
-Determines the mimetype of every file, which can be used to ignore specific file types.
+> Determines the mimetype of every file, which can be used to ignore specific file types.
 * Monk License Analysis
-Scanning for licenses by text comparison
+> Scanning for licenses by text comparison
 * Nomos License Analysis
-Scanning for Licenses using regular expressions
+> Scanning for Licenses using regular expressions
 * Ojo License Analysis
-Scanning for licenses using SPDX-License-Identifier
+> Scanning for licenses using SPDX-License-Identifier
 * Package Analysis
-Parsing package headers for files ex. if files are rpm package listed, display their package information
+> Parsing package headers for files ex. if files are rpm package listed, display their package information
 * REUSE.Software Analysis
-ReSo agent marks licensed files with a license found in the .license files (outside of the licensed files).
+> ReSo agent marks licensed files with a license found in the .license files (outside of the licensed files).
 * Software Heritage Analysis 
-Get file information from Software Heritage A significant amount of source code has already been ingested in the Software Heritage archive.
+> Get file information from Software Heritage A significant amount of source code has already been ingested in the Software Heritage archive.
 
 ## 1.8 Automated Concluded License Decider
 To support automation the auto deciders can be chosen, but only for the files they apply for. Be aware that the decisions can be wrong according to very specific license conditions in the files.
@@ -171,7 +169,6 @@ Any User can be chosen.
 
 # 6. Import Report
 ![image](https://github.com/fossology/fossology/assets/9692764/15deb25a-6f49-4c17-a17c-a47b95d20425)
-
 
 # 7. One-Shot Copyright/Email/URL
 A single file can be scanned in real time for Copyright/Email/URL Analysis. Binaries are not unpacked. The result of this analysis is not stored!
