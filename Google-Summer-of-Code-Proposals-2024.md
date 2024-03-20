@@ -46,6 +46,7 @@ In 2021, the GSoC program awarded the fossology project with 7 slots. It was a l
 From this page you can also get an idea about the work being carried out: check the weekly reporting, [for example for the UI project](../2021/ui).
 
 You can check out our GSoC 2022 projects with 8 slots. The dedicated page can be found [here](../2022/index.md).
+
 You can check out our GSoC 2023 projects with 5 slots. The dedicated page can be found [here](https://fossology.github.io/gsoc/docs/2023)
 
 ## Mentors
