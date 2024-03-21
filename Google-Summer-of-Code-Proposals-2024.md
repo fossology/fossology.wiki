@@ -1,14 +1,14 @@
-Welcome to the main page for all GSoC 2023 related information.
+Welcome to the main page for all GSoC-2024 related information.
 
 ## Intro
 
-We from the fossology project would like to apply for GSoC. Please see two main
+We from the fossology project would like to apply for GSoC-2024. Please see two main
 resources for finding out more FOSSology in general:
 
 - https://www.fossology.org
 - https://fossology.github.io/gsoc/
 
-Meetings: Checkout the [Meetings table](https://github.com/fossology/fossology/wiki/Google-Summer-of-Code-Proposals-2023#gsoc-2023-meetings-table)
+Meetings: Checkout the [Meetings table](https://github.com/fossology/fossology/wiki/Google-Summer-of-Code-Proposals-2024#gsoc-2024-meetings-table)
 
 ## Interested in Application? - Getting Grip
 
@@ -71,7 +71,7 @@ Please reach out to us to add more proposals for GSoC-2024.
 
 Currently, discussion happening on https://github.com/fossology/fossology/discussions/2663
 
-## Topic Proposals from 2023
+## Topic Proposals from 2024
 
 1. [Improving FOSSology CI scanner image](#Improving-FOSSology-CI-scanner-image)
 2. [SPDX license expression support](SPDX-license-expression-support)
@@ -254,7 +254,7 @@ Refs:
 | Preferred contributor | Student/Professional |
 | Skills needed | PHP, Twig |
 
-# GSOC 2023 Meetings Table
+# GSOC 2024 Meetings Table
 
 To coordinate work, we have had regular meetings for the different topics open for the community.
 
