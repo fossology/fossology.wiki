@@ -74,6 +74,12 @@ Currently, discussion happening on https://github.com/fossology/fossology/discus
 ## Topic Proposals from 2023
 
 1. [Improving FOSSology CI scanner image](#Improving-FOSSology-CI-scanner-image)
+2. [SPDX license expression support](SPDX-license-expression-support)
+3. [Overhauling scheduler design](Overhauling-scheduler-design)
+4. [Debian packaging for Debian repository](Debian-packaging-for-Debian-repository)
+5. [REST API improvements](REST-API-improvements)
+6. [New Artificial Intelligence based copyright and license scanner agent](New-Artificial-Intelligence-based-copyright-and-license-scanner-agent)
+7. [Support SPDX 3.0 reports](Support-SPDX-3.0-reports)
 
 
 ### Improving FOSSology CI scanner image
@@ -99,7 +105,154 @@ Additionally, the JSON output of nomos needs to be enhanced providing highlight 
 | Preferred contributor | Student/Professional |
 | Skills needed | Docker, Python |
 
+### SPDX license expression support
+**Goal**: Support SPDX license expression detection and reporting
+1. Support SPDX license expressions in FOSSology such as `MIT AND (GPL-2.0-only OR BSD-2-Clause)`.
+2. Differentiate SPDX licenses with exceptions. FOSSology currently stores license exceptions as licenses.
+3. Scanning SPDX Expressions with ojo as step 1.
+4. UI components to create and see license expressions in file clearing page.
+5. Updating reports to export the expressions correctly.
 
+| Category | Rating |
+| :-- | :-- |
+| Low Hanging Fruit | - |
+| Risk/Exploratory | ** |
+| Fun/Periphial | *** |
+| Core Development | *** |
+| Project Infrastructure | *** |
+| Project size | Large |
+| Preferred contributor | - |
+| Skills needed | PHP, C/C++ |
+
+###  Overhauling scheduler design
+
+**Goal**: Improving FOSSology scheduler or replacing with OTS solution
+The existing scheduler design is causing new issues which need to be addressed. Moreover, existing scheduler design is not touched in years.
+
+**Concerning points**
+1. The scheduler is written in C which makes it next to impossible to find cause of a failure.
+2. The C language does not support exception handling out of the box. It makes code less readable and prone to errors.
+3. The linear queue design causes issue when there should be only one instance of an agent running for an upload, but overall the agent is not mutually exclusive.
+    > For example, if the monkbulk has a limit set to 1, it should be implied for only single upload. But with linear queue, this monkbulk job will block all other agents from executing even when they are not effected by the results of monkbulk.
+    > This essentially makes the agent mutually exclusive even though, there is a special flag EXCLUSIVE for the very same purpose: https://github.com/fossology/fossology/wiki/Job-Scheduler#agentconfs
+  - One idea on redesigning the queue, it can be broken into buckets per upload each maintaining its own priority queue. There can be another queue for global operations like maintenance, delagent, etc.
+  - Doing so, each bucket can be traversed in round-robin and pick first pending job and check against host limit. This will eliminate the scenario mentioned in point 3. Also, exclusive agents can be sent to global queue.
+    ```
+      upload specific queue
+    |-<upload_2> -> nomos, copyright, ojo, keyword
+    |-<upload_3> -> monkbulk, decider, monkbulk, decider
+    |-<upload_4> -> reuser, decider
+    
+    global queue
+    -> delagent,
+    ```
+4. Since the FOSSology is released, there can be number of new scheduling libraries being released which needs to be explored. They can be a nice addition to the project.
+
+| Category | Rating |
+| :-- | :-- |
+| Low Hanging Fruit | - |
+| Risk/Exploratory | ** |
+| Fun/Periphial | *** |
+| Core Development | *** |
+| Project Infrastructure | * |
+| Project size | Large |
+| Preferred contributor | Professional |
+| Skills needed | C/C++, Go, any fast language |
+
+### Debian packaging for Debian repository
+
+**Goal**: Improve Debian packaging and make it acceptable for APT
+
+The existing effort to put FOSSology under Debian packaging list needs to be taken forward. A repository under Debian Salsa was setup initially but not maintained any more: https://salsa.debian.org/fossology-team/fossology
+It is configured to use [gbp](https://honk.sigxcpu.org/piki/projects/git-buildpackage/).
+
+**Blockers**
+
+1. The Debian building mechanism does not allow installation from sources other than apt. The Composer packages need to be packed as Debian packages and shipped with FOSSology.
+2. Packaging and shipping other tools needs to satisfy their licensing terms.
+3. The versions of packages in APT and actual versions used are different.
+4. APT also provides JS libraries like JQuery and DataTables but RHL does not.
+
+**See also**
+* https://github.com/fossology/fossology/pull/2075
+* https://wiki.debian.org/PackagingWithGit
+* https://wiki.debian.org/SimplePackagingTutorial
+* https://wiki.debian.org/Diagrams
+* https://wiki.debian.org/PHP
+* https://peertube.debian.social/videos/watch/0fb2dbc4-f43d-477e-8b14-20c426f970de
+
+| Category | Rating |
+| :-- | :-- |
+| Low Hanging Fruit | * |
+| Risk/Exploratory | ** |
+| Fun/Periphial | *** |
+| Core Development | * |
+| Project Infrastructure | *** |
+| Project size | Small |
+| Preferred contributor | Student/Professional |
+| Skills needed | Debian, APT, CMake |
+
+### REST API improvements
+
+**Goal**: Completing REST API implementation and migrate to v2
+- Writing test cases for all the existing and new functionalities.
+- Improve REST API and expose more endpoints
+  - Update REST API to v2
+  - https://github.com/fossology/fossology/pull/2617
+  - https://github.com/fossology/fossology/pull/2633
+  - https://github.com/fossology/fossology/pull/2634
+  - https://github.com/orgs/fossology/projects/2/views/2
+
+| Category | Rating |
+| :-- | :-- |
+| Low Hanging Fruit | ** |
+| Risk/Exploratory | * |
+| Fun/Periphial | ** |
+| Core Development | *** |
+| Project Infrastructure | ** |
+| Project size | Large |
+| Preferred contributor | Student/Professional |
+| Skills needed | PHP, Slim framework |
+
+### New Artificial Intelligence based copyright and license scanner agent
+**Goal**: Integrate new AI capabilities to improve the scanners
+
+A quick ChatGPT 3.5  test  shows it's pretty good at spotting the correct licenses and expressing them as SPDX expressions.
+
+One idea would be integrate a similar technology into an Fossology agent - however not by relying on external proprietary services but by building a dedicated LLM model based on existing open source solutions.
+
+| Category | Rating |
+| :-- | :-- |
+| Low Hanging Fruit | - |
+| Risk/Exploratory | *** |
+| Fun/Peripheral | *** |
+| Core Development | * |
+| Project Infrastructure | * |
+| Project size | Large |
+| Preferred contributor | Student/Professional |
+
+### Support SPDX 3.0 reports
+**Goal**: Support reading and generating SPDX 3.0 reports
+- Support generation of SPDX 3.0 reports in different formats.
+- Start with Core, Software and Licensing profiles. Increase if needed.
+- Support generation of SPDX reports in JSON format.
+- Support ingestion of SPDX 3.0 reports
+
+Refs:
+- https://github.com/spdx/spdx-3-model/
+- https://github.com/fossology/fossology/tree/master/src/spdx2
+- https://github.com/fossology/fossology/tree/master/src/reportImport
+
+| Category | Rating |
+| :-- | :-- |
+| Low Hanging Fruit | ** |
+| Risk/Exploratory | ** |
+| Fun/Periphial | * |
+| Core Development | ** |
+| Project Infrastructure | * |
+| Project size | Large |
+| Preferred contributor | Student/Professional |
+| Skills needed | PHP, Twig |
 
 # GSOC 2023 Meetings Table
 
