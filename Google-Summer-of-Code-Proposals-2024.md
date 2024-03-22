@@ -80,6 +80,7 @@ Currently, discussion happening on https://github.com/fossology/fossology/discus
 5. [REST API improvements](REST-API-improvements)
 6. [New Artificial Intelligence based copyright and license scanner agent](New-Artificial-Intelligence-based-copyright-and-license-scanner-agent)
 7. [Support SPDX 3.0 reports](Support-SPDX-3.0-reports)
+8. [Support text phrases and bulk phrases scanning for MONK agent](Support-text-phrases-and-bulk-phrases-scanning-for-MONK-agent)
 
 
 ### Improving FOSSology CI scanner image
@@ -253,6 +254,26 @@ Refs:
 | Project size | Large |
 | Preferred contributor | Student/Professional |
 | Skills needed | PHP, Twig |
+
+
+### Support text phrases and bulk phrases scanning for MONK agent
+
+**Goal**: Adding text phrases from UI to database and provide ability to scan them using MONK.
+
+FLOW : Create a UI Where user can add multiple text phrases associated with license. Also user should have a option to choose bulk license text based on users or whole.
+<br />Should enable MONK or new Monk like agent to scan from phrases table. also enabling options to add license text acknowledgement and comments from UI. 
+<br />Test cases needs to be provided as well.
+
+
+| Category | Rating |
+| :-- | :-- |
+| Low Hanging Fruit | ** |
+| Risk/Exploratory | * |
+| Fun/Peripheral | ** |
+| Core Development | * |
+| Project Infrastructure | ** |
+| Project size | Large |
+| Preferred contributor | Student/professional |
 
 # GSOC 2024 Meetings Table
 
