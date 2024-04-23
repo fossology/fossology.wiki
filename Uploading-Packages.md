@@ -133,7 +133,7 @@ Use this functionality to upload from a URL. Beside choosing the upload path, al
 
 Optionally you can set:
 * Enter a comma-separated list of file name suffixes or patterns to accept.
-**Example **
+**Example**
 * Enter a comma-separated list of file name suffixes or patterns to reject.
  **Example**
 * Enter maximum recursion depth 
