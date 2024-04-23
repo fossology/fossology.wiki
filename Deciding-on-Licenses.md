@@ -6,7 +6,7 @@ These license findings must be checked, perhaps adapted and approved.
 
 Please check, which files are still open (red) and click on the file name.
 
-## 1.1 Overview
+## 2 Overview of the 'Change Concluded License' Page
 
 ![conclude-license](https://github.com/fossology/fossology/assets/9692764/c09c14ea-c1c9-4f3e-968e-8aa555253db1)
 
@@ -36,6 +36,5 @@ Please check, which files are still open (red) and click on the file name.
 8. User Decision: can be concluded indivdually
 9. Bulk Recognition: a specific text phrase can be conclude for many licenses (in the tree, the component or for all components)
 10. Clearing History: Shows the whole clearing history for the file
-
 
 
