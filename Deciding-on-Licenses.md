@@ -3,6 +3,7 @@ This is the core of license compliance. The different agents scan the source cod
 These license findings must be checked, perhaps adapted and approved.
 
 ## 1 Review a license in a file
+
 ![image](https://github.com/fossology/fossology/assets/9692764/505adef8-30cd-4ff9-8d89-f6ac54265a1d)
 
 Please check, which files are still open (red) and click on the file name.
@@ -44,32 +45,40 @@ Please check, which files are still open (red) and click on the file name.
 
 #### 3.2. Main License
 1. It is always good to find out the main license, for example in a Readme file or in publicly available information.
+
 **Example: ** ZLIB
 A Readme file is available:
 ![image](https://github.com/fossology/fossology/assets/9692764/b9560137-e4fc-4abf-ab87-95586c24d56e)
 
 2. Check the reference text
+
 If you click on the link behind the different agent findings, they reference text is highlighted in the sourcecode itself.
 
 The monk result is only 98 % because there is an additional character in the source code:
+
 ![image](https://github.com/fossology/fossology/assets/9692764/90856648-8b9b-44d5-b911-ffb647e529fe)
 
 3. Conclude a single license
+
 Based on the result it is clear, that the main license is the zlib license.
 Click on the star next to the license, mark 'identified license' and submit or click on the '>' next to the submit button, to continue with the next file.
 
 ![image](https://github.com/fossology/fossology/assets/9692764/f8ca046c-45d4-43df-9614-82b71714d57e)
 
 #### 4. Change found license
+
 ![image](https://github.com/fossology/fossology/assets/9692764/fb0984b4-97e0-4ff9-92b1-59d870d6ff92)
 
 In this file a reference text is mentioned in zlib.h. Please check this file. In this case also the zlib license is mentioned.
 
 4.1. The zlib reference must be deleted with the red 'X':
+
 ![image](https://github.com/fossology/fossology/assets/9692764/e318f02f-67bf-461d-a661-a6a6b59781de)
+
 After deselecting the license, the symbol changes to a green '+' in case you want to add the license again.
 
 4.2. Add the correct license (here zlib license)
+
 ![image](https://github.com/fossology/fossology/assets/9692764/bf3903b1-2e05-48b6-8493-4d7445b7a9ce)
 
 Click on 'User Decision' and search for the correct license. Press the green '+' to add the license and close the window.
@@ -79,26 +88,32 @@ Click on 'User Decision' and search for the correct license. Press the green '+'
 Now 2 licenses are visible, one selected (as a user decision) the other deselected.
 
 #### 5. Bulk Scan
+
 If you want to add or/and delete a license for more files at once the Bulk Scan can be used
 
 Mark the relevant text, this can be also a part of the reference text, found by the agent. 
+
 **Attention:** It is very important to reference to a text part which is really clearly referring to a specific license information and which also available in other files.
+
 ![image](https://github.com/fossology/fossology/assets/9692764/f6a2f746-53aa-483b-9bc1-bedccc9a42eb)
 
 ![image](https://github.com/fossology/fossology/assets/9692764/85d417a2-f1ae-4b20-9b7a-74ecd7f124cf)
 
 Click on 'Bulk Recognition'
 
-Copy the
- text part in the text field.
+Copy the text part in the text field.
+
 If there are characters of comment symbols check 'Clean' button.
+
 ![image](https://github.com/fossology/fossology/assets/9692764/5ba9a952-664c-4737-bce5-9882301513b1)
 
 
 zlib-possibility must be deselected with the red '-'.
+
 ![image](https://github.com/fossology/fossology/assets/9692764/606a74c7-cd88-487f-aa3f-118f1e8f1884)
 
 zlib license must be added. 
+
 * Click on the License field
 * Search for the license
 * Add it with the green '+'.
@@ -106,9 +121,11 @@ zlib license must be added.
 ![image](https://github.com/fossology/fossology/assets/9692764/e63431fa-2f47-49d7-bc38-e132a7e27288)
 
 Result:
+
 ![image](https://github.com/fossology/fossology/assets/9692764/8f5edbbb-f434-4b6d-9fe9-e33bec6c0ae0)
 
 More Options:
+
 ![image](https://github.com/fossology/fossology/assets/9692764/5a75091d-6f9e-40c3-8378-707f9b49d75b)
 
 * Scope of the bulk: 
@@ -120,17 +137,21 @@ More Options:
 * Custom delimiters (???? to be explained)
 
 Click on 'Schedule Bulk Scan' and the bulk job will be started.
+
 ![image](https://github.com/fossology/fossology/assets/9692764/5bfebd07-625a-45bb-9b32-677f809e11ed)
 
 The job number is shown on the bottom, so that you can follow the status.
+
 ![image](https://github.com/fossology/fossology/assets/9692764/0fb53203-e68b-4ad0-8cc6-7d0ff0813d96)
 
 When the job is done, the result will be shown on the screen (after refreshing).
+
 The correct licenses are chosen and the bulk history is visible:
 
 ![image](https://github.com/fossology/fossology/assets/9692764/a0f92a17-9a59-4667-976f-55c0f2e60557)
 
 You can check also in the License Browser Overview the overall result in your component:
+
 ![image](https://github.com/fossology/fossology/assets/9692764/14232a74-147f-4c08-b838-2ec72bf79c9e)
 
 #### Individual License Texts
@@ -138,10 +159,11 @@ You can check also in the License Browser Overview the overall result in your co
 OSS License texts or permission notices are usually standardized, but there are also individual license texts, which are not predefined in your system.
 
 **Example:** 
-Here is a specific permission notice, which is not captured in the system. 
-The MIT-CMU-style license is not relevant and must be deleted.
-The Permission Notice can be used. 
-Both licenses have no license text.
+
+* Here is a specific permission notice, which is not captured in the system. 
+* The MIT-CMU-style license is not relevant and must be deleted.
+* The Permission Notice can be used. 
+* Both licenses have no license text.
 
 Copy the whole text of the permission notice.
 
@@ -156,10 +178,12 @@ Anyhow the license text must be added here, so click on the 'Click to add' Butto
 ![image](https://github.com/fossology/fossology/assets/9692764/a608982e-eeec-4253-b0e5-a642466e61b8)
 
 The License Text is appearing in the overview:
+
 ![image](https://github.com/fossology/fossology/assets/9692764/26ff3076-92da-4c7e-a761-3b72e8177ed3)
 
 In the same way individual acknowledgements and comments can be added.
-For acknowledgements please refer to (????)
+
+For acknowledgements please refer to _(to be linked)_
 
 
 
