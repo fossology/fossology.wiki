@@ -41,9 +41,9 @@ Please check, which files are still open (red) and click on the file name.
 
 ## 3. Process to conclude a License
 
-#### 3.1. Open a file in your component on the 'Change Concluded License' Page (see above)
+### 3.1. Open a file in your component on the 'Change Concluded License' Page (see above)
 
-#### 3.2. Main License
+### 3.2. Main License
 1. It is always good to find out the main license, for example in a Readme file or in publicly available information.
 
 **Example: ** ZLIB
@@ -58,26 +58,26 @@ The monk result is only 98 % because there is an additional character in the sou
 
 ![image](https://github.com/fossology/fossology/assets/9692764/90856648-8b9b-44d5-b911-ffb647e529fe)
 
-3. Conclude a single license
+### 3.3. Conclude a single license
 
 Based on the result it is clear, that the main license is the zlib license.
 Click on the star next to the license, mark 'identified license' and submit or click on the '>' next to the submit button, to continue with the next file.
 
 ![image](https://github.com/fossology/fossology/assets/9692764/f8ca046c-45d4-43df-9614-82b71714d57e)
 
-#### 4. Change found license
+## 4. Change found license
 
 ![image](https://github.com/fossology/fossology/assets/9692764/fb0984b4-97e0-4ff9-92b1-59d870d6ff92)
 
 In this file a reference text is mentioned in zlib.h. Please check this file. In this case also the zlib license is mentioned.
 
-4.1. The zlib reference must be deleted with the red 'X':
+### 4.1. The zlib reference must be deleted with the red 'X':
 
 ![image](https://github.com/fossology/fossology/assets/9692764/e318f02f-67bf-461d-a661-a6a6b59781de)
 
 After deselecting the license, the symbol changes to a green '+' in case you want to add the license again.
 
-4.2. Add the correct license (here zlib license)
+### 4.2. Add the correct license (here zlib license)
 
 ![image](https://github.com/fossology/fossology/assets/9692764/bf3903b1-2e05-48b6-8493-4d7445b7a9ce)
 
@@ -87,7 +87,7 @@ Click on 'User Decision' and search for the correct license. Press the green '+'
 
 Now 2 licenses are visible, one selected (as a user decision) the other deselected.
 
-#### 5. Bulk Scan
+## 5. Bulk Scan
 
 If you want to add or/and delete a license for more files at once the Bulk Scan can be used
 
@@ -154,7 +154,7 @@ You can check also in the License Browser Overview the overall result in your co
 
 ![image](https://github.com/fossology/fossology/assets/9692764/14232a74-147f-4c08-b838-2ec72bf79c9e)
 
-#### Individual License Texts
+## 6. Individual License Texts
 
 OSS License texts or permission notices are usually standardized, but there are also individual license texts, which are not predefined in your system.
 
