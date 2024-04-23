@@ -1,6 +1,6 @@
 # 1. Introduction
 
-The ECC agent searches for specific expressions in the file, which can be managed in the [Agent settings](fossology/src/copyright/agent/ecc.conf at master · fossology/fossology (github.com))
+The ECC agent searches for specific expressions in the file, which can be managed in the [Agent Settings](fossology/src/copyright/agent/ecc.conf at master · fossology/fossology (github.com))
 
 There can be many false positives, depending on the expressions you have set. The results will not appear in the License Clearing Reports.
 
