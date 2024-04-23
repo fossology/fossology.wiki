@@ -132,6 +132,36 @@ The correct licenses are chosen and the bulk history is visible:
 You can check also in the License Browser Overview the overall result in your component:
 ![image](https://github.com/fossology/fossology/assets/9692764/14232a74-147f-4c08-b838-2ec72bf79c9e)
 
+#### Individual License Texts
+
+OSS License texts or permission notices are usually standardized, but there are also individual license texts, which are not predefined in your system.
+
+**Example:** 
+Here is a specific permission notice, which is not captured in the system. 
+The MIT-CMU-style license is not relevant and must be deleted.
+The Permission Notice can be used. 
+Both licenses have no license text.
+
+Copy the whole text of the permission notice.
+
+Anyhow the license text must be added here, so click on the 'Click to add' Button.
+
+![image](https://github.com/fossology/fossology/assets/9692764/52695850-bf27-42eb-8889-d1ad4d37cdef)
+
+* Add the text in the field. If the field is to small, open it on the right bottom corner.
+* Use the 'Clean Text' Button to delete comment characters.
+* Press 'OK'
+
+![image](https://github.com/fossology/fossology/assets/9692764/a608982e-eeec-4253-b0e5-a642466e61b8)
+
+The License Text is appearing in the overview:
+![image](https://github.com/fossology/fossology/assets/9692764/26ff3076-92da-4c7e-a761-3b72e8177ed3)
+
+
+
+
+
+
 
 
  
