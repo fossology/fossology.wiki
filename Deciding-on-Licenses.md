@@ -157,7 +157,8 @@ Anyhow the license text must be added here, so click on the 'Click to add' Butto
 The License Text is appearing in the overview:
 ![image](https://github.com/fossology/fossology/assets/9692764/26ff3076-92da-4c7e-a761-3b72e8177ed3)
 
-
+In the same way individual acknowledgements and comments can be added.
+For acknowledgements please refer to (????)
 
 
 
