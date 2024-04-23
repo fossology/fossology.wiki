@@ -1,4 +1,5 @@
 This is the core of license compliance. The different agents scan the source code based on stored text phrases. To understand more details check the explanation of the different agents. _to be linked_
+
 These license findings must be checked, perhaps adapted and approved.
 
 ## 1 Review a license in a file
