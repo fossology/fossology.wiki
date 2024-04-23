@@ -1,12 +1,12 @@
 This is the core of license compliance. The different agents scan the source code based on stored text phrases. To understand more details check the explanation of the different agents. _to be linked_
 These license findings must be checked, perhaps adapted and approved.
 
-#1 Review a license in a file
+# 1 Review a license in a file
 ![image](https://github.com/fossology/fossology/assets/9692764/505adef8-30cd-4ff9-8d89-f6ac54265a1d)
 
 Please check, which files are still open (red) and click on the file name.
 
-##1.1 Overview
+## 1.1 Overview
 
 ![conclude-license](https://github.com/fossology/fossology/assets/9692764/c09c14ea-c1c9-4f3e-968e-8aa555253db1)
 
@@ -33,5 +33,9 @@ Please check, which files are still open (red) and click on the file name.
 * License Text: shows the text of the license, if there is a text available in the scanner
 * Acknowledgement: shows available acknowledgements per license or acknowledgements can be added.
 * Comments: Comments can be added to document the conlcusions
-8. 
+8. User Decision: can be concluded indivdually
+9. Bulk Recognition: a specific text phrase can be conclude for many licenses (in the tree, the component or for all components)
+10. Clearing History: Shows the whole clearing history for the file
+
+
 
