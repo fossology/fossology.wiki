@@ -53,7 +53,7 @@ Click on the Copyright statement and delete the text, which does not belong to t
 
 ![image](https://github.com/fossology/fossology/assets/9692764/0c3bb13f-f9ce-438a-968d-a4aa38ebc6b1)
 
-* Cleanup of several Copyright Texts at once - Advanced Search
+# 3. Advanced Search and Replace
 
 **Example**
 In this package many Copyright of Mark Adler are found, but some of them need to be cleaned up.
