@@ -19,8 +19,7 @@ Organize: Describes how to organize folders, licenses and obligations.
 # 6. [Admin](https://github.com/fossology/fossology/wiki/Admin)
 
 
-# 7. Rest-API
-
+# 7. [Rest-API](https://github.com/fossology/fossology/wiki/FOSSology-REST-API)
 
 
 
