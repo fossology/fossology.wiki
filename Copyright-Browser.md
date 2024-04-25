@@ -53,6 +53,14 @@ Click on the Copyright statement and delete the text, which does not belong to t
 
 ![image](https://github.com/fossology/fossology/assets/9692764/0c3bb13f-f9ce-438a-968d-a4aa38ebc6b1)
 
+### 2.4 History
+
+All deselected Copyrights can be found on the bottom of the page.
+In case you want to activate them again, please check the lines you want to activate and check 'Undo selected rows'.
+
+![image](https://github.com/fossology/fossology/assets/9692764/9a0d5cf6-1cc7-4d64-903b-f07f90582d65)
+
+
 # 3. Advanced Search and Replace
 
 **Example**
