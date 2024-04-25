@@ -22,4 +22,5 @@ Browse Page: Folder Structure, Packages in the folders, Search and links to furt
 # 5. IPR
 
 # 6. [Configuration](https://github.com/fossology/fossology/wiki/Conf-Page)
-Report Generation
+
+# 7. [Report Generation](https://github.com/fossology/fossology/wiki/Report-Generation)
