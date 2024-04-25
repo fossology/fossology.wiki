@@ -16,9 +16,8 @@ Browse Page: Folder Structure, Packages in the folders, Search and links to furt
 * Bulk Scan
 
 # 3. Copyrights
-* Copyright Browser
-* Correcting of Copyrights
-* Advanced
+* Overview of the Browser
+* Deciding on Copyright Findings
 
 # 4. [ECC - Export Control](https://github.com/fossology/fossology/wiki/ECC-%E2%80%90-Export-Control)
 
