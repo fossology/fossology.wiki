@@ -4,7 +4,10 @@ Browse Page: Folder Structure, Packages in the folders, Search and links to furt
 
 
 # 2. License Clearing
+
 ## 2.1 [License View](https://github.com/fossology/fossology/wiki/License-Clearing)
+
+## 2.2 [Deciding on a License](https://github.com/fossology/fossology/wiki/Deciding-on-Licenses)
 
 # 3. Copyright Finding
 
