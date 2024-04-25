@@ -9,7 +9,7 @@ Browse Page: Folder Structure, Packages in the folders, Search and links to furt
 
 ## 2.2 [Deciding on a License](https://github.com/fossology/fossology/wiki/Deciding-on-Licenses)
 
-* Review a license in a fil
+* Review a license in a file
 * Overview of the 'Change Concluded License' Page
 * Process to conclude a license
 * Change found license
