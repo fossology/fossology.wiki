@@ -3,11 +3,17 @@
 Browse Page: Folder Structure, Packages in the folders, Search and links to further functionalities
 
 
-# 2. License Clearing
+# 2. [License Clearing](https://github.com/fossology/fossology/wiki/License-Clearing)
 
 ## 2.1 [License View](https://github.com/fossology/fossology/wiki/License-Clearing)
 
 ## 2.2 [Deciding on a License](https://github.com/fossology/fossology/wiki/Deciding-on-Licenses)
+
+* Review a license in a fil
+* Overview of the 'Change Concluded License' Page
+* Process to conclude a license
+* Change found license
+* Bulk Scan
 
 # 3. Copyright Finding
 
