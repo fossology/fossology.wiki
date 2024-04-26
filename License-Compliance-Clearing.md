@@ -26,7 +26,9 @@ Browse Page:
 
 # 4. [ECC - Export Control](https://github.com/fossology/fossology/wiki/ECC-%E2%80%90-Export-Control)
 
-# 5. IPR
+# 5. [Other Agents](https://github.com/fossology/fossology/wiki/Other-Agents)
+* IPRA - Intellectual Property Agent
+* Keyword Agent
 
 # 6. [Configuration](https://github.com/fossology/fossology/wiki/Conf-Page)
 
