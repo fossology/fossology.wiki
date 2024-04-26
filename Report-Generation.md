@@ -1,1 +1,68 @@
-xx
+Several reports can be generated to be stored in the project documentation or another tool like the component database SW360.
+
+# 1. Report Configuration
+
+The report configuration with adding addtional information can be done in FOSSology or later in the created document itself.
+
+![conf-select](https://github.com/fossology/fossology/assets/9692764/9767dc60-6054-407c-bd5f-d3cd0be90bf0)
+
+Select 'Conf' Button.
+
+The Report Configuration Page opens with the following Sections
+
+1. Folder Report Settings
+1.1 Attributes
+1.2 Unified Report Handling
+1.3 CLIXML Report Handling
+
+2. Folder SPDX Report Settings
+3. Folder Decision Report Settings
+
+### 1. Folder Report Settings
+
+Additional Information can be added, what will appear in generated reports.
+
+#### 1.1 Attributes
+
+![image](https://github.com/fossology/fossology/assets/9692764/bdce1f27-90f7-4718-8ad8-9bb4f5275139)
+
+
+![image](https://github.com/fossology/fossology/assets/9692764/3a7a358e-624f-4fb4-ac74-559021b41f98)
+
+1. Copyright Text (report footer): Enter your organization, who will be Copyright holder of the License Clearing Report
+2. Reviewed by: Enter the name of the person who has reviewed the results of the license clearing.
+3. Department: enter the department who has done the license clearing.
+4. Report release date
+5. Community: if relevant, enter the respective community
+6. Component: enter the name of the component
+7. Version: version of the component
+8. Release date: release date of the component
+9. Mainline / SW360 Portal link: enter the link, where you manage the component with the license compliance information
+10. Component ID: recommended is to use the Package URL of the component, which should be unique.
+11. General assessment: Add a general overview of the compliance situation in the component. The person who has worked on the details understands them best, since it is perhaps difficult for others to get the whole overview of the compliance situation.
+12. Source / binary integration notes: Check the relevant box, if the source code could be used like it is, or must be adapted according to compliance findings (e.g. a do not use license).
+13. Dependency notes: Please check the relevant box, if dependencies are found in the component or not.
+14. Restrictions for use by copyright owner: some licenses have restrictions for use (e.g nuclear power or military use cases)
+15. Additional Notes: add additional comments if applicable
+16. General Risks: Often they are standardized
+
+Unified Report Handling
+![image](https://github.com/fossology/fossology/assets/9692764/3cab2e1e-9a68-4f9b-a512-1e24dd6addeb)
+
+#### 1.2 Unified Report Heading
+
+You can select different parts of the license compliance to be added to the Unified Report.
+
+![image](https://github.com/fossology/fossology/assets/9692764/c5e6c3a2-bd97-4f91-921e-6e13a28e0371)
+
+![image](https://github.com/fossology/fossology/assets/9692764/a38988a9-e86e-48a2-98ef-15ae87772d58)
+
+#### 1.3 CLIXML Report Heading
+
+You can select different parts of the license compliance to be added to the Unified Report.
+
+![image](https://github.com/fossology/fossology/assets/9692764/49cd9faa-37a9-4418-9afc-382dc88019ca)
+
+![image](https://github.com/fossology/fossology/assets/9692764/ebdcdde8-653d-44c4-8e34-6783e0a7e9e8)
+
+
