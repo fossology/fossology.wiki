@@ -4,7 +4,7 @@ Browse Page:
 * Folder Structure
 * Packages in the folders
 * Search 
-* Links to further functionalities
+* Report generation
 
 
 # 2. [License Clearing](https://github.com/fossology/fossology/wiki/License-Clearing)
