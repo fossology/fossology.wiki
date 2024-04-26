@@ -1,6 +1,10 @@
 # 1. [Browse View](https://github.com/fossology/fossology/wiki/Browse-View)
 
-Browse Page: Folder Structure, Packages in the folders, Search and links to further functionalities
+Browse Page: 
+* Folder Structure
+* Packages in the folders
+* Search 
+* Links to further functionalities
 
 
 # 2. [License Clearing](https://github.com/fossology/fossology/wiki/License-Clearing)
