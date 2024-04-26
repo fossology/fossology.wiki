@@ -65,4 +65,18 @@ You can select different parts of the license compliance to be added to the Unif
 
 ![image](https://github.com/fossology/fossology/assets/9692764/ebdcdde8-653d-44c4-8e34-6783e0a7e9e8)
 
+### 2. Folder SPDX Report Settings
 
+![image](https://github.com/fossology/fossology/assets/9692764/666be5a0-12f3-46c0-9963-7535101cc6c2)
+
+* Show SPDX License Comments _(when does that make sense???)_
+* Ignore files with no info in SPDX: be aware that you can miss some information if you choose this option.
+
+### 3. Decision Settings
+
+This setting is not only relevant for the reports but for the overall reuse of decisions.
+
+![image](https://github.com/fossology/fossology/assets/9692764/2027ba2c-8610-4a21-9c01-fff64b4664c4)
+
+* Mark all decisions for this upload as global: This is a critical setting if the decision of an unexperienced person is valid for all uploads in the future. This could generate poor quality in the decisions of other users.
+* Apply global decisions from previous uploads to current upload: If you can be sure, that the global decisions of pervious uploads have a good quality, this box can be checked.
