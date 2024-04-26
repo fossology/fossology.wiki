@@ -1,8 +1,8 @@
 Several reports can be generated to be stored in the project documentation or another tool like the component database SW360.
 
-# 1. Report Configuration
+The report configuration with adding additional information can be done in FOSSology or later in the created document itself.
 
-The report configuration with adding addtional information can be done in FOSSology or later in the created document itself.
+On this page you can find also the settings for reusing decisions.
 
 ![conf-select](https://github.com/fossology/fossology/assets/9692764/9767dc60-6054-407c-bd5f-d3cd0be90bf0)
 
