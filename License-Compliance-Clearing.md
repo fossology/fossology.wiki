@@ -15,7 +15,7 @@ Browse Page: Folder Structure, Packages in the folders, Search and links to furt
 * Change found license
 * Bulk Scan
 
-# 3. Copyrights
+# 3. [Copyrights](https://github.com/fossology/fossology/wiki/Copyright-Browser)
 * Overview of the Browser
 * Deciding on Copyright Findings
 * Advanced Search and Replace
