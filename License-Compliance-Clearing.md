@@ -19,6 +19,8 @@ Browse Page:
 * Change found license
 * Bulk Scan
 
+## 2.3 License Decision for several file or folders
+
 # 3. [Copyrights](https://github.com/fossology/fossology/wiki/Copyright-Browser)
 * Overview of the Browser
 * Deciding on Copyright Findings
@@ -32,4 +34,4 @@ Browse Page:
 
 # 6. [Configuration](https://github.com/fossology/fossology/wiki/Conf-Page)
 
-# 7. [Report Generation](https://github.com/fossology/fossology/wiki/Report-Generation)
+# 7. Report Generation _(relevant??)_
