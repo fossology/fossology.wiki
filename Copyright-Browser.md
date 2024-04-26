@@ -4,7 +4,7 @@ This agent finds statements within code that could indicate ownership of the cop
 
 In this view you can select and adpapt the **Copyrights** of a package.
 
-![Copyright](https://github.com/fossology/fossology/assets/9692764/27740d05-e533-45e5-8310-09955a45ad0f)
+![Copyright](https://github.com/fossology/fossology/assets/9692764/d56e32db-4a95-4153-bb66-a0aa8b010ff2)
 
 1. Name of the package folder structure you are working in.
 
@@ -60,7 +60,7 @@ Click on the Copyright statement and delete the text, which does not belong to t
 All deselected Copyrights can be found on the bottom of the page.
 In case you want to activate them again, please check the lines you want to activate and check 'Undo selected rows'.
 
-![image](https://github.com/fossology/fossology/assets/9692764/9a0d5cf6-1cc7-4d64-903b-f07f90582d65)
+![copyright-undo](https://github.com/fossology/fossology/assets/9692764/fa033c2f-b2c0-4b36-857e-f7f43396f714)
 
 
 # 3. Advanced Search and Replace
