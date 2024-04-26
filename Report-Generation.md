@@ -26,8 +26,8 @@ Additional Information can be added, what will appear in generated reports.
 
 ![image](https://github.com/fossology/fossology/assets/9692764/bdce1f27-90f7-4718-8ad8-9bb4f5275139)
 
+![image](https://github.com/fossology/fossology/assets/9692764/10d8c983-5d29-49b6-875f-2a9add567b38)
 
-![image](https://github.com/fossology/fossology/assets/9692764/3a7a358e-624f-4fb4-ac74-559021b41f98)
 
 1. Copyright Text (report footer): Enter your organization, who will be Copyright holder of the License Clearing Report
 2. Reviewed by: Enter the name of the person who has reviewed the results of the license clearing.
