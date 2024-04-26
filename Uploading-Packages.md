@@ -187,3 +187,10 @@ A single file can be scanned for licenses in real time. The result is not stored
 ![image](https://github.com/fossology/fossology/assets/9692764/02be6c27-93af-4883-8f01-a0396bf8f156)
 
 
+# 10 Information about uploaded Files
+
+All information about uploaded files can be found in the 'Info' Folder when working on a component.
+
+![Info](https://github.com/fossology/fossology/assets/9692764/4701e1ba-db17-417d-90e8-72b6286ec2f9)
+
+In the section 'Sightings' you can find identical packages on your instance. It is useful to check, if clearings are already conducted.
