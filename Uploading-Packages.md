@@ -1,10 +1,12 @@
 # General Instructions
 
-![instructions](https://github.com/fossology/fossology/assets/9692764/2cca6301-1530-4331-9bbd-7454806be9f8)
+![instructions-upload](https://github.com/fossology/fossology/assets/9692764/802c42fd-c4ef-43a1-bd06-699035a96d5d)
+
 
 # 1. Uploading a file
 
-![Uploadfromfile](https://github.com/fossology/fossology/assets/9692764/e5fad593-335d-4431-a9ae-ceccc9716cd3)
+![upload-file](https://github.com/fossology/fossology/assets/9692764/babf6130-a467-412b-a695-850781e8e1cb)
+
 
 ## 1.0 Rights
 Every upload stored in a specific group and the rights are managed per group.
@@ -25,7 +27,6 @@ Clicking on 'select a file' the file can be searched in your directory.
 You can choose the following kind of files iso, tar, rpm, jar, zip, bz2, msi, cab, etc.
 As soon as you have uploaded the file, the name is shown next to the box.
 
-![image](https://github.com/fossology/fossology/assets/9692764/b81bc447-a519-4e49-a754-269eebb0c52f)
 
 ## 1.3 Descriptions
 Optionally any description can be added to the file.
@@ -90,7 +91,7 @@ To support automation the auto deciders can be chosen, but only for the files th
 This functionality can be used optionally if you have uploaded and cleared an earlier version of the package already.
 All previous decisions on licenses, copyrights etc. can be applied, if the files are the same in the new version of the package.
 
-![reuse](https://github.com/fossology/fossology/assets/9692764/f8754e08-6bd7-4b43-a45e-421642e7db91)
+![image](https://github.com/fossology/fossology/assets/9692764/2a139881-1f77-4718-a63b-3328a17ce7a2)
 
 
 * Check the box 'select an already uploaded package for reuse in a specific folder.
