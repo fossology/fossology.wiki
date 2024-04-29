@@ -19,9 +19,9 @@ This is the core of the tool and many different functionalities are available.
 
 # 5. [Organize](https://github.com/fossology/fossology/wiki/Organize)
 Organize: Describes how to organize 
-* folders
-* licenses 
-* obligations.
+* Folders
+* Licenses 
+* Uploads
 
 
 # 6. [Admin](https://github.com/fossology/fossology/wiki/Admin)
