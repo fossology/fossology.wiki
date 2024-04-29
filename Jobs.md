@@ -25,3 +25,19 @@ Like this you can see, what is running right now and observer the performance of
 I addition the system load can be made visible (_where ??_) in the Head bar. Then the upload of big packages can be scheduled when the the system load is low. In addition information can be given in the head bar (e.g. maintenance work).
 
 # 3. Schedule agents
+
+Even after uploading components additional analysis can be done. The options are the same like when uploading components:
+
+![image](https://github.com/fossology/fossology/assets/9692764/a36e6a17-2102-4e5e-9e5c-e08850dce272)
+
+![image](https://github.com/fossology/fossology/assets/9692764/bddfb220-4e02-4bc5-93fc-e21cb46977a6)
+
+To start the job, please check the 'Analysis' button on the very bottom of the page.
+
+
+
+
+
+
+
+
