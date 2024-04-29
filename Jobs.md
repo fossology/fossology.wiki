@@ -26,9 +26,10 @@ I addition the system load can be made visible (_where ??_) in the Head bar. The
 
 # 3. Schedule agents
 
-Even after uploading components additional analysis can be done. The options are the same like when uploading components:
+Even after uploading components additional analysis can be done. The options are the same like when uploading components. For further details check in the section 'Uploading files'.
 
-![image](https://github.com/fossology/fossology/assets/9692764/a36e6a17-2102-4e5e-9e5c-e08850dce272)
+![image](https://github.com/fossology/fossology/assets/9692764/20ee8ea3-bfe9-4e9d-9336-259615870d1a)
+
 
 ![image](https://github.com/fossology/fossology/assets/9692764/bddfb220-4e02-4bc5-93fc-e21cb46977a6)
 
