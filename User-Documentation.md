@@ -13,8 +13,16 @@ This is the core of the tool and many different functionalities are available.
 
 # 4. [Jobs](https://github.com/fossology/fossology/wiki/Jobs)
 
+* My recent Jobs
+* All recent Jobs
+* Schedule agents
+
 # 5. [Organize](https://github.com/fossology/fossology/wiki/Organize)
-Organize: Describes how to organize folders, licenses and obligations.
+Organize: Describes how to organize 
+* folders
+* licenses 
+* obligations.
+
 
 # 6. [Admin](https://github.com/fossology/fossology/wiki/Admin)
 
