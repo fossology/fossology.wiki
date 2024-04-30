@@ -67,11 +67,14 @@ The monk result is only 98 % because there is an additional character in the sou
 Based on the result it is clear, that the main license is the zlib license.
 Click on the star next to the license, mark 'identified license' and submit or click on the '>' next to the submit button, to continue with the next file.
 
-![image](https://github.com/fossology/fossology/assets/9692764/f8ca046c-45d4-43df-9614-82b71714d57e)
+![edit-file-4](https://github.com/fossology/fossology/assets/9692764/bbfae349-c202-4d86-aea1-1813cebc01a0)
+
+The star next to the license, makes this license the main license for the component.
 
 ## 4. Change found license
 
-![image](https://github.com/fossology/fossology/assets/9692764/fb0984b4-97e0-4ff9-92b1-59d870d6ff92)
+![file-edit-5](https://github.com/fossology/fossology/assets/9692764/353f8505-cdea-4a6e-a52e-657c2dabd1ae)
+
 
 In this file a reference text is mentioned in zlib.h. Please check this file. In this case also the zlib license is mentioned.
 
