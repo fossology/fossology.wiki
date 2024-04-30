@@ -4,7 +4,8 @@ These license findings must be checked, perhaps adapted and approved.
 
 ## 1 Review a license in a file
 
-![image](https://github.com/fossology/fossology/assets/9692764/505adef8-30cd-4ff9-8d89-f6ac54265a1d)
+![edit-file](https://github.com/fossology/fossology/assets/9692764/3b900229-aade-4df0-a97d-648622bc83b3)
+
 
 Please check, which files are still open (red) and click on the file name.
 
@@ -48,7 +49,9 @@ Please check, which files are still open (red) and click on the file name.
 
 **Example: ** ZLIB
 A Readme file is available:
-![image](https://github.com/fossology/fossology/assets/9692764/b9560137-e4fc-4abf-ab87-95586c24d56e)
+
+![edit-file-2](https://github.com/fossology/fossology/assets/9692764/7afd5d76-0f0c-42f5-b691-b4b79911f952)
+
 
 2. Check the reference text
 
@@ -56,7 +59,8 @@ If you click on the link behind the different agent findings, they reference tex
 
 The monk result is only 98 % because there is an additional character in the source code:
 
-![image](https://github.com/fossology/fossology/assets/9692764/90856648-8b9b-44d5-b911-ffb647e529fe)
+![edit-file-3](https://github.com/fossology/fossology/assets/9692764/da46e215-88cd-4512-b940-378737d9055d)
+
 
 ### 3.3. Conclude a single license
 
