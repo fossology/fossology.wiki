@@ -63,18 +63,20 @@ In case you want to activate them again, please check the lines you want to acti
 ![copyright-undo](https://github.com/fossology/fossology/assets/9692764/fa033c2f-b2c0-4b36-857e-f7f43396f714)
 
 
-# 3. Advanced Search and Replace
+# 3. Advanced Search and Replace or Deactivate
+
+A large number of Copyright findings can be processed at once with the 'Advanced Search'.
 
 **Example**
-In this package many Copyright of Mark Adler are found, but some of them need to be cleaned up.
+In this package many Copyright of Mark Adler are found, but some of them need to be cleaned up. So we use this function to cleanup the copyrights.
 
 Search for **Adler**
 
 All Findings are selected in the check box.
-![image](https://github.com/fossology/fossology/assets/9692764/4d7fac86-1dba-4d07-9b14-ed4cc246ea8a)
+![advanced search](https://github.com/fossology/fossology/assets/9692764/f268afad-5dca-4f52-bc1a-c6e1db7572ee)
 
-Enter the text with Wildcards, to keep or be deleted.
-![image](https://github.com/fossology/fossology/assets/9692764/06d9c224-3804-47ed-98c8-3fb1606d7cd2)
+Enter the text with Wildcards (*), to keep or be deleted.
+
 
 In this example 
 Copyright: this is the start of the copyright statement here
@@ -86,11 +88,13 @@ Click on **Create Replacement Text**
 
 ![image](https://github.com/fossology/fossology/assets/9692764/87d5b705-4a1c-408d-9937-b1c720055113)
 
-Delete the Placeholders $X which shall be deleted and check **Test Replacement**
+Delete the Placeholders $X which shall be deleted.
 
-![image](https://github.com/fossology/fossology/assets/9692764/07b38916-d037-48d7-ba4d-c8c4229b3451)
+Please check the result with **Test Replacement**, because the whole change cannot be managed later on this page.
 
-Please check the result with **Test Replacement**, because the change cannot be managed later on this page.
+![test replacement](https://github.com/fossology/fossology/assets/9692764/dfd543b7-1dd5-4e4d-aa04-ec51b548cf93)
+
+If everything looks good, click on 'replace selected rows' or 'deactivate selected rows'.
 
 Result of the action:
 ![image](https://github.com/fossology/fossology/assets/9692764/d915c3d8-9665-4547-bb18-8c552fd5d066)
