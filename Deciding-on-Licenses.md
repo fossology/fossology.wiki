@@ -80,13 +80,14 @@ In this file a reference text is mentioned in zlib.h. Please check this file. In
 
 ### 4.1. The zlib reference must be deleted with the red 'X':
 
-![image](https://github.com/fossology/fossology/assets/9692764/e318f02f-67bf-461d-a661-a6a6b59781de)
+![delete-license](https://github.com/fossology/fossology/assets/9692764/3d26244f-c8ed-42d4-a4e9-bbdd2bf211e3)
 
 After deselecting the license, the symbol changes to a green '+' in case you want to add the license again.
 
 ### 4.2. Add the correct license (here zlib license)
 
-![image](https://github.com/fossology/fossology/assets/9692764/bf3903b1-2e05-48b6-8493-4d7445b7a9ce)
+![add-license](https://github.com/fossology/fossology/assets/9692764/dcd3688c-1b02-416d-abde-cb8e0f317893)
+
 
 Click on 'User Decision' and search for the correct license. Press the green '+' to add the license and close the window.
 
@@ -96,40 +97,43 @@ Now 2 licenses are visible, one selected (as a user decision) the other deselect
 
 ## 5. Bulk Scan
 
-If you want to add or/and delete a license for more files at once the Bulk Scan can be used
+If you want to add or/and delete a license for more files at once the Bulk Scan can be used.
+
+![Bulk](https://github.com/fossology/fossology/assets/9692764/34e2e522-c015-4008-aef4-0073d8a2cb2b)
+
 
 Mark the relevant text, this can be also a part of the reference text, found by the agent. 
 
 **Attention:** It is very important to reference to a text part which is really clearly referring to a specific license information and which also available in other files.
 
-![image](https://github.com/fossology/fossology/assets/9692764/f6a2f746-53aa-483b-9bc1-bedccc9a42eb)
-
-![image](https://github.com/fossology/fossology/assets/9692764/85d417a2-f1ae-4b20-9b7a-74ecd7f124cf)
-
 Click on 'Bulk Recognition'
 
-Copy the text part in the text field.
+If there are characters of comment symbols check 'Clean text' button.
 
-If there are characters of comment symbols check 'Clean' button.
+![bulk-clean](https://github.com/fossology/fossology/assets/9692764/5538fb55-02bc-45d9-88ed-7baf7167ceb6)
 
-![image](https://github.com/fossology/fossology/assets/9692764/5ba9a952-664c-4737-bce5-9882301513b1)
-
+*** Remove a license:**
 
 zlib-possibility must be deselected with the red '-'.
 
-![image](https://github.com/fossology/fossology/assets/9692764/606a74c7-cd88-487f-aa3f-118f1e8f1884)
+![image](https://github.com/fossology/fossology/assets/9692764/3367fbfa-812f-48a9-8977-b316c31e6866)
+
+*** Add a license**
 
 zlib license must be added. 
 
-* Click on the License field
-* Search for the license
-* Add it with the green '+'.
+  * Click on the License field
+  * Search for the license
+  * Add it with the green '+'.
 
-![image](https://github.com/fossology/fossology/assets/9692764/e63431fa-2f47-49d7-bc38-e132a7e27288)
+**Result:**
 
-Result:
+![bulk-license-management](https://github.com/fossology/fossology/assets/9692764/e09f5693-fe63-4623-99c3-9c79cc471071)
 
-![image](https://github.com/fossology/fossology/assets/9692764/8f5edbbb-f434-4b6d-9fe9-e33bec6c0ae0)
+
+In the box you see the added and removed licenses. 
+
+To undo these selections, click on the red '-' on the right side of the table.
 
 More Options:
 
@@ -176,13 +180,15 @@ Copy the whole text of the permission notice.
 
 Anyhow the license text must be added here, so click on the 'Click to add' Button.
 
-![image](https://github.com/fossology/fossology/assets/9692764/52695850-bf27-42eb-8889-d1ad4d37cdef)
+![add license text](https://github.com/fossology/fossology/assets/9692764/e08e54e4-6ca1-4679-b4c8-27d937ce33b7)
+
 
 * Add the text in the field. If the field is to small, open it on the right bottom corner.
 * Use the 'Clean Text' Button to delete comment characters.
 * Press 'OK'
 
-![image](https://github.com/fossology/fossology/assets/9692764/a608982e-eeec-4253-b0e5-a642466e61b8)
+![license-text-add](https://github.com/fossology/fossology/assets/9692764/935e0093-d9f1-4f0f-ae4d-b93531c9ebdd)
+
 
 The License Text is appearing in the overview:
 
@@ -193,7 +199,44 @@ In the same way individual acknowledgements and comments can be added.
 For acknowledgements please refer to _(to be linked)_
 
 
+* 7. Add Acknowledgements
 
+*** 7.1 Acknowledge for Apache License
+
+Some Licenses need to have specific acknowledgements in the Readme.OSS (the file with all license compliance information).
+This is for example the Apache-2.0 license, which wants to have the content of the notice file added as an acknowledgement.
+
+![notice-file](https://github.com/fossology/fossology/assets/9692764/d2d93a70-5d18-49cb-aab2-0e82ff539185)
+
+* Click on Acknowledgement
+* In case of Apache-2.0 click on 'Select from Notice File'. 
+
+The content of the Notice file of the specific component will be selected and shown in the window. Click on 'use this' and cancel the appearance of the screen. 
+
+![Uploading notice-content.png…]()
+
+The content of the notice file is added to the 'Enter Content' field and can be edited here. 
+In this example the reference text to the license requirement should be deleted.
+
+![image](https://github.com/fossology/fossology/assets/9692764/b01cbca4-a06e-448a-9351-6f63c855e249)
+
+In the 'Change concluded licenses view' the content of the notice file can be seen in the 'Acknowledgememt' field. If wanted a comment can also be added. This will not be printed in the Readme.OSS.
+
+![ackn-comment](https://github.com/fossology/fossology/assets/9692764/aa82ab08-829b-47e0-9018-3541440ced6d)
+
+*** 7.3 Any other Acknowledgement
+
+There are also other acknowledgements required, for example for using Dual or Triple Licenses.
+Here you have to indicate, what options are given and which one you choose.
+
+* Acknowledgements can just be entered in the field.
+* Acknowledgements can be chosen from a list of acknowledgements you have created before:
+
+![image](https://github.com/fossology/fossology/assets/9692764/5466efd7-c810-4c56-9470-7b718929052d)
+
+*** 7.3. Manage Acknowledgement
+
+??? Where???
 
 
 
