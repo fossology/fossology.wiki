@@ -6,7 +6,7 @@ There can be many false positives, depending on the expressions you have set. Th
 
 # 2. Overview of the page
 
-![ECC](https://github.com/fossology/fossology/assets/9692764/fc22bf3a-60b9-481b-93ea-211974dbe250)
+![ECC](https://github.com/fossology/fossology/assets/9692764/c1cffe69-abda-4859-8249-2514240f85dd)
 
 1. Package or Folder you are working in. 
 
@@ -40,18 +40,17 @@ All findings are activated by standard. To deactivate them you have several opti
 
 ### Deactivate a single Finding
 
-![image](https://github.com/fossology/fossology/assets/9692764/867ce720-9963-4d56-8016-9271e6c7bcab)
+![image](https://github.com/fossology/fossology/assets/9692764/5050dd92-6a4f-4634-a0b9-269bb0d8bb86)
 
 click on the **X** on the right side of the finding. Immediately the entry will change to **deactivated** with the possibility to undo the decision. By clicking on **undo** the decision will be activated again.
 With a refresh of the page, the entries will be moved to the **Deactivated Eport Restriction Statements**.
 
 ### Deactivating several findings at once
 
-![image](https://github.com/fossology/fossology/assets/9692764/333dc1ad-174e-4a44-b523-47bcc0ec5e69)
+![ecc-select](https://github.com/fossology/fossology/assets/9692764/58f2a209-3b51-444e-a67a-92777d6343b9)
+
 
 Click on the check boxes on the right side of the finding, or even mark all by clicking on the check box on the top.
-
-![image](https://github.com/fossology/fossology/assets/9692764/3fad8835-248e-4615-ba58-714802ec1f72)
 
 Then choose **Deactivate selected rows** on the bottom of the list.
 Refresh the page to update the list.
@@ -59,19 +58,22 @@ Refresh the page to update the list.
 ### Advanced Search
 Please look in the Copyright documentation to understand this functionality. Within ECC it is mostly not used.
 
-# 4. Analyzing the Finding
+# 4. Analyzing an ECC Finding
+
+_Comment: Cryptography is relevant to ECC classification. Because if this, the ECC agent searches for cryptographic text phrases._
 
 To analyze the finding in the specific file, please click on the number of the occurrence of the finding.
 
-![image](https://github.com/fossology/fossology/assets/9692764/4c57fada-ddf1-48a4-8792-a7b090976212)
+![image](https://github.com/fossology/fossology/assets/9692764/223325da-2c71-4b2e-93f8-7dd329fbc923)
 
-A structure will open with all the trees of all files: 
+A structure will open with all the file names with that explizit finding, including the pathes: 
 
-![image](https://github.com/fossology/fossology/assets/9692764/4eacc4c3-c0e2-4c61-bbe2-7964e910cad8)
+![image](https://github.com/fossology/fossology/assets/9692764/7c65fd38-df1c-4d55-9578-41d1e4f098b3)
 
 Click on the file name.
 
-![ECC-finding](https://github.com/fossology/fossology/assets/9692764/82baf176-d7a5-4df9-a744-b0821406b183)
+
+![ECC-finding](https://github.com/fossology/fossology/assets/9692764/868f7b51-acd4-4366-a3ed-b7c26b61ef08)
 
 1. Text of the file
 
