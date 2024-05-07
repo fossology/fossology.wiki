@@ -72,8 +72,11 @@ A structure will open with all the file names with that explizit finding, includ
 
 Click on the file name.
 
+The Page 'View Export Control and Customs' opens.
 
 ![ECC-finding](https://github.com/fossology/fossology/assets/9692764/868f7b51-acd4-4366-a3ed-b7c26b61ef08)
+
+Search for the purple marked text and decide on the finding.
 
 1. Text of the file
 
@@ -99,8 +102,4 @@ Click on the file name.
     * black: text of the file
     * Finding of the export restriction in the text
 
-### Deciding on the finding
 
-Search for the purple marked text and decide on the finding.
-
-![image](https://github.com/fossology/fossology/assets/9692764/4273a438-d72e-4900-a2b9-4642878a0a13)
