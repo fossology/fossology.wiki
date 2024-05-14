@@ -96,8 +96,8 @@ It is helpful to be able to move or copy an uploaded file in another folder, or 
 ![image](https://github.com/fossology/fossology/assets/9692764/d15e09b5-1793-4d22-8e2e-4e4762e94dde)
 
 1. Search on the left side for the folder, which contains the folder or upload you wish to move or copy (here 'Apache')
-2. select the folder or upload you wish to move or copy (here 'lucene')
+2. Select the folder or upload you wish to move or copy (here 'lucene')
 3. Select the folder where the content should be moved or copied to (here 'test')
-4. click on Move or Copy
+4. Click on Move or Copy
 
 
