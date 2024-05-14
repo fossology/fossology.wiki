@@ -79,8 +79,27 @@ Information to be added:
 
 ## 3.1 Delete uploaded File
 
+![image](https://github.com/fossology/fossology/assets/9692764/12a9d554-2e5b-4d7e-84a0-0ffd3bcb1823)
+
+
 ## 3.2 Edit Properties
 
-## 3.3 Move or copy uploaded File
+Name and Description of the upload can be edited.
+
+![image](https://github.com/fossology/fossology/assets/9692764/fe3ca02d-1b50-43fc-a644-8f418e99a72e)
+
+
+## 3.3 Move or copy upload or folder
+
+It is helpful to be able to move or copy an uploaded file in another folder, or even move or copy a whole folder in another folder. Sometimes uploads are not done correctly. 
+
+![image](https://github.com/fossology/fossology/assets/9692764/d15e09b5-1793-4d22-8e2e-4e4762e94dde)
+
+1. Search on the left side for the folder, which contains the folder or upload you wish to move or copy (here 'Apache')
+2. select the folder or upload you wish to move or copy (here 'lucene')
+3. Select the folder where the content should be moved or copied to (here 'test')
+4. click on Move or Copy
+
+2. 
 
 
