@@ -100,6 +100,4 @@ It is helpful to be able to move or copy an uploaded file in another folder, or 
 3. Select the folder where the content should be moved or copied to (here 'test')
 4. click on Move or Copy
 
-2. 
-
 
