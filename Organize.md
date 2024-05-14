@@ -31,9 +31,49 @@ Either components or whole folders can be copied or moved to another folder. In 
 3. Copy or move
 
 
-## 1.4 Unlink Content
+## 1.5 Unlink Content
+
+_tbd.???_
 
 # 2. Licenses
+
+If licenses are not know to your FOSSology instance, new licenses can be created, which are called 'Candidate Licenses'.
+Candidate licenses can be created by anybody who found a new license, but should be reviewed by Legal, to enter the risk level in a correct way.
+As soon as Candidate Licenses are created, they can be used in the specific group of the creater.
+Please make sure, that also the obligations are added to the license (see admin section).
+
+In the Candidate License View the licenses are listed with their SPDX ID, Short Name, Fullname and the license text and if available the URL link.
+
+
+To edit an existing candidate license, click on the edit button on the left side.
+
+![candidate-licenses](https://github.com/fossology/fossology/assets/9692764/facf152c-4bd4-45b3-b833-07e9785a5810)
+
+To create a new license click the button 'New License' on the bottom of the page.
+
+![candidate-new](https://github.com/fossology/fossology/assets/9692764/c6c8c571-2522-4468-989a-cd3199ee0388)
+
+The edit and create license page look the same:
+
+![image](https://github.com/fossology/fossology/assets/9692764/a91277f6-599a-4336-a8f6-e8cf0c5d7993)
+
+Information to be added:
+* SPDX-ID: Please check the SPDX Specification of the SPDX - Linux Foundation Project (https://spdx.dev/) for entering a correct SPDX License ID.
+* Short Name: Please refer to your internal specifications for a short name. This can also be the SPDX-ID
+* Fullname: Enter the full name of the license
+* Reference Text: Please enter the full text of the license
+* URL: If availabel enter the URL of the license
+* Public Notes: If available enter your notes on the license here
+* Risk Level: There are 6 risk levels (0-5).
+  * 0: no risk and no obligation_???_
+  * 1: no risk, but standard obligation _??_
+  * 2: 
+  * 3: 
+  * 4: high risk
+  * 5: do not use
+* Merge request: Check Merge request, if the license shall be merged to the general license pool and shall be a standard license in the future. This must be reviewed by Legal. As long as the candidate license is not merged, they can be used in the group of the creator. 
+* Save the new are edited license
+
 
 # 3. Upload
 
