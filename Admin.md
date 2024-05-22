@@ -67,7 +67,7 @@ Manage obligation texts, which will be added in the Unified Report??
 
 ![config8](https://github.com/fossology/fossology/assets/9692764/707c7ed0-674f-411d-ad6c-395fe15328d6)
 
-![config9](https://github.com/fossology/fossology/assets/9692764/37dd9fc5-a020-4e98-8ca7-4a2244ed03e3)
+![image](https://github.com/fossology/fossology/assets/9692764/cab39b7c-8f01-4344-95c2-0525c6d3d968)
 
 * Default Upload Visibility: Options 
   * Visible only for active group
