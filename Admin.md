@@ -63,6 +63,7 @@ The Scheduler is managed here from the UI.
 The permissions for specific uploads can be managed here.
 
 # 13. [Users](https://github.com/fossology/fossology/wiki/Users-Management)
+User Management and Token Generation
 
-## 13.6 [Access Control](https://github.com/fossology/fossology/wiki/Access-Control) 
+# Technical Overview [Access Control](https://github.com/fossology/fossology/wiki/Access-Control) 
 
