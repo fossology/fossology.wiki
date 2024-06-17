@@ -65,6 +65,6 @@ The permissions for specific uploads can be managed here.
 # 13. [Users](https://github.com/fossology/fossology/wiki/Users-Management)
 User Management and Token Generation
 
-# [Technical Overview Access Control](https://github.com/fossology/fossology/wiki/Access-Control) 
+# [Technical Overview - Access Control](https://github.com/fossology/fossology/wiki/Access-Control) 
 A more technical overview to manage User rights and the rights on uploads.
 
