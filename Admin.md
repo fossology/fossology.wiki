@@ -53,13 +53,16 @@ Maintenance jobs can be run here from the UI.
 # 9. [Obligation Admin](https://github.com/fossology/fossology/wiki/Obligation-and-Risk-Administration)
 License Obligations, Risks, Rights and Restrictions can be managed here.
 
-# 10. Scheduler
+# 10. [Scheduler](https://github.com/fossology/fossology/wiki/Scheduler)
+The Scheduler is managed here from the UI.
 
-# 11. Tag
+# 11. [Tag](https://github.com/fossology/fossology/wiki/Tag)
+?? when to use this??
 
-# 12. Upload Permission
+# 12. [Upload Permissions](https://github.com/fossology/fossology/wiki/Edit-Uploaded-File-Permissions)
+The permissions for specific uploads can be managed here.
 
-# 13. Users
+# 13. [Users](https://github.com/fossology/fossology/wiki/Users-Management)
 
 ## 13.6 [Access Control](https://github.com/fossology/fossology/wiki/Access-Control) 
 
