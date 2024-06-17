@@ -50,7 +50,8 @@ Licenses, acknowledgements, Import and Export can be managed here from UI
 # 8. [FOSSology Maintenance](https://github.com/fossology/fossology/wiki/FOSSology-Maintenance)
 Maintenance jobs can be run here from the UI.
 
-# 9. Obligation Admin
+# 9. [Obligation Admin](https://github.com/fossology/fossology/wiki/Obligation-and-Risk-Administration)
+License Obligations, Risks, Rights and Restrictions can be managed here.
 
 # 10. Scheduler
 
