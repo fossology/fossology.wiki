@@ -51,6 +51,78 @@ Import a CSV file, with the specific license informations, without the specific 
 
 # 6. Candidates
 
+NOTE: Candidate licenses can be only used in your selected group.
+
+![screenShot54](https://user-images.githubusercontent.com/10155976/195017055-2225f223-9c6d-4135-b487-b2ae131e6e29.PNG)
+
+With reference to above screenshot.
+
+1. Go to organize -> Licenses page in menu to list all the candidate licenses.
+2. Click "New License" button to add a new candidate license.
+
+![screenShot55](https://user-images.githubusercontent.com/10155976/195017592-47384b78-e4fd-4b4e-8da0-a5b43fba4499.PNG)
+
+With reference to above screenshot.
+
+1. Add license short-name(new license you wish to add into FOSSology database).
+   ```
+   ex: GPL-2.0-or-later
+   ```
+2. Add license full-name
+   ```
+   ex: GNU General Public License v2.0 or later
+   ```
+3. Add license Text.
+   ```
+   ex: GNU GENERAL PUBLIC LICENSE Version 2, June 1991
+
+   Copyright (C) 1989, 1991 Free Software Foundation, Inc.
+   51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA....
+   ```
+3. Add license URL(Where this license reference exist) -> not mandatory.
+   ```
+   ex: https://spdx.org/licenses/preview/GPL-2.0-or-later.html
+   ```
+4. Add public notes -> not mandatory.
+   ```
+   ex: This license was released: June 1991. This license identifier refers to the choice to use code under GPL-2.0-or-later.....
+   ```
+5. Select risk level -> not mandatory.
+   ```
+   ex: 2 -> green
+   ```
+6. Check on merge request if you wish to add this license to actual license table. then save.
+
+# 7 License Administration
+
+Here Licenses can be managed and maintained, but not added.
+
+![License-managment](https://github.com/fossology/fossology/assets/9692764/1cd08343-525b-45c4-a5fe-9b928aca7d69)
+
+You can search for license families, like e.g. GPL, when they are managed in your licenses.
+Licenses can be checked (reviewed) or not, which can also be chosen in the search.
+
+At a result you get a list of licenses of your chosen license family.
+
+the fields of the list:
+
+* Edit: the licenses can be edited here
+* Checked: you see if the licenses are checked or not
+* SPDX ID
+* Shortname
+* Fullname
+* Text
+* URL
+* Obligation topic: Obligations can be linked here
+
+These fields can also be searched individually
+
+# 8 Standard Comments
+
+For licenses 'Standard Comments' can be added. 
+This makes sense for example for unspecified licenses, which are concluded automatically.
+
+![License comments](https://github.com/fossology/fossology/assets/9692764/9ef6f2d6-fcb2-449a-9fcb-9f3434538f0e)
 
 
 
