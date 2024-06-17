@@ -44,10 +44,11 @@ Management of the groups, like adding, deleting and managing users in groups
 
 # 7. [License Admin](https://github.com/fossology/fossology/wiki/License-Admin)
 
-Licenses and acknowledgements can be managed here from UI.
-CSV Import and Export settings are also managed in this section.
+Licenses, acknowledgements, Import and Export can be managed here from UI
 
-# 8. Maintenance
+
+# 8. [FOSSology Maintenance](https://github.com/fossology/fossology/wiki/FOSSology-Maintenance)
+Maintenance jobs can be run here from the UI.
 
 # 9. Obligation Admin
 
