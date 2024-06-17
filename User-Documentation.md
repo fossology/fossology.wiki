@@ -24,7 +24,20 @@ Organize: Describes how to organize
 
 
 # 5. [Admin](https://github.com/fossology/fossology/wiki/Admin)
-
+Administration of 
+* Agents
+* Buckets
+* Configuration Variables
+* Dashboards
+* Fossdash Management
+* Groups
+* License Admin
+* FOSSology Maintenance
+* Obligation Admin
+* Scheduler
+* Tag
+* Upload Permissions
+* User
 
 # 6. [Rest-API](https://github.com/fossology/fossology/wiki/FOSSology-REST-API)
 
