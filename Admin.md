@@ -47,48 +47,17 @@ Management of the groups, like adding, deleting and managing users in groups
 Licenses and acknowledgements can be managed here from UI.
 CSV Import and Export settings are also managed in this section.
 
-
-
-## 7.6 [Candidate Licenses](https://github.com/fossology/fossology/wiki/Manage-candidate-Licenses)
-
-
-## 7.7 Select License
-
-## 7.8 Standard Comments
-
 # 8. Maintenance
 
 # 9. Obligation Admin
-
-## 9.1 Add Obligation
-
-## 9.2 CSV Export
-
-## 9.3 CSV Import
-
-## 9.4 Select Obligation
 
 # 10. Scheduler
 
 # 11. Tag
 
-## 11.1 Create Tag
-
-## 11.2 Enable / Disable Tag
-
 # 12. Upload Permission
 
 # 13. Users
-
-## 13.1 Add
-
-## 13.2 CSV Export
-
-## 13.3 CSV Import
-
-## 13.4 Delete
-
-## 13.5 Edit User Account
 
 ## 13.6 [Access Control](https://github.com/fossology/fossology/wiki/Access-Control) 
 
