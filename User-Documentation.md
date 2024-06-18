@@ -1,9 +1,27 @@
 With FOSSology source code can be scanned to find out licenses, copyrights, ECC information and other individual information you are looking for.
 The different Use Cases and functionalities of the UI are described in this User documentation.
 
+# 1. Home
+FOSSOlogy is a framework for software analysis tools. With it, you can:
+* Upload files into the FOSSology repository.
+* Unpack files (zip, tar, bz2, iso's, and many others) into its component files.
+* Browse upload file trees.
+* View file contents and meta data.
+* Scan for software licenses.
+* Scan for copyrights and other author information.
+* View side-by-side license and bucket differences between file trees.
+* Tag and attach notes to files.
+* Report files based on your own custom classification scheme.
 
-# 1.  [Uploading Packages](https://github.com/fossology/fossology/wiki/Uploading-Packages)
-Uploading of files with the different options
+Where to Begin...
+
+The menu at the top contains all the primary capabilities of FOSSology. This menu is explained in the following documentation.
+Login: Depending on your account's access rights, you may be able to upload files, schedule analysis tasks, or even add new users.
+
+# 2. Search
+
+# x.  [Uploading Packages](https://github.com/fossology/fossology/wiki/Uploading-Packages)
+Searching for files in uploads
 
 
 # 2.  [License Compliance Clearing](https://github.com/fossology/fossology/wiki/License-Compliance-Clearing)
