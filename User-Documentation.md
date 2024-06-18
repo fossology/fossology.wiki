@@ -39,7 +39,8 @@ Administration of
 * Upload Permissions
 * User
 
-# 6. Help
+# 6. [Help](https://github.com/fossology/fossology/wiki/Help)
+Documentation and Debug information
 
 # 7. [Rest-API](https://github.com/fossology/fossology/wiki/FOSSology-REST-API)
 
