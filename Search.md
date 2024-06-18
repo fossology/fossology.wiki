@@ -18,4 +18,4 @@ Wildcards (%) can be used in the following way: 'mypkg%.tar'
 * Filesize is >=: is bigger than. The size is entered in Bytes
 * Filesize is >=: is smaller than. The size is entered in Bytes
 * License: also wildcards can be used to search for licenses like 'APGL%'
-* Copyright: enter the copyright string, in relevant also with wildcard like 'fossology%'
+* Copyright: enter the copyright string, in relevant also with wildcard like 'copyright%fossology'
