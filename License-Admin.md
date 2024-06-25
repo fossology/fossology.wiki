@@ -42,7 +42,8 @@ The SPDX-ID is used in the reports.
 Exports all licenses in a CSV file with the following fields:
 shortname,fullname,spdx_id,text,parent_shortname,report_shortname,url,notes,source,risk,group,obligations
 
-# 4. CSV Export Marydone (???)
+# 4. CSV Export Marydone 
+These are all licenses and candidate licenses with merge request.
 
 # 5. CSV Import
 Import a CSV file, with the specific license informations, without the specific obligations. They must be uploaded in the obligation section.
