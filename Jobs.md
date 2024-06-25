@@ -1,6 +1,6 @@
 The different jobs can be managed from the UI, all the details are logged for all the jobs.
 Jobs run when uploading a component. Depending on your configuration, the agents process the source code. But also every bulk scan is a job.
-_Other jobs ???_
+
 
 # 1. My recent jobs
 
