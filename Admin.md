@@ -35,7 +35,7 @@ Dashboards about
 * Agents
 
 
-# 5. [Fossdash Management](https://github.com/fossology/fossology/wiki/Fossdash-Management)
+# 5. [Fossdash Management](https://github.com/fossology/fossology/wiki/FossDash%3A-Deploy-and-Configure)
 
 
 # 6. [Groups](https://github.com/fossology/fossology/wiki/Groups)
