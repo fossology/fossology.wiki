@@ -1,12 +1,13 @@
 Searching for files in FOSSology.
 There are many options to search for files in all uploads.
+Since there is a treeview, this option is not really relevant any more.
 
 ![image](https://github.com/fossology/fossology/assets/9692764/4a37e230-2ce7-4a4c-ae5b-f6ef50faf093)
 
 Limit the search:
 
-* Containers only, including directories: The following formats are considered as containers: rpm, tar, isos (?? what else??)
-* containers only, excluding directories: ?? what does that mean??
+* Containers only, including directories: You can search for the uploads and the folders inside the uploads. The following formats are considered as containers or uploads: rpm, tar, isos, zip etc.
+* containers only, excluding directories: You can search for files inside the uploads, but folder will not be found by name.
 * All Files
 
 Search Criteria: at least one search criteria must be given. The fields are not case sensitive.
