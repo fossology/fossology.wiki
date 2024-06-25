@@ -21,9 +21,10 @@ The menu at the top contains all the primary capabilities of FOSSology. This men
 Login: Depending on your account's access rights, you may be able to upload files, schedule analysis tasks, or even add new users.
 
 ## 1.2. [Search](https://github.com/fossology/fossology/wiki/Search)
+Searching for files in uploads
 
 ## 1.3.  [Uploading Packages](https://github.com/fossology/fossology/wiki/Uploading-Packages)
-Searching for files in uploads
+uploading packages or files.
 
 
 ## 1.4.  [Browse - License Compliance Clearing](https://github.com/fossology/fossology/wiki/License-Compliance-Clearing)
