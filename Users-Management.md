@@ -19,7 +19,7 @@
   * Visible for all groups (which are accessible by you)
   * Make Public (visible for all groups)
 * Default agents when uploading files.
-* Default Bucket Pool (????)
+* Default Bucket Pool: See https://github.com/fossology/fossology/wiki/Buckets
 Add User
 
 # 2. CSV Export
