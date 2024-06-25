@@ -2,7 +2,7 @@
 
 ![Browse View](https://github.com/fossology/fossology/assets/9692764/ed11339c-770b-4333-8073-02d9a85a6716)
 
-0. You see all folders and all uploads in this view, dependant on your user and the group.
+0. You see all folders and all uploads in this view, dependent on your user and the group.
 
 1. This is the overall folder structure. If you choose the root structure, you see all uploads, where you have access within your group.
    If you choose a folder without having the rights you will not see any content.
@@ -11,27 +11,27 @@
 2. In this column the upload can be searched by name and will be displayed in the column.
 
 3.  Different actions can be performed for the upload:
-    * File Browser: jumps to the File Browser view (link)
+    * File Browser: jumps to the File Browser view 
     * View: Shows the upload file itself
-    * Conf: jumps to the configuration folder (link)
-    * Info: jumps to the Info folder (link)
-    * Compare: jumps to the File Picker to compare 2 uploads _(to be described)_
+    * Conf: jumps to the configuration page for an upload.
+    * Info: jumps to the Info page for an upload or a file.
+    * Compare: jumps to the File Picker to compare 2 uploads 
     * Copyright/Email jumps to the Copyright/Email/URL/author folder
     * Delete: deletes the upload
     * Download: downloads the upload
     * Export CLIXML: exports a CLIXML file with all clearing information (CLI- Component License Information)
-    * Export CSV Report (SPDX): exports a csv report with the SPDX structure _(tbc)_
+    * Export CSV Report (SPDX): exports a csv report with the SPDX structure 
     * Export CycloneDX Report: export all license information in a CycloneDX structure
-    * Export DEP5 Report: exports all license information in a DEP5 format (_tbd)_
-    * Export FOSSology Dump: exports all information as a dump _(which format, what is the content?)_
-    * Export ReadMe_OSS: Exports a Readme.OSS File with all license clearing information _(which format?)_
-    * Export SPDX RDF report: Exports all License clearing information in an SPDX RDF format
-    * Export SPDX tag - value report: _???_
-    * Export Unified Report: Exports all license information as an Word Document
-    * Import FOSSology Dump: a dump of another FOSSology instance or an older dump can be uploaded here _(why to do it here?)_
-    * Import Report: _what kind of report?_
-    * Licenses: _Set the concluded licenses for this upload ???_
-    * Tag: _Tag files are containers???_
+    * Export DEP5 Report: exports all license information in a DEP5 (Debian5)format 
+    * Export FOSSology Dump: exports all information as a dump. This is an FOSSology internal format, which will be used to communicate between 2 FOSSology servers to exchange data.
+    * Export ReadMe_OSS: Exports a Readme.OSS File with all license clearing information in a text format.
+    * Export SPDX RDF report: Exports all License clearing information in an SPDX RDF format: https://spdx.dev/learn/overview/
+    * Export SPDX tag - value report: This is a format provided by SPDX project: https://spdx.dev/learn/overview/
+    * Export Unified Report: Exports all license, copyright and ECC information in word format.
+    * Import FOSSology Dump: a dump of another FOSSology instance or an older dump can be uploaded here.
+    * Import Report: Decisions and copyright information can be imported, using RDF file format from any tool.
+    * Licenses: This option jumps directly to the License conclusion page for a file of this upload.
+    * Tag: is used for files to track based on tags.
     * History: jumps to the job results of the upload of this package
 
 4. The status of the license clearing can be added and also searched for:
