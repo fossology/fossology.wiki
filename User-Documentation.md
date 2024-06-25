@@ -23,13 +23,15 @@ Login: Depending on your account's access rights, you may be able to upload file
 ## 1.2. [Search](https://github.com/fossology/fossology/wiki/Search)
 Searching for files in uploads
 
-## 1.3.  [Uploading Packages](https://github.com/fossology/fossology/wiki/Uploading-Packages)
-uploading packages or files.
 
 
-## 1.4.  [Browse - License Compliance Clearing](https://github.com/fossology/fossology/wiki/License-Compliance-Clearing)
+## 1.3.  [Browse - License Compliance Clearing](https://github.com/fossology/fossology/wiki/License-Compliance-Clearing)
 Describes the structure of the files and the different scanning options.
 This is the core of the tool and many different functionalities are available.
+
+
+## 1.4.  [Uploading Packages](https://github.com/fossology/fossology/wiki/Uploading-Packages)
+uploading packages or files.
 
 ## 1.5. [Jobs](https://github.com/fossology/fossology/wiki/Jobs)
 
