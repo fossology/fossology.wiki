@@ -32,7 +32,7 @@ There can be many false positives, depending on the expressions you have set. Th
 
 The deactivated ECC restrictions are in the same structure like the findings.
 
-The detailed search will be described in section **_xxx_**
+
 
 # 3. Decide on ECC Findings
 
@@ -87,10 +87,10 @@ Search for the purple marked text and decide on the finding.
 3.3 Go through all files with ECC export restriction (to be recommended, when you want to see all details of export restrictions)
 
 4. Issue Type: the possible reactions of to the finding
-    * to be discussed: will be marked as to be discussed _**(which color?)**_
+    * to be discussed: will be marked as to be discussed 
     * Irrelevant: is a false positive and not relevant in regard of ECC
     * Identified: is identified as a ECC finding
-    * Do not use: is a critical finding and the file should not be used. This will be marked in _**color ???**_
+    * Do not use: is a critical finding and the file should not be used. This will be marked 
     * Not functional: is not a functional file _**(e.g. test folder, example folder)**_
 
 5. More information about the finding
