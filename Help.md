@@ -35,10 +35,9 @@ Links to the documentation on Github.
 Gives some general information about FOSSology
 
 # 5. Support
-??? is not working???
+Opens your mail account to send an email to the support function, if it is configured.
 
 # 6. Third Party Licenses
-??? what is the difference between #1???
-Content is organization specific, should be changed!??
+Shows all releases, licenses and copyrights of FOSSology in that specific versoin.
 
 
