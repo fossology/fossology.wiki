@@ -65,12 +65,7 @@ Information to be added:
 * URL: If availabel enter the URL of the license
 * Public Notes: If available enter your notes on the license here
 * Risk Level: There are 6 risk levels (0-5).
-  * 0: no risk and no obligation_???_
-  * 1: no risk, but standard obligation _??_
-  * 2: 
-  * 3: 
-  * 4: high risk
-  * 5: do not use
+  The risk levels have to be defined within your organization.
 * Merge request: Check Merge request, if the license shall be merged to the general license pool and shall be a standard license in the future. This must be reviewed by Legal. As long as the candidate license is not merged, they can be used in the group of the creator. 
 * Save the new are edited license
 
