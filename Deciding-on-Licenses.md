@@ -1,4 +1,4 @@
-This is the core of license compliance. The different agents scan the source code based on stored text phrases. To understand more details check the explanation of the different agents. _to be linked_
+This is the core of license compliance. The different agents scan the source code based on stored text phrases. To understand more details check the explanation of the different agents. 
 
 These license findings must be checked, perhaps adapted and approved.
 
@@ -112,13 +112,13 @@ If there are characters of comment symbols check 'Clean text' button.
 
 ![bulk-clean](https://github.com/fossology/fossology/assets/9692764/5538fb55-02bc-45d9-88ed-7baf7167ceb6)
 
-*** Remove a license:**
+** Remove a license: **
 
 zlib-possibility must be deselected with the red '-'.
 
 ![image](https://github.com/fossology/fossology/assets/9692764/3367fbfa-812f-48a9-8977-b316c31e6866)
 
-*** Add a license**
+** Add a license **
 
 zlib license must be added. 
 
@@ -145,7 +145,12 @@ More Options:
 * Ignore Conflicts: If there are other bulk scans, which refer to another license, this shall be ignored.
 * Scan files with findings: not all files are scanned, but only the ones with agent findings.
 * Ignore irrelevant files: all files which are marked as irrelevant are ignored
-* Custom delimiters (???? to be explained)
+* Custom delimiters 
+    - Delimiters are single characters which are used to break text into tokens.
+    - By default, Bulk uses ` \t\n\r\f#^%,*` as list of delimiters. This list can be modified using the "Custom delimiters" option and adding them to the Delimiters textbox.
+    - The delimiters can only be single characters (`xyz` will be treated as 3 delimiters, `x`, `y` and `z`).
+    - Special characters like `\t`, `\n`, etc will be treated as single delimiter. (`\r\n\t` will create 3 delimiters `\r`, `\n` and `\t`).
+    - Space by default will be used as a delimiter irrespective of it being in the textbox.
 
 Click on 'Schedule Bulk Scan' and the bulk job will be started.
 
@@ -236,7 +241,7 @@ Here you have to indicate, what options are given and which one you choose.
 
 *** 7.3. Manage Acknowledgement
 
-??? Where???
+Please check Admin - License Admin - Acknowledgments
 
 
 
