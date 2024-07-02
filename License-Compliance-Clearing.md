@@ -34,4 +34,15 @@ Browse Page:
 
 # 6. [Configuration](https://github.com/fossology/fossology/wiki/Conf-Page)
 
-# 7. Report Generation _(relevant??)_
+# 7. Other options
+* Export List
+* Bucket
+* Spasht
+* View
+* Conf
+* Info
+* Hex
+* Text
+* Formatted
+* Refresh
+* 
