@@ -1,14 +1,14 @@
 
 # 1. Report Settings
 
-## 1. General File and License Clearing Information to be printed in the reports
+*** General File and License Clearing Information to be printed in the reports**
 
 ![screenShot62](https://user-images.githubusercontent.com/10155976/195266959-0ab5ca93-cc7e-4d27-84de-2bdafa72b4a7.PNG)
 
 On the left side we have attributes and on right side you can include the information regarding the same.
 A license clearing expert can immediately, while performing the license clearing, add relevant information for the compliance experts. 
 
-## 2. Unified Report Settings
+*** Unified Report Settings**
 
 Here we have two tables unified report settings and unified report configuration
 
@@ -20,7 +20,7 @@ The above table is used for unified report configurations. On the left side we h
 you can rename the headings and remove the sections by unchecking the enabled.
 Note: after the changes you need to submit the changes to backend using submit button from the bottom of the page.
 
-## 3. CLIXML Report Settings
+*** CLIXML Report Settings**
 
 CLIXML is a specific format, which is for example used by SW360 to process all license clearing information within the tool.
 Which information shall be printed in the report can be selected here:
