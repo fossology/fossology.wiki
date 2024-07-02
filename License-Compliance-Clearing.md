@@ -39,10 +39,5 @@ Browse Page:
 * Search
 * Bucket
 * Spasht
-* View
-* Conf
+* View and Formats
 * Info
-* Hex
-* Text
-* Formatted
-* Refresh
