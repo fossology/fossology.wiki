@@ -35,14 +35,39 @@ With this tool you will only be able to obtain a list with at maximum 2200 entri
 ![image](https://github.com/fossology/fossology/assets/9692764/5992f929-4904-4c50-9f07-2a29513d9470)
 
 ## 2 Search
+Jumps to the search functionality, described here: https://github.com/fossology/fossology/wiki/Search
+
+## 3 Bucket
+??? 
+
+## 4 Spasht Browser
+????
+It can be searched for different occurences of a package in the system.
+
+![image](https://github.com/fossology/fossology/assets/9692764/5f8680e4-9a90-4573-9c7e-7ecfedb59d79)
 
 
-* Bucket
-* Spasht
-* View
-* Conf
-* Info
-* Hex
-* Text
-* Formatted
-* Refresh
+## 5 Views and Formats
+
+###  View
+Shows the content of a file
+### Hex
+Shows the content of a file in Hex format
+### Text
+Shows the content of a file in a unformatted text format
+### Format
+The displayed file is formatted
+
+## 6 Info
+Displays all information of a package, like
+* name
+* time
+* uploader
+* size
+* checksums
+* IDs
+
+![Info-file](https://github.com/fossology/fossology/assets/9692764/c43e5242-632b-4dcd-84ea-6c88b86edd63)
+
+## 7 Refresh
+Ís refreshing the page
