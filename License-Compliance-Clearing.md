@@ -36,6 +36,7 @@ Browse Page:
 
 # 7. Other options
 * Export List
+* Search
 * Bucket
 * Spasht
 * View
@@ -45,4 +46,3 @@ Browse Page:
 * Text
 * Formatted
 * Refresh
-* 
