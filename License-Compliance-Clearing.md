@@ -34,7 +34,7 @@ Browse Page:
 
 # 6. [Configuration](https://github.com/fossology/fossology/wiki/Conf-Page)
 
-# 7. Other options
+# 7. [Other Options in Browse / License Compliance](https://github.com/fossology/fossology/wiki/License-Compliance-%E2%80%90-Other-Options)
 * Export List
 * Search
 * Bucket
