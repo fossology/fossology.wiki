@@ -1,8 +1,3 @@
-## Report Configuration
-
-![screenShot60](https://user-images.githubusercontent.com/10155976/195262626-e944a54e-466b-4a42-9257-9790432ec1fc.PNG)
-
-with reference to above screenshot.
 
 # 1. Report Settings
 
