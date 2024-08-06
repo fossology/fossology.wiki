@@ -57,7 +57,7 @@ License Obligations, Risks, Rights and Restrictions can be managed here.
 The Scheduler is managed here from the UI.
 
 # 11. [Tag](https://github.com/fossology/fossology/wiki/Tag)
-?? when to use this??
+Adding Tags to files.
 
 # 12. [Upload Permissions](https://github.com/fossology/fossology/wiki/Edit-Uploaded-File-Permissions)
 The permissions for specific uploads can be managed here.
