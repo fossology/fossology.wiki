@@ -19,7 +19,7 @@ Browse Page:
 * Change found license
 * Bulk Scan
 
-## 2.3 [License Clearing for several files or folders](https://github.com/fossology/fossology/wiki/License-Decision-several-files)
+## 2.3 [License Clearing for several files or folders](https://github.com/fossology/fossology/wiki/License-Clearing-several-files-or-folders)
 
 Describes a clearing of several files or folders at once. This is more effective than file by file clearing.
 
