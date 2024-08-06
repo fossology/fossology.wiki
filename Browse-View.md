@@ -1,6 +1,8 @@
 # Browse View
 
-![Browse View](https://github.com/fossology/fossology/assets/9692764/ed11339c-770b-4333-8073-02d9a85a6716)
+![browse](https://github.com/user-attachments/assets/cf533dea-ebef-4843-87af-28eb6d3e919e)
+
+
 
 0. You see all folders and all uploads in this view, dependent on your user and the group.
 
