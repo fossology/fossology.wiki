@@ -2,7 +2,8 @@
 
 ### File and License View
 
-![browse](https://github.com/fossology/fossology/assets/9692764/889ee414-2226-4f36-9062-b503492a5d8d)
+![browse](https://github.com/user-attachments/assets/0986ec5b-3da6-4576-9d44-0cfef29e2fa4)
+
 
 * 1 The User you are logged in with and the chosen group.
 
