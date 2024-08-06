@@ -1,6 +1,6 @@
 Beside the file by file clearing a more effective way of clearing is possible, managing several files or folders at once.
 
-# 1 Edit licenses of several folders
+# 1 Edit licenses of several files or folders
 
 ### 1 Which folders can be managed with this option?
 
@@ -10,11 +10,11 @@ A good hint is also the scanner count.
 
 ![cleaering-folder](https://github.com/user-attachments/assets/18451f49-c4fd-4c86-9375-4151638d2c1b)
 
-Please check the content of several files, so that you can be really sure about the license situation and the to be chosen license.
+Please check the content of several files upfront, so that you can be really sure about the license situation and the to be chosen license.
 
 ### 2 Choose the folders or files to be edited.
 
-* In the 'Edit Decision' column check all folders you want to work on and which have the same license structure.
+* In the 'Edit Decision' column check all folders you want to work on and which have the same license structure. If you check the box in the header of that column next to 'Action' all shown files and folders are checked.
 * Check the box 'Actions' in the column header. 
 * Click on 'Edit Decisions' on the top of the column.
 
