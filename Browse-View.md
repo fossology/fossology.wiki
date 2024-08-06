@@ -1,6 +1,7 @@
 # Browse View
 
-![browse](https://github.com/user-attachments/assets/cf533dea-ebef-4843-87af-28eb6d3e919e)
+![Browse View](https://github.com/user-attachments/assets/2052e37b-ec47-4fe9-9af9-2417801f146f)
+
 
 
 
