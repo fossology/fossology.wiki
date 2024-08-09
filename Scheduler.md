@@ -3,13 +3,15 @@ In this section the Scheduler can be managed.
 ![Scheduler](https://github.com/fossology/fossology/assets/9692764/3503a298-3093-4068-be10-07b242244547)
 
 There are different options to select:
-* Status: displays the job or scheduler status
-* Check the Job queue: Checks for new jobs (?? what is new??)
-* Reload: Reloads fossology.conf (??why??)
-* Agens: Shows the list of enabled agents
-* Verbose: Changes the verbosity level of the scheduler or a job (??? what are the different levels??)
-*  Shutdown Scheduler: all background processes are stopped and the scheduler shut down. This takes while. (** where to start it again???)
-* Unpause a job: ?? what does that mean??
-* Pause a running job: ?? how long? how to start it again??
-* Priority: Changes the priority of a job (?? what are different priorities??)
+* Status: Display job or scheduler status.
+* Check job queue: Check for new jobs.
+* Reload: Reload fossology.conf.
+* Agents: Show a list of enabled agents.
+* Verbose: Change the verbosity level of the scheduler or a job.
+* Shutdown Scheduler: Shutdown the scheduler gracefully and stop all background processing. This can take a while for all the agents to quit.
+* Unpause a job: Unpause a job (Running jobs can be seen if you click on "Select the scheduler or a job:").
+* Pause a running job: Pause a running job (Running jobs can be seen if you click on "Select the scheduler or a job:").
+* Priority: Change the priority of a job, Once you click on priority you will be able to see two options.
+            * Select the job ID.
+            * Select the priority.
 
