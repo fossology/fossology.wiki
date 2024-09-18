@@ -44,7 +44,46 @@ coming up
 
 - log organization, [http://fossology.org/pipermail/fossology-devel/2010-October/000487.html](http://fossology.org/pipermail/fossology-devel/2010-October/000487.html)
 
-Universal Unpacker, version 0.9.6, compiled Feb 7 2007 14:16:32 Usage: ununpack [options] file [file [file...]] Extracts each file. If filename specifies a directory, then extracts everything in it. Unpack Options: -C :: force continue when unpack tool fails. -d dir :: specify alternate extraction directory. Default is the same directory as file. -m # :: number of CPUs to use (default: 1). -P :: prune files: remove links, >1 hard links, zero files, etc. -R :: recursively unpack (same as '-r -1') -r # :: recurse to a specified depth (0=none/default, -1=infinite) -X :: remove recursive sources after unpacking. -x :: remove ALL unpacked files when done (clean up). I/O Options: -L out :: Generate a log of files extracted to out. -F :: Using files from the repository. -Q :: Using osrb queue system. (Includes -F) Each source name should come from the repository. First 'gold' is checked, then 'files'. If -L is used, unpacked files are placed in 'files'. -T rep :: Set gold repository name to 'rep' (for testing) -t rep :: Set files repository name to 'rep' (for testing) -q :: quiet (generate no output). -v :: verbose (-vv = more verbose). Currently identifies and processes: * Unordered List Item * Compressed files: .Z .gz .bz .bz2 upx * Archives files: tar cpio zip jar ar rar cab * Data files: pdf * Installer files: rpm deb * File images: iso9660(plain/Joliet/Rock Ridge) FAT(12/16/32) ext2/ext3 NTFS * Boot partitions: x86, vmlinuz
+```
+Universal Unpacker, ununpack build version: 4.4.0.95 r(2adcd3).
+, compiled Aug  4 2024 15:26:15
+Usage: ./ununpack/agent/ununpack [options] file [file [file...]]
+  Extracts each file.
+  If filename specifies a directory, then extracts everything in it.
+ Unpack Options:
+  -h     :: help (print this message), then exit.
+  -C     :: force continue when unpack tool fails.
+  -d dir :: specify alternate extraction directory. %U substitutes a unique ID.
+            Default is the same directory as file (usually not a good idea).
+  -m #   :: number of CPUs to use (default: 1).
+  -P     :: prune files: remove links, >1 hard links, zero files, etc.
+  -R     :: recursively unpack (same as '-r -1')
+  -r #   :: recurse to a specified depth (0=none/default, -1=infinite)
+  -X     :: remove recursive sources after unpacking.
+  -x     :: remove ALL unpacked files when done (clean up).
+ I/O Options:
+  -L out :: Generate a log of files extracted (in XML) to out.
+  -F     :: Using files from the repository.
+  -i     :: Initialize the database queue system, then exit.
+  -I     :: Ignore SCM Data.
+  -Q     :: Using scheduler queue system. (Includes -F)
+            If -L is used, unpacked files are placed in 'files'.
+      -T rep :: Set gold repository name to 'rep' (for testing)
+      -t rep :: Set files repository name to 'rep' (for testing)
+      -A     :: do not set the initial DB container as an artifact.
+      -f     :: force processing files that already exist in the DB.
+  -q     :: quiet (generate no output).
+  -U upload_pk :: upload to unpack (implies -RQ). Writes to db.
+  -v     :: verbose (-vv = more verbose).
+  -V     :: print the version info, then exit.
+Currently identifies and processes:
+  Compressed files: .Z .gz .bz .bz2 upx
+  Archives files: tar cpio zip jar ar rar cab
+  Data files: pdf
+  Installer files: rpm deb
+  File images: iso9660(plain/Joliet/Rock Ridge) FAT(12/16/32) ext2/ext3 NTFS
+  Boot partitions: x86, vmlinuz
+```
 
 Besides unpacking files, the ununpack program extracts meta data from containers. For example, ZIP and RPM files include meta data that is not unpacked during file extraction. The meta data is extracted to a ".meta" file. For example, happy.zip will create happy.zip.meta.
 
