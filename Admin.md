@@ -18,9 +18,7 @@ Admin pages can only be seen by users with admin rights.
 
 # 2. [Buckets](https://github.com/fossology/fossology/wiki/Admin-Buckets)
 
-
-* Duplicate Bucket Pool
-
+* [[Buckets]]
 
 # 3. [Customize - Configuration Variables](https://github.com/fossology/fossology/wiki/Customize-%E2%80%90-Configuration-Variables)
 Configuration Variables can be set here, like
