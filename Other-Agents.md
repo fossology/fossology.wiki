@@ -31,7 +31,10 @@ According to the finding and the context, check the boxes on the right side and 
 
 # 2. Keyword Agent
 
-???? I do not understand this agent ???
+* This agent works same as ECC/IPRA agents except that the findings/identifications of this agent will not be reflected in to reports.
+* This agent is added to identify/detect some important keywords specified by user in conf file.
+* It has both combined and single file view to manage/identify the components based on findings of this upload.
+ 
 ![keyword](https://github.com/fossology/fossology/assets/9692764/312737a8-738c-486e-abe5-1c2bfe5cd1c3)
 
 
