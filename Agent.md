@@ -1,5 +1,9 @@
 ## 1.1 Monk
 
-_When to do that?? and what does it do??_
+The monk license scanner is a full text license scanner searching for any license text contained in the [license-ref table](https://github.com/fossology/fossology/wiki/License-Ref-Table).
 
-![image](https://github.com/fossology/fossology/assets/9692764/7bb90c5e-d33d-4df5-9e42-87bf2c18ae0e)
+In addition to the detected license it produces a full diff output to see differences of the texts if the match is not 100%.
+
+monk is a full text license scanner.
+
+Its purpose is to look for occurrences of reference license texts in the given files.
