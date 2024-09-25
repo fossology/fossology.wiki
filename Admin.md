@@ -2,7 +2,19 @@ Admin pages can only be seen by users with admin rights.
 
 # 1. [Agent](https://github.com/fossology/fossology/wiki/Agent)
 
-* Monk
+* [[Nomos]]
+* [[Monk]]
+* [[MonkBulk]]
+* [[ReSo-(REUSE.Software)]]
+* [[Reuse clearing with reuser]]
+* [[ScanCode agent]]
+* [[Copyright]]
+* [[ECC]]
+* [[Package Agent]]
+* [[Maintenance Agent]]
+* [[Mimetype Agent]]
+* [[Buckets]]
+* [[Spasht Agent]]
 
 # 2. [Buckets](https://github.com/fossology/fossology/wiki/Admin-Buckets)
 
