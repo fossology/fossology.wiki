@@ -38,11 +38,12 @@ With this tool you will only be able to obtain a list with at maximum 2200 entri
 Jumps to the search functionality, described here: https://github.com/fossology/fossology/wiki/Search
 
 ## 3 Bucket
-??? 
+
+Displays the difference between different bucketpools, or different versions of the same pool. 
 
 ## 4 Spasht Browser
-????
-It can be searched for different occurences of a package in the system.
+
+Displays the information that is pulled from ClearlyDefined server over [REST API](https://api.clearlydefined.io/api-docs/) to FOSSology.
 
 ![image](https://github.com/fossology/fossology/assets/9692764/5f8680e4-9a90-4573-9c7e-7ecfedb59d79)
 
