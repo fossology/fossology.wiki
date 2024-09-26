@@ -1,6 +1,4 @@
-_is that valid for all?? Siemens Yammer group??, or can the variables be configurized??_
-
-![image](https://github.com/fossology/fossology/assets/9692764/11cbb52b-0eaa-4608-9ad0-6c01360e3083)
+![config1](https://github.com/user-attachments/assets/a40d5d11-e5fe-4b18-b44d-61724e904eda)
 
 Different variables to be configured:
 
@@ -27,7 +25,11 @@ URL a person goes to when they click on the logo. If you change the Logo URL, yo
 Enter your password policy:
 ![image](https://github.com/fossology/fossology/assets/9692764/77536812-4d0e-4b45-9d6c-b148f8091ea5)
 
+
+
 Token validity
+
+
 ![config6](https://github.com/fossology/fossology/assets/9692764/62e951f0-b4f2-4798-8f0c-7fe2b9001380)
 
 Add the actual Release number you have installed, to be displayed on every page.
