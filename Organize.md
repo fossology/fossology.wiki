@@ -2,7 +2,6 @@
 # 1. Folder
 Folders must be managed in this section, and cannot be created in context windows.
 
-_Can everybody manage folder???_
 
 ## 1.1 Create Folder
 
