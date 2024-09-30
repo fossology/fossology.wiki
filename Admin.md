@@ -1,6 +1,6 @@
 Admin pages can only be seen by users with admin rights.
 
-# 1. [Agent](https://github.com/fossology/fossology/wiki/Agent)
+# 1. [Agents](https://github.com/fossology/fossology/wiki/Agent)
 
 In FOSSology are various different agents for the specific use cases, like different license detection agents, copyright agents, ECC etc.
 
