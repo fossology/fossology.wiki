@@ -2,23 +2,11 @@ Admin pages can only be seen by users with admin rights.
 
 # 1. [Agent](https://github.com/fossology/fossology/wiki/Agent)
 
-* [[Nomos]]
-* [[Monk]]
-* [[MonkBulk]]
-* [[ReSo-(REUSE.Software)]]
-* [[Reuse clearing with reuser]]
-* [[ScanCode agent]]
-* [[Copyright]]
-* [[ECC]]
-* [[Package Agent]]
-* [[Maintenance Agent]]
-* [[Mimetype Agent]]
-* [[Buckets]]
-* [[Spasht Agent]]
+In FOSSology are various different agents for the specific use cases, like different license detection agents, copyright agents, ECC etc.
 
-# 2. [Buckets](https://github.com/fossology/fossology/wiki/Admin-Buckets)
 
-* [[Buckets]]
+# 2. [Buckets](https://github.com/fossology/fossology/wiki/Buckets)
+
 
 # 3. [Customize - Configuration Variables](https://github.com/fossology/fossology/wiki/Customize-%E2%80%90-Configuration-Variables)
 Configuration Variables can be set here, like
