@@ -12,7 +12,7 @@ This image replaces the fossology project logo. Image is constrained to 150px wi
 URL a person goes to when they click on the logo. If you change the Logo URL, you MUST also enter a Logo Image.
 
 ![image](https://github.com/fossology/fossology/assets/9692764/e118604e-33f2-4298-9566-f409ffd266a6)
-* Maximum Licenses to list: _?? what happens if there are more licenses, or is this the max licenses possible??_
+* Maximum Licenses to list: 
 * Characters per page in hex view: this is the maximal number of characters
 * Characters per page in text view: this is the maximal number of characters
 * Show Jobs Auto Refresh time: It is advisable to have 10 seconds.
