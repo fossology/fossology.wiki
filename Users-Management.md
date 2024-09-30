@@ -43,5 +43,5 @@ Beside changing the fields, which are described when creating a user, also REST 
 
 ![image](https://github.com/fossology/fossology/assets/9692764/0d254fa2-5553-406b-b939-2de54f36e4f5)
 
-_??What is the difference between oauth client and a new token??_
+
 
