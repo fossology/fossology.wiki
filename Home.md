@@ -65,6 +65,7 @@ But besides code, you may want to consider the following ways to support the pro
 * GSOC 2022! - Find our [[Google Summer of Code Proposals 2022]] here
 ## Using FOSSology
 
+* [User Documentation](https://github.com/fossology/fossology/wiki/User-Documentation)
 * [[Obligations management]]
 * [[FOSSology scanners in CI]]
 
