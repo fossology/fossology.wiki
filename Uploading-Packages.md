@@ -49,10 +49,12 @@ The visibility of your upload can be chosen. Either it is just the actual group 
 
 ## 1.7 Optional Analysis
 
-![image](https://github.com/fossology/fossology/assets/9692764/745003a0-bb1a-4fef-826c-127fab89448d)
+![image](https://github.com/user-attachments/assets/06753ab3-43c7-4f3b-b6a6-c9264c18b05e)
 
 * Bucket Analysis
 > Buckets are methods to classify or group license data.
+* Compatibility License Analysis, scanning for licenses compatibility
+> Checks licenses found in a file and main license and adds red highlight to treeview if licenses fail compatiblity- please check https://github.com/fossology/fossology/wiki/Compatibility-Agent/_edit
 * Copyright/Email/URL/Author Analysis
 > Scanning for all text fragments which can be relevant to copyright laws.
 * ECC Analysis
@@ -79,13 +81,13 @@ The visibility of your upload can be chosen. Either it is just the actual group 
 ## 1.8 Automated Concluded License Decider
 To support automation the auto deciders can be chosen, but only for the files they apply for. Be aware that the decisions can be wrong according to very specific license conditions in the files.
 
-
-![image](https://github.com/fossology/fossology/assets/9692764/e83c164a-11a4-4cd1-974b-b6417dbb6876)
+![image](https://github.com/user-attachments/assets/870728c0-13a8-4a1f-8575-ff15735313d2)
 
 * If the all results of the Monk and the Nomos agent match
 * if Ojos or REUSE.Software findings do not contradict with other findings
 * Bulk phrases from reused package match **(please see reuse and bulk functionality)**
 * New scanner results, i.e., In case of new license findings by scanners add 'work in progress' decision.
+* Auto conclude license file if they are of type 'License Type'. Please check https://github.com/fossology/fossology/wiki/Auto-Conclusion-Agent
 
 ## 1.9 Reuse of existing uploads
 This functionality can be used optionally if you have uploaded and cleared an earlier version of the package already.
