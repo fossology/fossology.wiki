@@ -32,3 +32,7 @@ Its purpose is to look for occurrences of reference license texts in the given f
 12. [[Buckets]]
 
 13. [[Spasht Agent]]
+
+14. Compatibility Agent
+
+15. Auto Conclusion Agent
