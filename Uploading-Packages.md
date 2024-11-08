@@ -1,7 +1,7 @@
 # General Instructions
 
 ![instructions-upload](https://github.com/fossology/fossology/assets/9692764/802c42fd-c4ef-43a1-bd06-699035a96d5d)
-Please check also the agent User documentation to better understand the different agents: https://github.com/fossology/fossology/wiki/Auto-Conclusion-Agent
+Please check also the agent User documentation to better understand the different agents: https://github.com/fossology/fossology/wiki/Agent
 
 
 # 1. Uploading a file
