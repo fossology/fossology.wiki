@@ -33,6 +33,6 @@ Its purpose is to look for occurrences of reference license texts in the given f
 
 13. [[Spasht Agent]]
 
-14. Compatibility Agent
+14. [Compatibility Agent](https://github.com/fossology/fossology/wiki/Compatibility-Agent/_edit)
 
-15. Auto Conclusion Agent
+15. [Auto Conclusion Agent](https://github.com/fossology/fossology/wiki/Auto-Conclusion-Agent)
