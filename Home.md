@@ -47,6 +47,14 @@ But besides code, you may want to consider the following ways to support the pro
 * Write documentation
 * Submit issues about what you found about it
 
+
+## Using FOSSology
+
+* [User Documentation](https://github.com/fossology/fossology/wiki/User-Documentation)
+* [[Obligations management]]
+* [[FOSSology scanners in CI]]
+* [Release Change Log](https://github.com/fossology/fossology/blob/master/CHANGELOG.md)
+
 ## Get Started with Development
 
 * [[Download Source via Git]]
@@ -63,11 +71,7 @@ But besides code, you may want to consider the following ways to support the pro
 * GSOC 2020! - Find Our [[Google Summer of Code Proposals 2020]] here
 * GSOC 2021! - Find Our [[Google Summer of Code Proposals 2021]] here
 * GSOC 2022! - Find our [[Google Summer of Code Proposals 2022]] here
-## Using FOSSology
 
-* [User Documentation](https://github.com/fossology/fossology/wiki/User-Documentation)
-* [[Obligations management]]
-* [[FOSSology scanners in CI]]
 
 ## Administration of FOSSology
 
