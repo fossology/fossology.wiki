@@ -82,7 +82,7 @@ When an error has occurred, REST API will try to return an informative payload i
 FOSSology uses JWT tokens for secure authentication of each request. The users can generate new token from two ways.
 
 1. Using the UI
-    The user, once logged in, can navigate to Admin -> Edit User and found the space to generate/retrieve/revoke JWTs.
+    The user, once logged in, can navigate to Admin -> Users -> Edit User Account and found the space to generate/retrieve/revoke JWTs.
 ![PersonalAccessToken](https://www.fossology.org/wp-content/uploads/sites/39/2019/04/RESTAPI-interface-screenshot-1024x704.png)
 1. Using a POST request
     Users can also generate new tokens by sending a new POST request to `/tokens` from where, their request is validated and a new token is returned.
