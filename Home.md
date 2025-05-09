@@ -29,7 +29,7 @@ The following table lists the main sources of information as well as the main wa
 | Organisers mailing list | fossology-steerign@fossology.org | to reach persons who are involved into organisation of the project |
 | Slack Channel | https://fossology.slack.com/ | the main chat spot |
 | Slack Channel Invitation Link | [Sharable join link to join](https://join.slack.com/t/fossology/shared_invite/enQtNzI0OTEzMTk0MjYzLTYyZWQxNDc0N2JiZGU2YmI3YmI1NjE4NDVjOGYxMTVjNGY3Y2MzZmM1OGZmMWI5NTRjMzJlNjExZGU2N2I5NGY) | that should bring you in |
-| Community meeting | [MS Teams](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MDA1Y2EwM2UtY2NmOS00ZmRkLTg5YzItMGY4YzRhZDJkM2Uz%40thread.v2/0?context=%7b%22Tid%22%3a%2238ae3bcd-9579-4fd4-adda-b42e1495d55a%22%2c%22Oid%22%3a%227f1979f2-e3e3-40d0-8a77-bcef842abf7e%22%7d), Get [.ics calendar](https://lists.fossology.org/g/fossology-devel/attachment/3163/0/none) or [here](https://lists.fossology.org/g/fossology-devel/message/3177) | Alternative Thursdays at 10:30 CET, everyone is invited |
+| Community meeting | [MS Teams](https://teams.microsoft.com/l/meetup-join/19%3ameeting_ZDBmNGViZTQtYWJjYS00NTUwLTlhNzMtZTEwNjdlMmRiZTFh%40thread.v2/0?context=%7b%22Tid%22%3a%2238ae3bcd-9579-4fd4-adda-b42e1495d55a%22%2c%22Oid%22%3a%227f1979f2-e3e3-40d0-8a77-bcef842abf7e%22%7d), Get [.ics calendar](https://lists.fossology.org/g/fossology-devel/attachment/3181/0/) or [here](https://lists.fossology.org/g/fossology-devel/message/3181) | Alternative Thursdays at 10:30 CET, everyone is invited |
 | IRC | Yes, there is a channel on IRC ... | not sure if it still used |
 
 ## Contribute to FOSSology
