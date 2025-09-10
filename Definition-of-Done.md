@@ -30,7 +30,7 @@ The definition of done helps to set a common understanding for solving a ticket.
   * in the Githuib Wiki-Section if you have done something new
 
 * **Review**
-  * Code style
+  * Code style (gross violations, note that most is or should be covered by formatters)
   * DoD items reached
   * Design / architecture issues
   * Upstream / fossology community contribution suitability
