@@ -161,6 +161,49 @@ switch(rc)
   }
 DBclose(DB);
 ```
+### FOSSology's Database Configuration requiring SSL
+This document explains how to configure FOSSology to connect to PostgreSQL
+databases using SSL/TLS encryption. This is particularly useful for:
+- Azure Database for PostgreSQL
+- Amazon RDS for PostgreSQL
+- Google Cloud SQL for PostgreSQL
+- Self-hosted PostgreSQL with SSL enabled
+
+**Configuration Steps**
+
+1. Locate your Db.conf file
+   The file is typically located at: `/usr/local/etc/fossology/Db.conf`
+
+2. Edit `Db.conf` to add SSL parameters
+
+```ini
+dbname=fossology;
+host=myserver.postgres.database.azure.com;
+user=myuser@myserver;
+password=mypassword;
+client_encoding=utf8;
+sslmode=require;
+```
+
+3. For additional security with certificate verification:
+    - Add to Db.conf
+        ```ini
+        sslmode=verify-full;
+        sslrootcert=/path/to/azure-root-ca.pem;
+        ```
+
+4. For environments requiring client certificate authentication:
+    - Update DB.conf with extra configurations:
+        ```ini
+        sslmode=verify-full;
+        sslcert=/path/to/client-cert.pem;
+        sslkey=/path/to/client-key.pem;
+        sslrootcert=/path/to/root-ca.pem;
+        ```
+
+**Note**: 
+1. `sslmode` has several modes supported, For more information: [SSL Mode Descriptions](https://www.postgresql.org/docs/current/libpq-ssl.html#LIBPQ-SSL-PROTECTION)
+2. Postgres Expects the Certificate files at a certain location for the discovery. For more please refer this: [SSL Client File Usage](https://www.postgresql.org/docs/current/libpq-ssl.html#LIBPQ-SSL-FILEUSAGE)
 
 ### Test Applications
 
