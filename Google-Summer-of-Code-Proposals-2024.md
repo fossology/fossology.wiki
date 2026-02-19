@@ -160,6 +160,8 @@ The existing scheduler design is causing new issues which need to be addressed. 
 | Preferred contributor | Professional |
 | Skills needed | C/C++, Go, any fast language |
 
+Outcome from GSoC for [scheduler Project](https://github.com/fossology/fossology/pull/2819)
+
 ### Debian packaging for Debian repository
 
 **Goal**: Improve Debian packaging and make it acceptable for APT
