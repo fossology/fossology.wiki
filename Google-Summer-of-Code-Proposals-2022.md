@@ -236,6 +236,7 @@ Clearly defined is a project for collecting metadata about published software. T
 - API Docs -- https://api.clearlydefined.io/api-docs/#/curations/patch_curations
 - Discord -- http://discord.gg/wEzHJku
 - Twitter -- http://twitter.com/clearlydefd
+- PR out come -- https://github.com/fossology/fossology/pull/2261 (Not merged)
 
 The spasht agent is already pulling the data from ClearlyDefined, following enhancements are required:
 - Fetch the main license of the package.
