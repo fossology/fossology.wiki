@@ -205,6 +205,9 @@ It is configured to use [gbp](https://honk.sigxcpu.org/piki/projects/git-buildpa
   - https://github.com/fossology/fossology/pull/2633
   - https://github.com/fossology/fossology/pull/2634
   - https://github.com/orgs/fossology/projects/2/views/2
+  - Not Merged: https://github.com/fossology/fossology/pull/2834
+  - Not Merged: https://github.com/fossology/fossology/pull/2830
+  - Not Merged: https://github.com/fossology/fossology/pull/2830
 
 | Category | Rating |
 | :-- | :-- |
