@@ -1,12 +1,14 @@
-Depending on the chosen folder, the list of available folders vary a little. Here all mentioned folders are listed and described.
+Depending on the chosen folder, the list of available options in the menu bar of an upload vary a little. Here all mentioned folders are listed and described.
 
 ## 1 Export Lists
+
+Open **Export List** in the menu bar of an upload.
 
 ### License List
 
 With this option, all license and copyright findings and conclusions of a package can be downloaded.
 
-![image](https://github.com/fossology/fossology/assets/9692764/873a0208-8b20-4dad-bbdc-64cffd9b218d)
+[[img/options/license-list.png|alt=image]]
 
 1. It can be chosen, which results should be included in the export by checking the different agents.
 2. If subdirectories shall not be included, please check.
@@ -26,13 +28,13 @@ With this tool you will only be able to obtain a list with at maximum 2200 entri
 
 #### Copyright List
 
-![image](https://github.com/fossology/fossology/assets/9692764/ec52fa3f-6646-4159-b6a4-207865c10e8f)
+[[img/options/copyright-list.png|alt=image]]
 
-1. Choose, if the coprights of all files or only the files without licenses shall be shown.
+1. Choose, if the copyrights of all files or only the files without licenses shall be shown.
 2. Exclude file and folders with a specific string like 'test' or 'mac'.
 3. Choose if you want to download the information in a csv file. If this is not checked, the result is shown on the bottom of the page.
 
-![image](https://github.com/fossology/fossology/assets/9692764/5992f929-4904-4c50-9f07-2a29513d9470)
+[[img/options/copyright-result.png|alt=image]]
 
 ## 2 Search
 Jumps to the search functionality, described here: https://github.com/fossology/fossology/wiki/Search
@@ -64,11 +66,12 @@ Displays all information of a package, like
 * name
 * time
 * uploader
+* the user it is assigned to, and the clearing duration
 * size
 * checksums
 * IDs
 
-![Info-file](https://github.com/fossology/fossology/assets/9692764/c43e5242-632b-4dcd-84ea-6c88b86edd63)
+[[img/options/info.png|alt=Info-file]]
 
 ## 7 Refresh
-Ís refreshing the page
+The menu bar of an upload no longer has a Refresh link. Reload the page in your browser instead.

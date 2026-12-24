@@ -1,19 +1,21 @@
-Many maintenance jobs can be started from the UI.
+Many maintenance jobs can be started from the UI, in **Admin > Maintenance**. The page shows when the last maintenance job ran. More details are on the [[Maintenance-Agent]] page.
 
-![image](https://github.com/fossology/fossology/assets/9692764/66f2d4e7-be2d-4c40-bd94-e941e15775c4)
+[[img/maint/maintenance.png|alt=image]]
 
 * Run all non slow maintenance operations: 
-  * This option will run all the maintenance jobs except: Reindexing, vaccum, removing orphaned files.
+  * This option will run: Validate folder contents, Remove uploads with no pfiles, Normalize priority, Remove orphaned temp tables, Vacuum Analyze and Remove orphaned log files.
 * Run all maintenance operations:
-  * This option will run all the maintenance jobs that are listed here.
+  * This option will run the jobs above plus Remove orphaned files from the repository, Reindexing and Remove orphaned rows from database. It does not remove orphaned gold files, expired tokens or older gold and log files; check these separately.
 * Validate folder contents:
+  * Removes folder entries that point to deleted uploads, and folders that are in no parent folder.
 * Remove orphaned gold files:
   * Use this option to remove all the gold files that are not more associated with any upload.
 * Remove orphaned rows from the database
   * Use this option to remove all the database extras which doesn't have any file information.
 * Remove orphaned log files from the system
   * Use this option to remove all the log files that are not more associated with any upload.
-* Normalize pirority:
+* Normalize priority:
+  * Renumbers the clearing priorities of the uploads (the order of the uploads in the Browse list of a group).
 * Remove uploads with no pfiles:
   * Removes uploads where there is not a single file attached to it.
 * Remove expired personal access tokens

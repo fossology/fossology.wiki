@@ -8,7 +8,7 @@ Maintaining obligations in the FOSSology system and linking them with the corres
 
 Using the menu `Admin->Obligation Admin->Add Obligation` you will access this form:
 
-[[https://user-images.githubusercontent.com/11165188/27642496-3d835ea4-5c1f-11e7-96a7-6005f2ca9535.png]]
+[[img/oblig/add.png|alt=Add Obligation]]
 
 Here is an explanation of the different fields proposed in this page:
 
@@ -20,7 +20,7 @@ Here is an explanation of the different fields proposed in this page:
 | Obligation Text | The complete description text for the obligation as defined by your legal department. This text must be unique across all obligations. | Free text | x |
 | Level of attention this obligation should raise in the clearing process | Depending on your interpretation of the license text, the obligation can be rated with different level of criticality, this field can help you classify the legal statements according to four colours. | `green`, `white`, `yellow` or `red` | |
 | Does this obligation apply on modified source code? | Some license statement only concerns modification applied on the original version of the software. | `yes` or `no` | |
-| Associated Licenses | List of licenses this obligation applies on. The most commonly used licenses share equivalent statements like for example "Redistributions in binary form must reproduce the above copyright notice" from the 2-clause BSD license. Linking common obligation texts with several relevant licenses is the key to simplify obligations management in your clearing process. | License short names used in FOSSology | x |
+| Associated Licenses (conclusions) | List of licenses this obligation applies on. The most commonly used licenses share equivalent statements like for example "Redistributions in binary form must reproduce the above copyright notice" from the 2-clause BSD license. Linking common obligation texts with several relevant licenses is the key to simplify obligations management in your clearing process. | License short names used in FOSSology | x |
 | Associated candidate Licenses | List of candidate licenses this obligation applies on. | License short names used in FOSSology | |
 | Comment | Add any further information to this obligation. | Free text | |
 | Text Updatable | Prevent obligations from being changed unexpectedly. | `yes` or `no` | x |
@@ -34,10 +34,10 @@ Managing obligations can be performed either using the UI explained in the forme
 To create a first version of the obligations table:
 * enter some sample data on the page `Admin->Obligation Admin->Add Obligation`
 * press the button "Add obligation" and you will be redirected to the obligations' selection page
-* from the menu `Admin->Obligation Admin->Export CSV` you will have access to the export function
+* from the menu `Admin->Obligation Admin->CSV Export` you will have access to the export function (`JSON Export` gives the same as JSON)
 * use the export CSV table to fill up the data offline
-* import your changes back in FOSSology using the menu `Admin->Obligation Admin->Import CSV`.
+* import your changes back in FOSSology using the menu `Admin->Obligation Admin->Obligation Import` (CSV or JSON).
 
 # Generate the list of Obligations for one upload component
 
-> [Work-In-Progress]
+The unified report lists the obligations of the licenses concluded in the upload. On the [[Conf Page]] (tab "Obligations in Unified Report") you can leave single licenses out of an obligation.

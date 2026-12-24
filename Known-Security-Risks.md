@@ -20,8 +20,20 @@ To mitigate the risks, we have taken the following precautions and recommend the
  RewriteRule ^.*$ - [F]
 ```
 * Sensitive data submissions should be limited to internal server instances.
-* Discuss with your legal council the implications of distributing software via this system.
+* Discuss with your legal counsel the implications of distributing software via this system.
 
 ## Security Contact
 
 Should you come across any known or potential security risks, please contact **fossology-devel@fossology.org**. Be sure to provide enough information so that we can reproduce and validate the risk. We take security very seriously. However, there are not many of us so it may take a few days for us to respond (especially on weekends and holidays). Thank you for your understanding and reporting efforts.
+
+## Settings to review
+
+In **Admin > Customize**:
+
+* **Access rights required to download source code**: who may download uploaded files.
+* **Whitelist for serverupload** and **List of allowed hosts for serverupload**: limit **Upload from Server** to trusted folders and hosts.
+* **Max token validity**: keep REST API tokens short-lived, and give tokens only the scope needed.
+* **Allowed origins for REST API**: avoid `*` unless the API must be called from any web site.
+* **Password policy**: switch it on for local accounts, or use [[OpenID-Connect-authentication-configuration]].
+
+Also change the default database password (see [[Configuration-and-Tuning]]).

@@ -7,13 +7,13 @@ Also other licenses require acknowledgements.
 They can be created in this place and can be chosen in the [License Clearing File View](https://github.com/fossology/fossology/wiki/Deciding-on-Licenses), when deciding on a license.
 The acknowledgements are available for all users in all groups.
 
-![image](https://github.com/fossology/fossology/assets/9692764/6fcbc022-ab7e-45ed-b823-a086d88db712)
+[[img/licadmin/acknowledgements.png|alt=image]]
 
 # 2. Add License
 
 The licenses, which are added here, will be used mainly by the Monk agent or can be chosen manually.
 
-![image](https://github.com/fossology/fossology/assets/9692764/55c1b3bb-3566-46c1-a969-5db9df5a9aa9)
+[[img/licadmin/add-license.png|alt=image]]
 
 * Active: yes or no, standard is yes. But a license can be deactivated later
 * Checked: yes or no, standard is no. Since a correct license is the core of license compliance, there should be a 4 eye validation of an authorized person.
@@ -27,6 +27,7 @@ The SPDX-ID is used in the reports.
   * Reference License: will be used mainly by the Monk agent.
   * Nomos: created by Nomos
   * Unconcrete License: created outside the tool
+* License type: e.g. Permissive or Strong Copyleft. The choices are set in the variable 'License Types' in **Admin > Customize**. Used by the [[Compatibility-Agent]] and the [[Auto-Conclusion-Agent]].
 * URL: of the license
 * Public Notes: any publicly interesting note
 * Conclusion: what will be concluded by the Monk agent
@@ -40,31 +41,38 @@ The SPDX-ID is used in the reports.
 
 # 3. CSV Export all
 Exports all licenses in a CSV file with the following fields:
-shortname,fullname,spdx_id,text,parent_shortname,report_shortname,url,notes,source,risk,group,obligations
+shortname,fullname,spdx_id,licensetype,text,parent_shortname,report_shortname,url,notes,source,risk,group,obligations
+
+**JSON Export All** exports the same licenses as a JSON file.
 
 # 4. CSV Export Marydone 
-These are all licenses and candidate licenses with merge request.
+These are all licenses and candidate licenses with merge request. **JSON Export Marydone** does the same as a JSON file.
 
-# 5. CSV Import
-Import a CSV file, with the specific license informations, without the specific obligations. They must be uploaded in the obligation section.
+# 5. License Import
+Import a CSV or JSON file, with the specific license informations, without the specific obligations. They must be uploaded in the obligation section.
 
-![image](https://github.com/fossology/fossology/assets/9692764/97d995bb-f596-458c-a215-8d11980cf912)
+If the variable 'LicenseDB API base URI' is set in **Admin > Customize** (it has a default value), this page imports from a LicenseDB server instead, and the file upload is not shown. Clear the variable to import a file.
+
+[[img/licadmin/import-licensedb.png|alt=Import from LicenseDB]]
+
+[[img/licadmin/import-file.png|alt=image]]
 
 # 6. Candidates
 
 NOTE: Candidate licenses can be only used in your selected group.
 
-![screenShot54](https://user-images.githubusercontent.com/10155976/195017055-2225f223-9c6d-4135-b487-b2ae131e6e29.PNG)
+[[img/licadmin/advice-list.png|alt=screenShot54]]
 
 With reference to above screenshot.
 
-1. Go to organize -> Licenses page in menu to list all the candidate licenses.
+1. Go to organize -> Licenses page in menu to list all the candidate licenses of your group.
 2. Click "New License" button to add a new candidate license.
 
-![screenShot55](https://user-images.githubusercontent.com/10155976/195017592-47384b78-e4fd-4b4e-8da0-a5b43fba4499.PNG)
+[[img/licadmin/candidate-new.png|alt=screenShot55]]
 
 With reference to above screenshot.
 
+0. Add the SPDX ID, if the license has one -> not mandatory.
 1. Add license short-name(new license you wish to add into FOSSology database).
    ```
    ex: GPL-2.0-or-later
@@ -94,11 +102,15 @@ With reference to above screenshot.
    ```
 6. Check on merge request if you wish to add this license to actual license table. then save.
 
+Admins see the candidates with merge request in **Admin > License Admin > Candidates**, where they can edit, merge or delete them.
+
+[[img/licadmin/candidates.png|alt=Admin License Candidates]]
+
 # 7 License Administration
 
 Here Licenses can be managed and maintained, but not added.
 
-![License-managment](https://github.com/fossology/fossology/assets/9692764/1cd08343-525b-45c4-a5fe-9b928aca7d69)
+[[img/licadmin/select-license.png|alt=License-managment]]
 
 You can search for license families, like e.g. GPL, when they are managed in your licenses.
 Licenses can be checked (reviewed) or not, which can also be chosen in the search.
@@ -123,8 +135,8 @@ These fields can also be searched individually
 For licenses 'Standard Comments' can be added. 
 This makes sense for example for unspecified licenses, which are concluded automatically.
 
-![License comments](https://github.com/fossology/fossology/assets/9692764/9ef6f2d6-fcb2-449a-9fcb-9f3434538f0e)
+[[img/licadmin/std-comments.png|alt=License comments]]
 
+# 9 Compatibility Rules
 
-
-
+**Compatibility Rules** manages the rules of the [[Compatibility-Agent]]. **Rules Export** and **Rules Import** save and load these rules as a YAML file.

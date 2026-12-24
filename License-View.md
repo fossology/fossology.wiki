@@ -2,14 +2,14 @@
 
 ### File and License View
 
-![browse](https://github.com/user-attachments/assets/0986ec5b-3da6-4576-9d44-0cfef29e2fa4)
+[[img/license/license-browser.png|alt=browse]]
 
 
 * 1 The User you are logged in with and the chosen group.
 
-* 2 Folder ans subfolders you are currently seeing
+* 2 Folder and subfolders you are currently seeing
 
-* 3 The different Folders in the Browser View, wich are explained in the License Clearing _(to be linked_).
+* 3 The different Folders in the Browser View, which are explained in the License Clearing, see [[License-Compliance-Clearing]].
 
 * 4 Different views to be selected, like number of entries, tree view or flat view
 
@@ -17,18 +17,18 @@
 
 * 6 Files and Folders, which can be sorted
 
-* 7 Search results of the different scanners. The field can contain several licenses.
+* 7 Search results of the different scanners. The field can contain several licenses. The letters in the header say which scanner found a license (N nomos, M monk, Nk ninka, I report import, O ojo, Sc ScanCode, Sp spasht, Rs REUSE, So SCANOSS).
 
 * 8 Decisions on the licenses per file or folder. The field can contain several licenses.
 
-* 9 Clearing status of the file and the checkbox to search just files with and clearing status 'open'. 
+* 9 Clearing status of the file and the checkbox to search just files with and clearing status 'open'. Colors: green cleared, red not cleared, grey no decision and only No_license_found, yellow 'To be discussed', red-green 'Do not use' or 'Non functional', orange work in progress (WIP).
 
 * 10 Number licenses found in a file or folder. 
   * Cleared: number of files with a license decision
   * Open: number of files without a license decision
   * Total: Number of total files
 
-* 11 Actions to perform clearing decisions based on folder structures. This is described in the license clearing Section (to be linked)
+* 11 Actions to perform clearing decisions based on folder structures (Tag, Edit, Bulk, and 'Edit Decisions' in the menu at the top of the column). This is described in [[License-Clearing-several-files-or-folders]]
 
 * 12 License View
 All licenses which are found by the Scanners are listed here.
@@ -40,7 +40,7 @@ Table contents:
 
 Below the table you find the sum of all licenses. There can be different pages of licenses, depending how many licenses you chose to show in the table.
 
-![image](https://github.com/fossology/fossology/assets/9692764/4d3ab62b-509e-4be3-9fb3-b47c42ba3826)
+[[img/license/summary.png|alt=image]]
 
 * Summary of License Decisions
   * Number of Unique Licenses  in the number of file 
@@ -50,15 +50,15 @@ Below the table you find the sum of all licenses. There can be different pages o
 
 * REUSE Standard report
 
-![image](https://github.com/fossology/fossology/assets/9692764/e4e4a864-c233-453d-93b8-c36537f4a818)
+[[img/license/reuse-report.png|alt=image]]
 
-Results of the REUSE agent.**???**
+Compares the licenses of the upload with the license files it ships, as the [REUSE](https://reuse.software/) specification asks: declared licenses (files in `LICENSES/`, and a root `LICENSE` file), used, unused and missing licenses, next to the edited results.
 
 * Scanner Information
 
-![image](https://github.com/fossology/fossology/assets/9692764/89f4402b-2edc-4d09-bc39-ff87e9e73daa)
+[[img/license/scanner-details.png|alt=image]]
 
-Information about the Agents wich did run on your package. Here also the Schedulers can be started to run an agent in addition.
+Information about the Agents which did run on your package. Here also the Schedulers can be started to run an agent in addition.
 
 
 # 3. Views
@@ -66,22 +66,22 @@ Information about the Agents wich did run on your package. Here also the Schedul
 ### Tree View
 By default, you see the tree view, e.g., all files and directories which are in the browsed path. The results are ordered by the adj2nest agent, hence directories come first and all files follow in alphabetically order. Directories are displayed in bold font. 
 
-![image](https://github.com/fossology/fossology/assets/9692764/34a10cdc-5448-43a7-bcfb-98b9d42845b3)
+[[img/license/tree-view.png|alt=image]]
 
 ### Flat View
 
 You can switch to flat view to see all plain files that are anywhere in the browsed path, e.g., also the files in subpaths. The results are sorted alphabetically hiding the nested structure.
 
-![image](https://github.com/fossology/fossology/assets/9692764/f7ede9f0-7852-465c-b351-8c07bc487c5a)
+[[img/license/flat-view.png|alt=image]]
 
 Select the number of entries you want to see.
 
-![image](https://github.com/fossology/fossology/assets/9692764/f1ac0d1f-3734-4fc8-ab82-8592db8d4c21)
+[[img/license/display-entries.png|alt=image]]
 
 
-Filter by the the conclusion status. To see all files, where the license is not concluded yes, check the **Open** checkbox.
+Filter by the the conclusion status. To see all files, where the license is not concluded yet, check the **Open** checkbox.
 
-![image](https://github.com/fossology/fossology/assets/9692764/72ee7557-acfd-47d7-8f43-88ee9f145c71)
+[[img/license/open-filter.png|alt=image]]
 
 
 # 4. Search
@@ -89,46 +89,46 @@ Filter by the the conclusion status. To see all files, where the license is not 
 ### Unqualified search
 Enter a string in the search field, so files and directories starting with this string will be visible. 
 
-![image](https://github.com/fossology/fossology/assets/9692764/39b81304-cc3f-491d-a556-e75b56660177)
+[[img/license/search-t.png|alt=image]]
 
 This is equivalent to a search with the qualifier head, e.g., **head:t** yield the same selection.
 
-![image](https://github.com/fossology/fossology/assets/9692764/274b1b20-6563-4967-a7f1-e62402864ea1)
+[[img/license/search-head.png|alt=image]]
 
 ### Searching for Extensions
 
 You can use the qualifier **ext** to filter for file extensions. Note that the full extension must match, hence "ext:c" won't find class files.
 
-![image](https://github.com/fossology/fossology/assets/9692764/0b5c2d3f-9a02-4956-9b67-8479218d1fcd)
+[[img/license/search-ext.png|alt=image]]
 
 
 ### Sorting of files
 
 please click the sort button on the left side.
 
-![image](https://github.com/fossology/fossology/assets/9692764/2cd0b081-c42e-4a39-b576-1dbc22c310d8)
+[[img/license/sort-files.png|alt=image]]
 
 
 ### Searching by licenses
 
 In the license field on the right side you can click on the license and will see all files with this specific license.
 
-![image](https://github.com/fossology/fossology/assets/9692764/333860c5-ff52-4144-8751-2a92c4c6672c)
+[[img/license/click-license.png|alt=image]]
 
 The same you can achieve by choosing the specific license in the pulldown menu.
 Here you can search for licenses which are found by the scanners (left) or licenses which are concluded already (right).
 
-![image](https://github.com/fossology/fossology/assets/9692764/9e0881c2-b89e-4846-92c3-ed3509074d35)
+[[img/license/filter-scan.png|alt=image]]
 
 To see all findings and conclusions, select **filter for edited results**.
 
-![image](https://github.com/fossology/fossology/assets/9692764/ea78d3b7-8391-41b2-8ea0-16733eb46d70)
+[[img/license/filters.png|alt=image]]
 
 ### Searching a license
 
 In the license search field you can search for example for **GPL** and will see all GPL findings.
 You can also sort the license view.
 
-![image](https://github.com/fossology/fossology/assets/9692764/7c74f2cf-ab70-4c9b-93a7-4e59b1c844f2)
+[[img/license/license-search.png|alt=image]]
 
 

@@ -1,27 +1,29 @@
-The Compatibility Agents supports you to autodetect license incompatiblities.
+The Compatibility Agents supports you to autodetect license incompatibilities. Schedule it as "Compatibility License Analysis" when uploading or in **Jobs > Schedule Agents**.
 
-There are several License incomaptiblity matrixes available to understand license incompatiblities like https://www.osadl.org/html/CompatMatrix-noexpl.html from OSADL.
-The agent checks the license found in the file and compares it with the main license. It will highlight the incompatiblity finding in red in the tree view.
+There are several License incompatibility matrixes available to understand license incompatiblities like https://www.osadl.org/html/CompatMatrix-noexpl.html from OSADL.
+The agent checks the licenses found in a file against each other and against the main license. It will highlight the incompatible license in red in the License Browser.
 
-### Compatiblity Rules
+### Compatibility Rules
 License incompatibilities are managed via the license compatibility rules by admins.
 
-**License - License Admin - Compatiblity rules**
+**Admin - License Admin - Compatibility Rules**
 
-![image](https://github.com/user-attachments/assets/b2db8cb2-ec65-4a00-aa0b-88a6a6d9cee7)
+[[img/compat/rules.png|alt=image]]
 
 There must be at least one entry in the 'First' and 'Second' fields.
 So either you can choose a First license and a Second license and make the compatible or incompatible.
 
-![image](https://github.com/user-attachments/assets/4a5cc094-e493-42c1-b2f1-a19063150318)
+[[img/compat/rule-licenses.png|alt=image]]
 
 Or you can choose 'License Types' which are compatible or incompatible.
 Or you can mix both.
 
-![image](https://github.com/user-attachments/assets/5b3de8cd-9420-4fc3-ab1c-e0863042bb26)
+[[img/compat/rule-types.png|alt=image]]
 
 In this case, the 2nd entry overwrites the first entry just for the compatibility of GPL-2.0-only with itself.
 As soon as a specific license is mentioned it overwrites the more general rule.
+
+A rule with no license and no license type sets the default result. Without such a rule, licenses that no rule covers are treated as incompatible.
 
 ### Setting License Types: 
 
@@ -31,14 +33,14 @@ Please check the setting of license types to understand how to set them.
 
 There you find the variable 'License Types'.
 
-![image](https://github.com/user-attachments/assets/2b720065-ab9c-4605-a390-f24b6d0d28f7)
+[[img/compat/license-types.png|alt=image]]
 
 You can enter any value, which is helpful for the purpose of auto conclusion.
 
-This value must selected in the license management aftwords.
+This value must be selected in the license management afterwards.
 
 **Admin - License Admin - Select License/Create License**
 
-![image](https://github.com/user-attachments/assets/8ddab513-5225-4ac1-811c-22a298f58f74)
+[[img/compat/license-form.png|alt=image]]
 
 

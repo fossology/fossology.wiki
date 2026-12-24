@@ -1,4 +1,4 @@
-This page is a near duplicate of [Creating_and_Using_Bucketpools](http://www.fossology.org/projects/fossology/wiki/Creating_and_Using_Bucketpools). This should be cleaned up.
+This page is a near duplicate of the page Creating_and_Using_Bucketpools on the old fossology.org site, which is no longer online.
 
 # Creating Bucket Pools
 
@@ -6,7 +6,7 @@ Buckets are methods to classify, or group, data for reports. Introduced in v1.2,
 
 Although license classification was the original requirement, buckets are not limited to classifying licenses. For example, if one wants to report files by copyright holder, or by file type, or files without my copyright, or by any other data you have access to, you can.
 
-As introduced in v1.2, there is no FOSSology user interface to create bucket pools, bucket definitions, scripts, or anything else you need. The purpose of this page is to explain how to create these files and database records.
+As introduced in v1.2, there is no FOSSology user interface to create bucket pools, bucket definitions, scripts, or anything else you need. The purpose of this page is to explain how to create these files and database records. To copy an existing pool as a new version, use **Admin > Buckets > Duplicate Bucketpool**, see [[Admin-Buckets]].
 
 ## Bucket Pools
 
@@ -40,12 +40,17 @@ A bucket pool is a set of bucket definitions. The first step in creating a bucke
     <td>char(1)</td>
     <td>'Y' if bucketpool can be used, 'N' if the results of this bucket pool are to be ignored. This is a quick way to hide results and make sure no one uses this pool</td>
   </tr>
+  <tr>
+    <td>description</td>
+    <td>text</td>
+    <td>Description of the bucket pool</td>
+  </tr>
 </table>
 
 
 It is important to add a new bucketpool record with an incremented version when you change any bucket definition for this pool. Internally, only the bucketpool_pk is used to identify a bucket, but the version is displayed to help users know which version is the latest.
 
-All bucket results are tagged with the bucket agent_pk and bucketpool_pk. This allows multiple sets of bucket data for a given upload. Because of this, one could write a user interface that displays the difference between different different bucketpools, or different versions of the same pool. The immediate benefit to having a new set of results with each change in bucket agent or bucket pool is that bucket url's are persistent. If you give someone a url with results from bucketpool 1, then you create a new version (bucketpool 2) then the old url will continue to give the same results as before. By default, the latest bucket results are displayed.
+All bucket results are tagged with the bucket agent_pk and bucketpool_pk. This allows multiple sets of bucket data for a given upload. Because of this, one could write a user interface that displays the difference between different bucketpools, or different versions of the same pool. The immediate benefit to having a new set of results with each change in bucket agent or bucket pool is that bucket url's are persistent. If you give someone a url with results from bucketpool 1, then you create a new version (bucketpool 2) then the old url will continue to give the same results as before. By default, the latest bucket results are displayed.
 
 The bucket_ars table is an audit trail recording each time the bucket agent is run. This audit trail is also used by the bucket agent to determine if it should run. That is, if the bucket agent sees that it already successfully processed the same repository data with the same bucketpool_pk, bucket agent_pk, and nomos license scanner agent_pk, then it will refuse to run it again and a message to that effect will be written to the fossology log file.
 
@@ -78,7 +83,7 @@ The bucket_def table defines the rules (buckets) for a given bucketpool.
   </tr>
   <tr>
     <td>bucket_name</td>
-    <td>test</td>
+    <td>text</td>
     <td>Name of bucket</td>
   </tr>
   <tr>

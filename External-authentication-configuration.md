@@ -7,7 +7,7 @@ The idea is to rely on an external service to authenticate users within Fossolog
 ## General workflow
 1. Apache is configured to redirect unauthenticated users to an authentication provider (anything supported by an Apache module: OIDC, LDAP, etc.)
 1. The Apache module injects the authentication information in environment variables, that can be retrieved by the Fossology web pages.
-   - the exact variable names and content will depend on you Apache configuration and authentication provider.
+   - the exact variable names and content will depend on your Apache configuration and authentication provider.
    - see configuration below.
 1. Fossology reads this info through environment variables and authenticates the user.
 
@@ -153,3 +153,4 @@ Example in shibboleth2.xml:
     </RequestMapper>
 ```
 
+For OpenID Connect without an Apache module, see [[OpenID-Connect-authentication-configuration]].

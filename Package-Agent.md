@@ -1,3 +1,5 @@
+The package agent (pkgagent) reads the metadata of rpm and deb packages in an upload (name, version, vendor, license field, dependencies and more). The results are shown in the Info view of the package file. Run it with 'Package Analysis' on the upload page.
+
 ```
 ./pkgagent -h
 
@@ -14,6 +16,8 @@ Usage: ./pkgagent [options] [file [file [...]]
 file :: if files are rpm package listed, display their package information.
 
 no file :: process data from the scheduler.
+
+-V :: print the version info, then exit.
 ```
 
 <table>
@@ -46,7 +50,7 @@ no file :: process data from the scheduler.
   </tr>
   <tr>
     <td>3.</td>
-    <td>./pkgagent -c /tmp/fossology/ -C -v ~markd/public_html/CUnit-2.1.2-7.fc15.src.rpm</td>
+    <td>./pkgagent -c /tmp/fossology/ -C -v /path/to/CUnit-2.1.2-7.fc15.src.rpm</td>
     <td>had to use -v, works fine</td>
   </tr>
   <tr>

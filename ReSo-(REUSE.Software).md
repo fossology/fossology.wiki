@@ -22,11 +22,11 @@ Extract of the specification: https://reuse.software/spec/#comment-headers
        - REUSE.Software Analysis -> will also trigger a scan with Ojo agent
    - Automatic Concluded License Decider, based on
        - ... scanners matches if Ojo or REUSE.Software findings are no contradiction with other findings
-2. Ojo agent detects licenses for file `foobar.jpg.license`
-3. The ReSo agent detects the link between `foobar.jpg` and `foobar.jpg.license`, and applies the same license to `foobar.jpg`
+3. Ojo agent detects licenses for file `foobar.jpg.license`
+4. The ReSo agent detects the link between `foobar.jpg` and `foobar.jpg.license`, and applies the same license to `foobar.jpg`. If the copyright agent ran on the upload, the copyrights of `foobar.jpg.license` are also copied to `foobar.jpg`.
 
 Note:
-- If an agent found a contradictory license for `foobar.jpg`, the decider does not change it, even if `foobar.jpg.license` was found (same behavior os Ojo agent)
+- If an agent found a contradictory license for `foobar.jpg`, the decider does not change it, even if `foobar.jpg.license` was found (same behavior as Ojo agent)
 - Checking ReSo agent will also trigger Ojo agent, even if it not selected when uploading
 
 
@@ -36,7 +36,7 @@ ReSo agent assumes that the [[Ojo]] agent will detect the SPDX entries in `.lice
 The `reso` agent itself does not perform any scan on the upload content directly. 
 It requires `Ojo License Analysis` to be executed before, which results are the data source for the `reso` agent. Therefore `ojo` execution is forced as a dependency agent before `reso`.
 
-For the moment only manual upload with web UI have been tested, however other variants may also work properly. API upload support is yet to be implemented.
+For the moment only manual upload with web UI have been tested, however other variants may also work properly. With the REST API, set `reso: true` in the `analysis` object of `POST /jobs`.
 
 ## Testing
 

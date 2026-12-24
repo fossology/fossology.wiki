@@ -16,13 +16,13 @@ To have a clean bulk scan history we have removed the '#' characters at the line
 
 ### Scheduling the agent
 
-![Bulk dialog](https://user-images.githubusercontent.com/18077542/195315245-024d4d43-4e6b-4958-adae-71c4aca403b9.png)
+[[img/Bulk/bulk-dialog.png|alt=Bulk dialog]]
 
 As referenced in the image above, the Bulk recognition agent can be configured with following options:
 1. Selecting the license to add/remove
     - From the drop-down, select the license which needs to be added/removed.
-    - Clicking on the **+** will add the license in the table bellow with **Action** as Add.
-    - Clicking on the **-** will add the license in the table bellow with **Action** as Remove.
+    - Clicking on the **+** will add the license in the table below with **Action** as Add.
+    - Clicking on the **-** will add the license in the table below with **Action** as Remove.
 2. Adding License Text/Acknowledgement/Comment
     - For each license added, the license text, acknowledgement and comment can be added by clicking on "Click to add" in respective columns.
     - This is very helpful in modifying the license text in report for multiple files and adding license acknowledgements.
@@ -38,6 +38,7 @@ As referenced in the image above, the Bulk recognition agent can be configured w
     - The first option "Ignore conflicts" force add or remove the license where reference text matches irrespective of the license collision.
     - If the option "Ignore Irrelevant files" is selected (default), do not scan files marked with irrelevant decisions for the reference text.
     - Unchecking the "Ignore Irrelevant files" will scan all the files within the scan scope irrespective of the decisions on them.
+    - If the option "Scan files with findings" is selected (default), only files with at least one license finding are scanned.
 7. Custom delimiters
     - Delimiters are single characters which are used to break text into tokens.
     - By default, Bulk uses ` \t\n\r\f#^%,*` as list of delimiters. This list can be modified using the "Custom delimiters" option and adding them to the Delimiters textbox.
@@ -46,14 +47,16 @@ As referenced in the image above, the Bulk recognition agent can be configured w
     - Space by default will be used as a delimiter irrespective of it being in the textbox.
 8. Clean text
     - The "Clean text" button can be used to remove the delimiter characters from the reference text and replace them with a space.
-    - Using the button will not effect the scan from bulk as scanner will drop the delimiters.
+    - Using the button will not affect the scan from bulk as scanner will drop the delimiters.
     - The button is just for reference, checking the effect of delimiter removal.
     - It is also used as a helper to clean up text for license text in option 2 by users.
+9. Add text phrase to custom phrase table
+    - When checked, the reference text and its licenses are also saved as a custom phrase for the [[Kotoba]] agent.
 
-Clicking on "Schedule the Bulk scan" will start the scan.
+Clicking on "Schedule Bulk scan" will start the scan.
 
 #### Folder level scanning
-![Folder bulk](https://user-images.githubusercontent.com/18077542/195316588-8669bd83-aa0a-42dc-848d-1bf5956ed557.png)
+[[img/Bulk/bulk-folder.png|alt=Folder bulk]]
 
 The scanner dialog can also be opened by clicking on **[Bulk]** next to a folder. This will open the dialog as in [Scheduling the agent](#scheduling-the-agent), however the scope of the scan will only be limited to the folder.
 

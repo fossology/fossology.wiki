@@ -2,7 +2,7 @@
 
 License and copyright scanning can be put into continuous job allowing developers to find out underlying license in the code and fix it as early as possible. This will greatly reduce the work at final clearance from OSS team and also will reduce rework need to be done in case of OSS license violation.
 
-To aid with the task, FOSSology CI scanner image can be used with the GitLab CI and Travis CI. The image can be pulled from Docker Hub using `fossology/fossology:scanner`
+To aid with the task, FOSSology CI scanner image can be used with the GitLab CI, GitHub Actions and Travis CI. The image can be pulled from Docker Hub using `fossology/fossology:scanner`
 
 ## Scanners in CI
 The current runner image ships with following scanners:
@@ -24,18 +24,25 @@ Due to various stages and operations over SDLC, various scanning modes are requi
     - Good to run at every release tag and scheduled builds.
     - Provides good overview of the repository.
 
-The scanning modes can be easily set as a command line argument, explained bellow.
+1. Differential scan
+    - Scans the changes between two tags (`differential --tags TAG1 TAG2`).
+1. Directory scan
+    - Scans one directory (`scan-dir --dir-path DIR`).
+1. Dependency scan
+    - Scans only the dependencies listed in a CycloneDX SBOM (`scan-only-deps --sbom-path FILE`). With `repo` and `--sbom-path`, the dependencies are scanned together with the repo. Supported: Python, npm, PHP (Composer), Maven, Go, GitHub and Debian packages.
 
-## Whitelisting
-Since a repo can contain test sets and development dependency list which are not shipped in a release, a whitelist is setup in the scanners to ignore such file/folders.
+The scanning modes can be easily set as a command line argument, explained below.
 
-Also, since the license scanners do not know which licenses are good or bad for the project, they can also be listed as whitelisted and will not be reported.
+## Allowlisting
+Since a repo can contain test sets and development dependency list which are not shipped in a release, an allowlist is setup in the scanners to ignore such file/folders.
+
+Also, since the license scanners do not know which licenses are good or bad for the project, they can also be listed in the allowlist and will not be reported.
 
 ### Format
 
-Sample whitelist file can be found at [`utils/automation/whitelist.sample.json`](https://github.com/fossology/fossology/blob/master/utils/automation/whitelist.sample.json). The whitelist file must be stored at root of repo and names `whitelist.json`.
+Sample allowlist file can be found at [`utils/automation/allowlist.sample.json`](https://github.com/fossology/fossology/blob/master/utils/automation/allowlist.sample.json). The allowlist file must be stored at root of repo and named `allowlist.json`, or passed with `--allowlist-path`. The old name `whitelist.json` is still read, with a deprecation warning.
 
-The license scanners (nomos and ojo) read the whitelisted licenses from the file and every scanner reads the list of files to be ignored from the file.
+The license scanners (nomos and ojo) read the allowed licenses from the file and every scanner reads the list of files to be ignored from the file.
 
 The file is a JSON document with two arrays:
 1. `licenses`
@@ -49,9 +56,9 @@ The file is a JSON document with two arrays:
 ```json
 {
   "licenses": [
-    "GPL-2.0+",
-    "GPL-2.0",
-    "LGPL-2.1+"
+    "GPL-2.0-or-later",
+    "GPL-2.0-only",
+    "LGPL-2.1-or-later"
   ],
   "exclude": [
     "*/agent_tests/*",
@@ -59,8 +66,8 @@ The file is a JSON document with two arrays:
   ]
 }
 ```
-The above whitelist file will have the following effects on the scanning:
-1. The licenses `GPL-2.0+`, `GPL-2.0` and `LGPL-2.1+` will be ignored if found during a scan. You should place your main licenses here.
+The above allowlist file will have the following effects on the scanning:
+1. The licenses `GPL-2.0-or-later`, `GPL-2.0-only` and `LGPL-2.1-or-later` will be ignored if found during a scan. You should place your main licenses here.
 1. Any file with `/agent_tests/` in its path will be ignored from scanning. Example of test cases being ignored.
 1. Any file under `src/vendor/` folder will be ignored from scanning. Example of development artifacts.
 
@@ -79,6 +86,26 @@ Repo scan does not interact with other entities and thus do not require any othe
 
 ### Sample configuration
 The sample CI file can be found at [`utils/automation/.gitlab-ci.sample.yml`](https://github.com/fossology/fossology/blob/master/utils/automation/.gitlab-ci.sample.yml).
+
+## Setting up GitHub Actions
+The scanner reads the pull request through the GitHub API. Pass these variables to the container:
+
+```yaml
+      - name: Run Scanners
+        run: |
+          docker run --rm --name "fossologyscanner" -w "/opt/repo" -v ${PWD}:/opt/repo \
+            -e GITHUB_TOKEN=${{ github.token }} \
+            -e GITHUB_PULL_REQUEST=${{ github.event.number }} \
+            -e GITHUB_REPOSITORY=${{ github.repository }} \
+            -e GITHUB_API=${{ github.api_url }} \
+            -e GITHUB_REPO_URL=${{ github.repositoryUrl }} \
+            -e GITHUB_REPO_OWNER=${{ github.repository_owner }} \
+            -e GITHUB_ACTIONS \
+            fossology/fossology:scanner "/bin/fossologyscanner" nomos ojo
+```
+
+### Sample configuration
+A complete sample with allowlist, keywords and differential scans is in [`utils/automation/.github-workflow.yml`](https://github.com/fossology/fossology/blob/master/utils/automation/.github-workflow.yml). Note: in that file the two steps with `ALLOWLIST_PATH` miss a `\` at the end of the `-v` line, and conditions written as `${{ a }} && ${{ b }}` are always true; write `${{ a && b }}` instead.
 
 ## Setting up Travis CI
 The Travis CI does not require additional steps to be followed for public projects.
@@ -106,11 +133,21 @@ The scanner (at `/bin/fossologyscanner`) accept following parameters:
     - Run `keyword` scanner
 1. `repo`
     - Run on whole repo (if not provided, the diff scan is done)
+1. `differential --tags TAG1 TAG2`, `scan-dir --dir-path DIR`, `scan-only-deps --sbom-path FILE`
+    - See the scanning modes above.
+
+Options:
+* `--report FORMAT`: `TEXT` (default), `SPDX_JSON`, `SPDX_RDF`, `SPDX_TAG_VALUE`, `SPDX_YAML`, `SPDX3_JSON`, `SPDX3_TTL` or `SPDX3_RDF`.
+* `--allowlist-path FILE`: allowlist in another place.
+* `--keyword-conf FILE`: your own keyword list for the `keyword` scanner.
+* `--sbom-path FILE`: CycloneDX SBOM for dependency scans.
+
+Results are written to the `results` folder (for example `licenses.txt`, `copyrights.txt`, `keywords.txt`), together with a summary `dashboard.md`. On GitHub Actions the summary is also shown on the job page.
 
 All the parameters can be used in any combination to get the desired functionality.
 
 #### Merge commit scans
-To scan commits at creation of every merge request, you can all following step to your pipeline:
+To scan commits at creation of every merge request, you can add the following steps to your pipeline:
 
 **GitLab**
 

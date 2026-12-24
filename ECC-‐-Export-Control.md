@@ -1,18 +1,18 @@
 # 1. Introduction
 
-The ECC agent searches for specific expressions in the file, which can be managed in the Agent [Settings](fossology/src/copyright/agent/ecc.conf at master · fossology/fossology (github.com)).
+The ECC agent searches for specific expressions in the file, which are set in the agent's configuration file [ecc.conf](https://github.com/fossology/fossology/blob/master/src/copyright/agent/ecc.conf). On an installed system it is `/usr/local/share/fossology/ecc/agent/ecc.conf`.
 
-There can be many false positives, depending on the expressions you have set. The results will not appear in the License Clearing Reports.
+There can be many false positives, depending on the expressions you have set. Active findings are listed in the unified report and the CLIXML report. Deactivated findings are left out.
 
 # 2. Overview of the page
 
-![ECC](https://github.com/fossology/fossology/assets/9692764/c1cffe69-abda-4859-8249-2514240f85dd)
+[[img/ecc/overview.png|alt=ECC]]
 
 1. Package or Folder you are working in. 
 
 2. Selection which information you want to see
     * Show all
-    * Files without a license
+    * Show files without licenses
 
 3. Folder you are working in. A Folder tree can be seen here, when you work with subfolders
 
@@ -28,9 +28,9 @@ There can be many false positives, depending on the expressions you have set. Th
 
 7.2 A checkbox to check the finding and use further functionalities on it.
 
-![image](https://github.com/fossology/fossology/assets/9692764/db3aeaf2-0c88-44ca-bf92-04e15f1951ea)
+[[img/ecc/deactivated.png|alt=image]]
 
-The deactivated ECC restrictions are in the same structure like the findings.
+The deactivated ECC restrictions are in the same structure like the findings. To activate several of them again, check them and choose **Undo selected rows**.
 
 
 
@@ -40,14 +40,14 @@ All findings are activated by standard. To deactivate them you have several opti
 
 ### Deactivate a single Finding
 
-![image](https://github.com/fossology/fossology/assets/9692764/5050dd92-6a4f-4634-a0b9-269bb0d8bb86)
+[[img/ecc/deactivate-one.png|alt=image]]
 
 click on the **X** on the right side of the finding. Immediately the entry will change to **deactivated** with the possibility to undo the decision. By clicking on **undo** the decision will be activated again.
-With a refresh of the page, the entries will be moved to the **Deactivated Eport Restriction Statements**.
+With a refresh of the page, the entries will be moved to the **Deactivated Export Restriction Statements**.
 
 ### Deactivating several findings at once
 
-![ecc-select](https://github.com/fossology/fossology/assets/9692764/58f2a209-3b51-444e-a67a-92777d6343b9)
+[[img/ecc/select-rows.png|alt=ecc-select]]
 
 
 Click on the check boxes on the right side of the finding, or even mark all by clicking on the check box on the top.
@@ -60,21 +60,21 @@ Please look in the Copyright documentation to understand this functionality. Wit
 
 # 4. Analyzing an ECC Finding
 
-_Comment: Cryptography is relevant to ECC classification. Because if this, the ECC agent searches for cryptographic text phrases._
+_Comment: The default expressions look for export control terms such as ECCN, EAR99, export control, dual-use, military or nuclear. Since FOSSology 4.5.0 they no longer include cryptographic terms such as crypt or encryption. Add your own expressions to ecc.conf if you need them._
 
 To analyze the finding in the specific file, please click on the number of the occurrence of the finding.
 
-![image](https://github.com/fossology/fossology/assets/9692764/223325da-2c71-4b2e-93f8-7dd329fbc923)
+[[img/ecc/count.png|alt=image]]
 
-A structure will open with all the file names with that explizit finding, including the pathes: 
+A structure will open with all the file names with that explicit finding, including the paths: 
 
-![image](https://github.com/fossology/fossology/assets/9692764/7c65fd38-df1c-4d55-9578-41d1e4f098b3)
+[[img/ecc/files.png|alt=image]]
 
 Click on the file name.
 
 The Page 'View Export Control and Customs' opens.
 
-![ECC-finding](https://github.com/fossology/fossology/assets/9692764/868f7b51-acd4-4366-a3ed-b7c26b61ef08)
+[[img/ecc/view.png|alt=ECC-finding]]
 
 Search for the purple marked text and decide on the finding.
 
@@ -86,12 +86,12 @@ Search for the purple marked text and decide on the finding.
 3.2 Go through all files: the next file will be shown
 3.3 Go through all files with ECC export restriction (to be recommended, when you want to see all details of export restrictions)
 
-4. Issue Type: the possible reactions of to the finding
+4. Issue Type: the possible reactions to the finding
     * to be discussed: will be marked as to be discussed 
     * Irrelevant: is a false positive and not relevant in regard of ECC
     * Identified: is identified as a ECC finding
     * Do not use: is a critical finding and the file should not be used. This will be marked 
-    * Not functional: is not a functional file _**(e.g. test folder, example folder)**_
+    * Non functional: is not a functional file _**(e.g. test folder, example folder)**_
 
 5. More information about the finding
     * Description: The page is the same like for details on copyright statements and so on. So please add the kind of finding, here ECC

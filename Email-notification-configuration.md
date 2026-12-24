@@ -5,11 +5,13 @@ FOSSology have the capabilities of send an email to the users every time any of 
 While adding or editing a user, there is an option to either enable or disable the email notification for the user. If the option is enabled, the user will receive email notification on their job completion else not.
 
 ## Setting up the email client
-`heirloom-mailx` is installed side-by-side during the installation of FOSSology. `heirloom-mailx` don't require a separate MTA to send emails over SMTP protocol.
+`s-nail` (Debian and Ubuntu) or `mailx` (Red Hat based) is installed with the FOSSology dependencies (`utils/fo-installdeps`). It doesn't require a separate MTA to send emails over SMTP protocol.
 
-If heirloom-mailx is not installed in your system, you can install using:
-* in Debian based distro: `sudo apt-get install heirloom-mailx`
+If it is not installed in your system, you can install using:
+* in Debian based distro: `sudo apt-get install s-nail`
 * in Red-Hat based distro: `sudo yum install mailx`
+
+The client command is set in fossology.conf under the header `[EMAILNOTIFY]` and name `client` (default `/usr/bin/s-nail`).
 
 You must provide the connection information to the email server to the email client. This can be done with the Customize page under the Admin tab. The following fields are required in the page:
 
@@ -23,24 +25,28 @@ You must provide the connection information to the email server to the email cli
 
 * SMTP Auth Type
 
-    heirloom-mailx support following authentication types:
+    The mail client supports following authentication types:
     1.  Plain => The username and password are sent as plain text over the network (unsafe).
     2.  Login => The username and password are sent as hashed text over the network (safe).
     3.  None  => No authentication required to send mail.
 
     Contact network admin for the supported authentication type in your premises.
 
+* SMTP Email
+
+    The sender address of the emails. e.g.: user@domain.com
+
 * SMTP User
 
-    The email address of the send from which the mail will be sent. Same email address will be used for logging in the SMTP server.
+    The user name for logging in the SMTP server.
 
 * SMTP Login Password
 
-    The password for the provided email address for logging in the SMTP server.
+    The password of the SMTP User for logging in the SMTP server.
 
 * SMTP SSL verify
 
-    If your SMTP server provides SSL connection, it can be verified by heirloom-mailx. Following options are supported:
+    If your SMTP server provides SSL connection, it can be verified by the mail client. Following options are supported:
     1.  Strict => The connection will fail if SSL can not be verified.
     2.  Warn   => The user will be warned if the SSL can not be verified, but the connection will not fail.
     3.  Ignore => Do not verify the connection.
@@ -69,7 +75,7 @@ The subject of the email being sent by the FOSSology is located in fossology.con
 
 ### Macros
 
-FOSSology currently support following macros in ether the header or footer file.
+FOSSology currently support following macros in either the header or footer file.
 1.  $UPLOADNAME
 
     Replaced by the name of the file that was uploaded.
@@ -88,6 +94,9 @@ FOSSology currently support following macros in ether the header or footer file.
 6.  $AGENTSTATUS
 
     Replaced by a detailed list of agent run on the upload with their job ID, name and pass/fail status and a direct link to agent log file in case of failed agent.
-7.  $DB.<table_name>.<column_name>
+7.  $JOBRESULT
+
+    Replaced by COMPLETE or FAILED.
+8.  $DB.<table_name>.<column_name>
 
     This macro is currently unimplemented.

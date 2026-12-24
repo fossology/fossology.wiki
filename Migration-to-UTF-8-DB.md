@@ -1,12 +1,12 @@
 # Introduction to problem
 
-When FOSSology was launched, the default character-set encoding for Postgres database was the evil `SQL_ASCII`. The `SQL_ASCII` represents bytes between 0-127 according to ASCII standards but stores the rest of 128-255 bytes as uninterpreted data. Which means you can store any binary value in it and Postgres will not complaint.
+When FOSSology was launched, the default character-set encoding for Postgres database was the evil `SQL_ASCII`. The `SQL_ASCII` represents bytes between 0-127 according to ASCII standards but stores the rest of 128-255 bytes as uninterpreted data. Which means you can store any binary value in it and Postgres will not complain.
 
 This caused multiple issues with copyright agent. Since copyright agent compares file content using RegEx and store anything it finds to DB (which defaults to `SQL_ASCII`) and this text can contain unicode characters or even binary which is not encoded anywhere. This also causes issues while generating reports. But with newer versions of PostgreSQL database, the default encoding changed to `UTF-8`.
 
 # Need of external migration tool
 
-Since old DB already contains non-encoded unicode characters plus binary data, it become impossible to simply use `pg_dump` and `psql` method to migrate data from old DB with `SQL_ASCII` encoding to new DB with `UTF-8` encoding.
+Since old DB already contains non-encoded unicode characters plus binary data, it becomes impossible to simply use `pg_dump` and `psql` method to migrate data from old DB with `SQL_ASCII` encoding to new DB with `UTF-8` encoding.
 
 To fix this, the binary strings have to be removed and the unicode data needs to be recoded.
 
@@ -17,13 +17,13 @@ One of the solution is to run additional program provided by [PR #1557](https://
 
 ### Steps for migration
 1. Run the `pg_dump` to get the sql file (do not use any format other than plain)
-2. Compile the tool
+2. Get the tool. It is built and installed with the copyright agent, as `/usr/local/share/fossology/copyright/agent/fo_unicode_clean`. In a build directory it is the CMake target `fo_unicode_clean`:
 ```console
-$ make -C src/copyright fo_unicode_clean
+$ cmake --build <build_dir> --target fo_unicode_clean
 ```
 3. Run the tool
 ```console
-$ ./src/copyright/fo_unicode_clean -i <pg_dump.sql> -o <encoded_dump.sql>
+$ /usr/local/share/fossology/copyright/agent/fo_unicode_clean -i <pg_dump.sql> -o <encoded_dump.sql>
 ```
 4. Change the encoding in SQL dump (`<encoded_dump.sql>`)
     * Since old DB was with `SQL_ASCII` encoding, the dump generated will have `SQL_ASCII` as the encoding for the table.

@@ -12,15 +12,17 @@ Maintagent is the FOSSology maintenance agent. This agent enforces the archive/e
 
 ## -U Process expired uploads (Archive or Delete) (slow)
 
-This will be a new feature in 2.5.0.
+Listed by `maintagent -h`, but not implemented.
 
 ## -D Vacuum analyze the database
 
 ## -P Verify and fix file permissions
 
+Listed by `maintagent -h`, but not implemented. It was planned for paths such as:
+
 /usr/share/fossology
 
-/srv/repostitory
+/srv/fossology/repository
 
 /etc/fossology
 
@@ -32,16 +34,24 @@ These may be left by pre 2.4.0 versions of delagent.
 
 ## -p Verify (only) file permissions
 
+Listed by `maintagent -h`, but not implemented.
+
 ## -Z remove orphaned files from the repository (slow)
 
 Loop through each file in the repository and make sure there is a corresponding reference in pfile, and also make sure that the pfile is referenced in uploadtree. For a large system, this can be a very slow process.
 
 ## -R remove uploads that have no pfiles
 
+The agent collects the upload ids in a temporary table and deletes them in one step:
+
 ```SQL
-DELETE FROM upload WHERE upload_pk 
-  IN (SELECT upload_fk FROM uploadtree WHERE parent IS NULL AND pfile_fk IS NULL) 
-  OR upload_pk NOT IN (SELECT upload_fk FROM uploadtree)
+CREATE TEMP TABLE tmp_ids_<pid>(id bigint);
+INSERT INTO tmp_ids_<pid> (id) SELECT upload_fk FROM uploadtree
+  WHERE parent IS NULL AND pfile_fk IS NULL;
+INSERT INTO tmp_ids_<pid> (id) SELECT upload_pk FROM upload
+  WHERE upload_pk NOT IN (SELECT upload_fk FROM uploadtree)
+  AND (expire_action IS NULL OR expire_action != 'd') AND pfile_fk IS NOT NULL;
+DELETE FROM upload USING tmp_ids_<pid> WHERE upload.upload_pk = tmp_ids_<pid>.id;
 ```
 
 ## -F Validate folder contents
@@ -69,9 +79,24 @@ Remove delagent tmp tables (the delup_xxxx_pfile tables)
 Remove pkgmetagetta tmp tables (metaanalysis_xxx tables)
 
 ```SQL
-DELETE FROM information_schema.tables WHERE table_type = 'BASE TABLE' 
-   AND table_schema = 'public' AND table_name SIMILAR TO '^metaanalysis_[[:digit:]]+$'
+SELECT table_name FROM information_schema.tables WHERE table_type = 'BASE TABLE'
+   AND table_schema = 'public' AND (table_name ~ '^metaanalysis_[[:digit:]]+$'
+   OR table_name LIKE 'delup_%');
+-- then: DROP TABLE <table_name>; for each result
 ```
+
+## Other options
+
+* `-L` Remove orphaned log files from the file system.
+* `-E` Remove orphaned rows from the database (slow).
+* `-N` Normalize the internal upload priorities.
+* `-t #` Remove personal access tokens that expired more than # days ago.
+* `-I` Reindex the database (takes 5-10 minutes; run when the system is not in use).
+* `-o YYYY-MM-DD` Remove gold files older than the date.
+* `-l YYYY-MM-DD` Remove log files older than the date.
+* `-v` Verbose; repeat for more output (`-vv`).
+
+`-a` runs -F, -R, -N, -T, -D and -L. `-A` also runs -I, -Z and -E. Neither runs -g, -t, -o or -l.
 
 ## -i Initialize the database, then exit
 

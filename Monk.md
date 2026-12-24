@@ -6,6 +6,8 @@ monk is a full text license scanner.
 
 Its purpose is to look for occurrences of reference license texts in the given files.
 
+The same agent also runs bulk scans ([[MonkBulk]]) and [[Kotoba]] phrases.
+
 ## Scheduler Mode
 
 When started by the Fossology scheduler, monk tries to match files in the Fossology repo.
@@ -16,19 +18,33 @@ The result is written in the database and can be accessed from the Fossology web
 
 When run in command line mode it expects filenames as arguments and tries to match them against all the licenses, it then prints a line for each found file/license pair.
 
-Note that this mode still requires a connection to the regular fossology database, as it needs to retrieve all the license reference texts.
+Note that this mode still requires a connection to the regular fossology database, as it needs to retrieve all the license reference texts. Alternatively, save the license texts once with `-s file` and scan later without a database with `-k file`.
 
 To change the path of the database configuration file use the -c option to point to your local Fossology installation (by default in /usr/local/etc/fossology/ or as configured at compilation).
 
 At the time of this writing monk supports the following options:
 
 ```
-Usage: /usr/local/share/fossology/monk/agent/monk [options] -- [file [file [...]]
-  -h   :: help (print this message), then exit.
-  -c   :: specify the directory for the system configuration.
-  -v   :: verbose output.
-  file :: if a file print the licenses detected.
-  -V   :: print the version info, then exit.
+As CLI tool using the licenses from the FOSSology database:
+       /usr/local/share/fossology/monk/agent/monk [options] file [file [...]]
+               options:
+                  -h          :: help (print this message), then exit.
+                  -c config   :: specify the directory for the system configuration.
+                  -v          :: verbose output.
+                  -J          :: JSON output.
+                  file        :: scan file and print licenses detected within it.
+                  -V          :: print the version info, then exit.
+
+Save knowledgebase to knowledgebaseFile for offline usage without db:
+       /usr/local/share/fossology/monk/agent/monk [options] -s knowledgebaseFile
+               options:
+                  -c config   :: specify the directory for the system configuration.
+
+Use previously saved knowledgebaseFile for offline usage without db.
+       /usr/local/share/fossology/monk/agent/monk -k knowledgebaseFile [options] file [file [...]]
+               options:
+                  -J          :: JSON output.
+                  file        :: scan file and print licenses detected within it.
 ```
 
 If you use the -v option you will also get output for files which do not match
@@ -53,17 +69,18 @@ N.B. Work is in progress to conform monk to the specifications of SPDX.
 
 The rules that follow describe some key differences, but we intend to improve on them.
 
-No case normalization is performed:
+Case is ignored (`MONK_CASE_INSENSITIVE` is set in monk.h):
 
 ```
-"A Sentence With Strange Capital Letters" != "A SENTENCE WITH STRANGE CAPITAL LETTERS" 
+"A Sentence With Strange Capital Letters" = "A SENTENCE WITH STRANGE CAPITAL LETTERS" 
 ```
 
-Commas and punctuation are not discarded, but they are not words on their own.
+Words are split at the delimiters ` \t\n\r\f#^%,*` (monk.h `DELIMITERS`), so commas and the characters `#`, `^`, `%`, `*` are dropped. Other punctuation is part of the word.
 
 ```
-"no comma between these words" != "no comma, between these words" 
-"a comma, between these words" != "a comma , between these words" 
+"no comma between these words" = "no comma, between these words" 
+"a comma, between these words" = "a comma , between these words" 
+"a period. between these words" != "a period between these words" 
 ```
 
 There is no special handling of "(c)" or of quotes:
@@ -72,10 +89,11 @@ There is no special handling of "(c)" or of quotes:
 "(c) of 'Fossology'" != "Copyright of ''Fossology''" 
 ```
 
-Programming language specific comment delimiters are not considered
+Comment markers are not removed, except the delimiter characters above (`*` and `#`):
 
 ```
 "* This is a line of a license inside a source file" != "// This is a line of a license inside a source file" 
+"* This is a line of a license inside a source file" = "This is a line of a license inside a source file" 
 ```
 
 ### Full
@@ -210,9 +228,11 @@ Either all the license tokens are contiguously found inside the file ('full matc
 
 The process starts when the first token of the license in found in a position inside the file, from there on tokens are compared.
 Every time that monk finds a difference between the text and the reference it tries to find the next series of tokens that is again equal.
-The two parameters monk.h:MAX_ALLOWED_DIFF_LENGTH and monk.h:MIN_TRAILING_MATCHES govern this process.
+The parameters monk.h:MAX_ALLOWED_DIFF_LENGTH (256) and monk.h:MIN_ADJACENT_MATCHES (3) govern this process (MIN_ADJACENT_MATCHES replaced the former MIN_TRAILING_MATCHES).
 The former is the maximum number of tokens that can be jumped on either side (combined) before monk decides that the current match is negative and tries with the next one.
 The latter is the minimum number of consecutive equal tokens needed to decide that the current difference finishes there, so monk can continue trying to match the following tokens.
+
+A match may also start up to monk.h:MAX_LEADING_DIFF (10) tokens into the license text, so the first words of a license may be missing in the file.
 
 If the last token of the license is found it declares the match positive and it is saved for the next stage.
 If the end of the file is not reached a new match is tried starting from one token after the first of the current attempt.
@@ -222,7 +242,7 @@ If the end of the file is not reached a new match is tried starting from one tok
 Each diff match is classified according to the Jaccard Index: rank = #{matched} / (#{added} + #{removed} + #{matched})
 Full matches have all the same rank, higher than that of any diff match.
 
-Matches with a rank lower than monk.h:MIN_ALLOWED_RANK will be automatically discarded.
+Matches with a rank lower than monk.h:MIN_ALLOWED_RANK (66) will be automatically discarded.
 
 #### Matches filtering
 During the previous scan phase all the positive matches were collected inside an array.
@@ -238,6 +258,6 @@ This is the strategy to obtain a group of matches with this property:
 #### Print/save result
 
 In scheduler mode results are saved in the database. Each match is saved in license_file and the primary key is used to link this information to the information about the differences, which is saved in the highlight table.
-The database scheme used to store this information is described in the database model documentation. // TODO cross-link
+The database scheme used to store this information is described in [[Database]].
 
 In command line mode the results are printed to stdout, according to the format described in the user documentation.

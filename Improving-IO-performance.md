@@ -1,5 +1,8 @@
 # I/O scheduling in Linux
-Linux supports following 3 I/O job scheduling algorithms:
+
+**Note for current systems:** since Linux 5.0 the schedulers below were replaced by multi-queue versions: `mq-deadline` (the successor of `deadline`), `bfq` (in place of `cfq`), `kyber` and `none` (in place of `noop`). The advice on this page still applies with these names: use `mq-deadline` on disks, and `none` on NVMe/SSD.
+
+Older Linux kernels support following 3 I/O job scheduling algorithms:
 1.  cfq
 2.  deadline
 3.  noop
@@ -29,7 +32,7 @@ Reasons to use the deadline scheduler include:
 3.  Your storage hardware is a SAN (Storage Area Network) or RAID array with deep I/O buffers.
 
 ## 3. noop
-The NOOP scheduler does nothing to change the order or priority, it simply handles the requests in first come first server manner.
+The NOOP scheduler does nothing to change the order or priority, it simply handles the requests in first come first served manner.
 
 This can provide the best throughput, especially on storage subsystems that provide their own queuing such as solid-state drives, intelligent RAID controllers with their own buffer and cache, and Storage Area Networks.
 
@@ -69,7 +72,7 @@ Each algorithm have their their own attributes and can be tuned to further impro
 
 Experiment with the values to find the best fit for your environment.
 ## Making changes permanent
-Since the changes made by you are only for a system session, they are lost at next reboot. To make them permanent, you have to automate it to apply the changes at every system boot. Place the following script on your system's `rc.d` directory or in default `/etc/rc.local`.
+Since the changes made by you are only for a system session, they are lost at next reboot. To make them permanent, you have to automate it to apply the changes at every system boot. Place the following script on your system's `rc.d` directory or in default `/etc/rc.local` (on newer kernels use `mq-deadline` instead of `deadline`).
 
 ```
 ## Added for disk tuning
@@ -83,10 +86,16 @@ do
 done
 ```
 
-With the above script, whenever you system is booted up, the deadline scheduler will be chosen with attribute `read_expire` at `100ms` and `writes_starved` at `4`. Change the device list as per you requirements.
+On systems without rc.local, a udev rule does the same, for example `/etc/udev/rules.d/60-iosched.rules`:
+
+```
+ACTION=="add|change", KERNEL=="sd[a-z]", ATTR{queue/scheduler}="mq-deadline", ATTR{queue/iosched/read_expire}="100", ATTR{queue/iosched/writes_starved}="4"
+```
+
+With the above script, whenever your system is booted up, the deadline scheduler will be chosen with attribute `read_expire` at `100ms` and `writes_starved` at `4`. Change the device list as per you requirements.
 
 ## Checking disk performance
-The current disk performance can be checked using `hdparm`. Install dhparm and query the disk performance.
+The current disk performance can be checked using `hdparm`. Install hdparm and query the disk performance.
 ```
 $ sudo apt-get install hdparm
 $ sudo hdparm -tT /dev/sda

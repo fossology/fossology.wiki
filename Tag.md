@@ -1,10 +1,10 @@
-?? Where are tags used??
+Tags are labels on uploads, folders or files. You set them with 'Tag' in the action menu of an upload in Browse, or with [Tag] in the license browser. You can look for them with the 'Tag to find' field on the [[Search]] page.
 
 # 1. Create Tag
 
-![image](https://github.com/fossology/fossology/assets/9692764/87cd5227-581e-4a16-9dbd-2cd86be796d4)
+[[img/tag/create-tag.png|alt=image]]
 
 # 2. Enable/Disable Tags
 
-![image](https://github.com/fossology/fossology/assets/9692764/b7c40a9a-c348-40b6-87a4-506d3087291b)
+[[img/tag/enable-disable.png|alt=image]]
 

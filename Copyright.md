@@ -22,7 +22,7 @@ You can use the copyright agent for two main use cases:
 ![Copyright E-Mail Example](https://raw.githubusercontent.com/wiki/fossology/fossology/img/2015-10-15%2000_16_50-Copyright_Email_URL_Author%20Browser%20.png)
 
 * Edit the copyright statements for generation of a readme-/notice-file for your distribution or a SPDX file (or maybe a Debian copyright file for a package in future). You need to know that the listed copyright statements can either be allowed or blocked:
-    * all statements you see will land in a report
+    * all statements you see will land in a report (statements of files marked Irrelevant, and statements switched off by the copyright-deactivation decider rules, are deactivated)
     * you must disable statements rows with the red cross to get rid of them
     * or, as an alternative, you can edit or correct copyright statements, by clicking into the respective text line. Please do not forget to enter return to save your edited text.
 
@@ -40,13 +40,20 @@ In summary, the newer implementation offers handling advantages and seems to fin
 Copyright can be run from the command line:
 
 ```
-./copyright -c file1.c -c file2.c 
+/usr/local/share/fossology/copyright/agent/copyright file1.c file2.c
 ```
+
+(`-c` is the configuration directory, not a file.) Other options: `--files` (files to scan), `-d DIR` (scan a directory recursively), `-J` (JSON output), `-T MASK` (1 statements, 2 URLs, 4 e-mails, 8 authors; default 15), `--regex 'name@@group@@regex'` (your own pattern), `-I` (skip MIME types set in Customize), `-v`.
 
 The output is formatted like this:
 
 ```
-file1.c :: [start_byte:end_byte:statement] 'text of statement' [start_byte:end_byte:url] 'text of url' file2.c :: [start_byte:end_byte:url] 'text of url' [start_byte:end_byte:email] 'text of email'
+file1.c ::
+	[start_byte:end_byte:statement] 'text of statement'
+	[start_byte:end_byte:url] 'text of url'
+file2.c ::
+	[start_byte:end_byte:url] 'text of url'
+	[start_byte:end_byte:email] 'text of email'
 ```
 
 ## Copyright Agent Prior to 2.6.2
@@ -65,25 +72,29 @@ A section of the second dictionary used by the copyright agent:
 
 ## Copyright Agent doesn't find a specific copyright?
 
+Since 2.6.2 the patterns are regular expressions in `src/copyright/agent/copyright.conf` (installed with the agent, for example `/usr/local/share/fossology/copyright/agent/copyright.conf`). Change the pattern there, rebuild and install the agent. Note that the whole file is compiled case-insensitive; use `(?-i:...)` for a part that must keep its case. Test a change on many files, a broader pattern also finds more false statements.
+
+The following applies only to versions before 2.6.2, which used two dictionaries:
+
 If the copyright agent isn't finding a copyright that you know is present in a file, there are a couple simple changes that can be made to the dictionaries to cause it to find your copyright.
 
 **Change copyright.dic**
 
-This is the best choice if the copyright agent is missing an entire class of copyrights. If there is some word that whenever it is seen, the agent should look for a name match nearby then simply add it to this file. Run a "make install" on the directory and restart the scheduler. Then run the copyright agent on the files again. See [[Useful SQL]] for a method to delete the results for a particular upload.
+This is the best choice if the copyright agent is missing an entire class of copyrights. If there is some word that whenever it is seen, the agent should look for a name match nearby then simply add it to this file. Run a "make install" on the directory and restart the scheduler. Then run the copyright agent on the files again. See [[Notes-on-SQL-Database-Operations]] for a method to delete the results for a particular upload.
 
 **Change names.dic**
 
-This is the best choice when there is a specific person that you are looking for. If you know that a piece of code has an author, but the copyright agent is unable to find any statements relating them, add that name to the names.dic file. As with changes to the copyright.dic file, simply run a "make install" and restart the scheduler. Then run the copyright agent on the files again. See [[Useful SQL]] for a method to delete the results for a particular upload.
+This is the best choice when there is a specific person that you are looking for. If you know that a piece of code has an author, but the copyright agent is unable to find any statements relating them, add that name to the names.dic file. As with changes to the copyright.dic file, simply run a "make install" and restart the scheduler. Then run the copyright agent on the files again. See [[Notes-on-SQL-Database-Operations]] for a method to delete the results for a particular upload.
 
 # Advance search and replace - UI
 
-Once you've uploaded a package and scanned it for Copyright, you might see additional information captured by the agent. Cleaning up this information for each entry is a daunting task. However, FOSSology allows you to select the effected copyrights and replace all of them with a new string.
+Once you've uploaded a package and scanned it for Copyright, you might see additional information captured by the agent. Cleaning up this information for each entry is a daunting task. However, FOSSology allows you to select the affected copyrights and replace all of them with a new string.
 
 #### Basic replace
 
 If all rows have similar text, you can replace the text for all rows with following simple steps.
 1. Filter rows by using the "Search" bar on top.
-2. Select the effected rows you would like to be replaced.
+2. Select the affected rows you would like to be replaced.
 3. Put the new string in "Replace" field.
 4. Hit "Replace selected rows"
 ![Basic replace](https://i.imgur.com/uat91b1.png)
@@ -114,7 +125,7 @@ In this example, valid/clean copyrights will be `Copyright (C) <year> Free Softw
 5. Making changes in final replace string and testing it.
   - If we remove the `$2` from "Replace" field, we remove everything from original string which is at our second placeholder `(*)`.
   - Making other changes like replacing `Inc.` with `Incorporated`, the same change will be done in original string.
-  - After making changes we like, hitting "Test replacement" will take first row from all selected rows and perform the replace operation. The results will be displayed in a table bellow.
+  - After making changes we like, hitting "Test replacement" will take first row from all selected rows and perform the replace operation. The results will be displayed in a table below.
   - Once you are satisfied with the changes, hit "Replace selected rows" to perform the replacement on all selected row.
   - ![Test and replace](https://i.imgur.com/tAvneNu.png)
 6. After the operation, the copyrights look much neat.

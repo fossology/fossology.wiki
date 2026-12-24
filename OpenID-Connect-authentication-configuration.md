@@ -48,18 +48,19 @@ For the following process, we are using [Auth0](https://auth0.com) as an authent
     - Redirect URL: This will be the callback URL (the URL where app is hosted).
       - Make sure the redirect URL matches callback URL in Registering application section.
     - OIDC Discovery URL: Available under "Advanced Settings > Endpoints" as "OpenID Configuration".
-    ![snap](https://user-images.githubusercontent.com/18077542/161906217-c14924fe-1402-40a7-a2a9-e39d6701f231.png)
+    [[img/oidc/customize-basic.png|alt=snap]]
 3. Hit "Update" to save the changes. FOSSology will try to pull other URLs from the Discovery URL. Make sure all fields are filled.
     - "Logout URL" is optional and is used to redirect user once they logout.
-    ![snap](https://user-images.githubusercontent.com/18077542/161736333-15772779-7bd3-4796-839a-100ed684744a.png)
+    - "OIDC Scope" can be left empty: the UI login always requests the scopes `email openid`.
+    [[img/oidc/customize-all.png|alt=snap]]
 4. If some of the fields are not populated from discovery url, make sure to fill them manually. All the fields (except Logout URL) are required for OIDC to work.
-    - The "OIDC Client Id Claim" is required for REST API authentication and is explained in [Verify client id claim](#verify-client-id-claim) section bellow.
+    - The "OIDC Client Id Claim" is required for REST API authentication and is explained in [Verify client id claim](#verify-client-id-claim) section below.
 ### Test login
 1. Create a user in Auth0 under "User Management".
 2. Create user with the username as email entered in Auth0.
     - The current authentication mechanism gets the email of user from auth provider and create a session for the user with same username.
-3. Logout if you are currently logged in and there should be additional button "Login with (OIDC App Name)" like bellow.
-    ![snap](https://user-images.githubusercontent.com/18077542/161737106-df6a5a5a-84e0-4dde-93aa-53c1e8b7a702.png)
+3. Logout if you are currently logged in and there should be additional button "Login with (OIDC App Name)" like below.
+    [[img/oidc/login.png|alt=snap]]
 4. Try to login with the new button. If there are any errors, they will be mentioned at the message space in UI.
 ### Disabling username-password login
 Once OIDC login is setup on the instance, the password based login can be disabled.
@@ -75,7 +76,7 @@ Currently FOSSology uses Bearer tokens for REST API authentication. But with OID
 | Topic | OIDC | FOSSology |
 | --- | --- | --- |
 | Standard | OAuth 2.0's [Client Credentials Grant](https://oauth.net/2/grant-types/client-credentials/) | Does not follow any standard |
-| Life span | Granularity in seconds | Upto 30 days (increment of 1 day) |
+| Life span | Granularity in seconds | Up to "Max token validity" in Admin > Customize (default 30 days, increment of 1 day) |
 | Verification | JWT verification (typically with certificates) | Secure key stored with FOSSology DB |
 | Authority | Trusted party | FOSSology server |
 | Generating new token | Client id and secret (can be changed anytime) | FOSSology username and password (mostly static) |
@@ -95,7 +96,7 @@ Since "Client Credentials" does not provide information about the user, FOSSolog
     - Find the `[AUTHENTICATION]` section and modify `resttoken` to `oauth` or `both`.
 2. As the intended user, login to FOSSology and navigate to "Admin > Users > Edit User Account".
 3. Find "Add new oauth client" and provide the client a name, paste the Client ID from auth provider and select a scope.
-    * **Note:** Do copy the client id exactly from MyID Connect portal without any modifications, otherwise verification will always fail.
+    * **Note:** Do copy the client id exactly from the auth provider without any modifications, otherwise verification will always fail.
     * **Note:** One client can have only one scope and can be registered only once. Do fill the scope with care.<br />
     ![snap](https://user-images.githubusercontent.com/18077542/161755809-c622c00e-07cb-464f-90ce-4509d8da6c7e.png)
 4. After clicking "Add new client", you should see following message. And clicking on "Reveal" button should display the client id as well.
@@ -111,10 +112,10 @@ Since "Client Credentials" does not provide information about the user, FOSSolog
 Different implementations of auth providers exposes client id as different claim. Check the claim used by your provider and modify the default value.
 1. Copy the access token provided by the auth provider as described in [Generating token](#generating-token) section.
 2. Paste it on a JWT analyzer tool like [jwt.io](https://jwt.io) and look for your client id in payload.
-    - As seen in the screenshot bellow, the claim is `azp` and same should be updated.<br />
+    - As seen in the screenshot below, the claim is `azp` and same should be updated.<br />
     ![snap](https://user-images.githubusercontent.com/18077542/161758613-084ca936-5901-4c0a-8f91-233319ebb192.png)
 3. Update the "OIDC Client Id Claim" under "Admin > Customize".
-    ![snap](https://user-images.githubusercontent.com/18077542/161905990-3b096ad2-09aa-43d9-b09e-8b7a2ea0c65a.png)
+    [[img/oidc/client-id-claim.png|alt=snap]]
 ### Test connection
 1. Use the provided access token as the Bearer token.
 2. Request the endpoint `/api/v1/users/self`.

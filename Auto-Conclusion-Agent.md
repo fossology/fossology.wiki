@@ -1,18 +1,20 @@
 Based on specific license types, the agent can auto-conclude the license findings.
 Then for example every 'permissive' License can be autodetected.
 
+It is a rule of the decider agent. When uploading or in **Jobs > Schedule Agents**, check "Auto conclude license finding if they are of type" under **Decider** and select the type. A file is concluded as Identified when all its license findings are of this type and the scanners do not contradict each other.
+
 Please check the setting of license types to understand how to set them.
 
 **Admin - Customize **
 
 There you find the variable 'License Types'.
 
-![image](https://github.com/user-attachments/assets/2b720065-ab9c-4605-a390-f24b6d0d28f7)
+[[img/compat/license-types.png|alt=image]]
 
 You can enter any value, which is helpful for the purpose of auto conclusion.
 
-This value must selected in the license management aftwords.
+This value must be selected in the license management afterwards.
 
 **Admin - License Admin - Select License/Create License**
 
-![image](https://github.com/user-attachments/assets/8ddab513-5225-4ac1-811c-22a298f58f74)
+[[img/compat/license-form.png|alt=image]]

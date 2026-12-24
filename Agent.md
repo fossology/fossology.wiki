@@ -33,6 +33,20 @@ Its purpose is to look for occurrences of reference license texts in the given f
 
 13. [[Spasht Agent]]
 
-14. [Compatibility Agent](https://github.com/fossology/fossology/wiki/Compatibility-Agent/_edit)
+14. [Compatibility Agent](https://github.com/fossology/fossology/wiki/Compatibility-Agent)
 
 15. [Auto Conclusion Agent](https://github.com/fossology/fossology/wiki/Auto-Conclusion-Agent)
+
+16. [[Ojo]]: finds SPDX-License-Identifier lines
+
+17. [[Kotoba]]: finds custom text phrases and applies their licenses
+
+18. Decider: concludes files by the rules chosen on upload, see [[Uploading-Packages]]
+
+19. Report Import: loads results from SPDX, CycloneDX or CLIXML reports, see [[Report-Import]]
+
+20. Software Heritage: checks whether files are in the Software Heritage archive
+
+21. SCANOSS: checks files against the SCANOSS service
+
+22. IPRA and Keyword: see [[Other-Agents]]

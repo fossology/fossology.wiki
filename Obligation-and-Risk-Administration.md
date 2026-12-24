@@ -1,12 +1,14 @@
 Many licenses have additional license obligations, restrictions, risks or rights. Often these license obligations and risks are the same for different licenses.
 So it makes sense, to create different license obligations and link them to the specific licenses, where they can be applied.
 
+All pages are in the menu **Admin > Obligation Admin**.
+
 # 1. Add Obligation
 
-![image](https://github.com/fossology/fossology/assets/9692764/6e36cb7c-814e-4e70-87a7-8613588f12ec)
+[[img/oblig/add.png|alt=image]]
 
 * Active: Standard is 'yes' but the obligation can also be set to 'not active'
-* Obligation Topic: ??
+* Obligation Topic: a short name of the obligation. The topic is shown in the reports and on the [[Conf Page]].
 * Type of obligation: Obligation, Restriction, Risk or Right
 * Obligation text: the obligation text shall be formulated by Legal, but understandable by the project management
 * Level of attention this obligation should raise in the clearing process: This is optional but helpful when reading the License Clearing documents:
@@ -20,13 +22,15 @@ These levels come with colors, which must be defined by your organization.
 Add Obligation
  
 # 2. CSV Export
-A download of License obligations is downloaded as a CSV file.
+A download of License obligations is downloaded as a CSV file. **JSON Export** downloads them as a JSON file.
 
-# 3. CSV Import
+# 3. Obligation Import
 
-A CSV File with all license obligations can be uploaded.
+A CSV or JSON File with all license obligations can be uploaded.
 
-![image](https://github.com/fossology/fossology/assets/9692764/f44f28a0-2ae3-4432-9234-55d5729301ad)
+If the variable 'LicenseDB API base URI' is set in **Admin > Customize** (it has a default value), this page imports from a LicenseDB server instead, and the file upload is not shown. Clear the variable to import a file.
+
+[[img/oblig/import.png|alt=image]]
 
 # 4. Select Obligation (and Risks)
 
@@ -49,5 +53,5 @@ The following fields are shown:
 
 
 
-![Obligation](https://github.com/fossology/fossology/assets/9692764/fd31871f-ed11-4df2-8384-f6362d73dbef)
+[[img/oblig/select.png|alt=Obligation]]
 

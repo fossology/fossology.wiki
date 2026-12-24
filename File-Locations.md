@@ -33,16 +33,6 @@ The default global variable locations are:
     <td></td>
   </tr>
   <tr>
-    <td>MAN1DIR</td>
-    <td>/usr/share/man/man1</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>AGENTDIR</td>
-    <td>/usr/lib/fossology/agents</td>
-    <td></td>
-  </tr>
-  <tr>
     <td>SYSCONFDIR</td>
     <td>/etc</td>
     <td></td>
@@ -58,8 +48,8 @@ The default global variable locations are:
     <td>n/a</td>
   </tr>
   <tr>
-    <td>DATADIR</td>
-    <td>/usr/share/fossology</td>
+    <td>LOGDIR</td>
+    <td>/var/log/fossology</td>
     <td></td>
   </tr>
   <tr>
@@ -68,20 +58,30 @@ The default global variable locations are:
     <td>n/a</td>
   </tr>
   <tr>
-    <td>SVN_REV</td>
-    <td>exported</td>
+    <td>COMMIT_HASH</td>
+    <td>git commit of the build</td>
     <td>n/a</td>
   </tr>
 </table>
 
+The page also shows the PHP limits memory_limit, post_max_size and upload_max_filesize. The paths
+above are for packages; source installs use the prefix /usr/local (for example /usr/local/bin,
+/usr/local/etc/fossology, /var/local/lib/fossology).
 
-If you want to see **all** the files on your system, go to the **top of the fossology source tree** and run 
+The repository (uploads, unpacked files and job logs) is in /srv/fossology/repository, see
+[[Repository]].
+
+
+If you want to see **all** the files on your system, go to the **top of the fossology source tree** (with an existing `build` directory) and run 
 
 ```
-utils/mkfilelists
+cd build
+DESTDIR=/tmp/fo-files cmake --install .
+find /tmp/fo-files -type f | sort
 ```
 
-The output is in /tmp/new-distro. Note, this will do multiple makes on the fossology source, ending with a make clean.
+(The older `utils/mkfilelists` script runs `make` in the source root, which no longer works since
+the build moved to CMake.)
 
 These file locations are based on the LSB see [LSB Location Table](http://lackof.org/taggart/hacking/FOSS-build/#table) put together by Matt Taggart.
 
@@ -120,7 +120,7 @@ FOSSology configuration files:
   </tr>
   <tr>
     <td>VERSION</td>
-    <td>Version, subversion rev, and build date for the installed release</td>
+    <td>Version, git commit and build date for the installed release</td>
   </tr>
 </table>
 
@@ -137,8 +137,8 @@ Same as /etc/fossology, but this is the default location of tarball installs.
     <td>Purpose</td>
   </tr>
   <tr>
-    <td>fossology.log</td>
-    <td>log file, uses autorotate</td>
+    <td>fossology/fossology.log</td>
+    <td>scheduler log file (in /var/log/fossology/), rotated</td>
   </tr>
 </table>
 

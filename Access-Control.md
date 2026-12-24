@@ -6,7 +6,7 @@ Every user has their own group. So if you create a user Fred, a Fred group gets 
 
 ## User Permissions
 
-Currently, there are 4 user plugin permissions which are a subset of the pre 2.2 user plugin permissions. These user level permission control what plugins a user sees in the UI.
+Currently, there are 5 user plugin permissions (lib/php/Plugin/FO_Plugin.php). These user level permission control what plugins a user sees in the UI.
 
 <table>
   <tr>
@@ -30,7 +30,12 @@ Currently, there are 4 user plugin permissions which are a subset of the pre 2.2
     <td>DB writes permitted</td>
   </tr>
   <tr>
-    <td>PLUGIN_DB_USERADMIN</td>
+    <td>PLUGIN_DB_CADMIN</td>
+    <td>5</td>
+    <td>DB writes permitted, with additional clearing permissions (Clearing Administrator)</td>
+  </tr>
+  <tr>
+    <td>PLUGIN_DB_ADMIN</td>
     <td>10</td>
     <td>add/delete users and groups. This is the 'superuser' permission.</td>
   </tr>
@@ -100,7 +105,7 @@ A group can have as many members (users) as they like (0 - n). The group_user_me
     <td>group_perm</td>
     <td>int</td>
     <td></td>
-    <td>Permission in this group. 0=user, 1=admin. Only admins can manage group members or change the group's name</td>
+    <td>Permission in this group. 0=user, 1=admin, 2=advisor. Only admins can manage group members. Admins and advisors can create and edit the group's candidate licenses.</td>
   </tr>
 </table>
 
@@ -109,7 +114,7 @@ A user may be in multiple groups. So if multiple groups are given permission to 
 
 ## Upload Permissions
 
-The perm_upload table gives groups permission to access an upload. The permission levels are PERM_NONE, PERM_READ, PERM_WRITE and PERM_ADMIN, just like the PLUGIN permissions. But plugin permissions give users access to plugins (so fossology can determine which plugins to display to the user), while these upload permissions relate which groups have permission to use an upload. If you upload a file, you will get PERM_ADMIN by default. All other users will have PERM_NONE unless you upgrade them. Currently, PERM_WRITE and PERM_ADMIN are equivalent permission levels. However, there may be a time in the future when we want to separate PERM_ADMIN (the upload owner) from PERM_WRITE and give PERM_ADMIN additional privileges.
+The perm_upload table gives groups permission to access an upload. The permission levels are PERM_NONE, PERM_READ, PERM_WRITE, PERM_CADMIN and PERM_ADMIN, just like the PLUGIN permissions. But plugin permissions give users access to plugins (so fossology can determine which plugins to display to the user), while these upload permissions relate which groups have permission to use an upload. If you upload a file, you will get PERM_ADMIN by default. All other users will have PERM_NONE unless you upgrade them. Currently, PERM_WRITE and PERM_ADMIN are equivalent permission levels. However, there may be a time in the future when we want to separate PERM_ADMIN (the upload owner) from PERM_WRITE and give PERM_ADMIN additional privileges.
 
 ### Table: perm_upload
 
@@ -150,7 +155,7 @@ The perm_upload table gives groups permission to access an upload. The permissio
 
 Upload permissions page allows users to change permission of single upload/ a folder. you can also change public permissions.
 
-![screenShot52](https://user-images.githubusercontent.com/10155976/195001992-2e323986-6eb6-40e5-b928-02f268bd3f79.PNG)
+[[img/access/upload-permissions.png|alt=screenShot52]]
 
 With reference to above screenshot.
 
@@ -160,8 +165,9 @@ With reference to above screenshot.
 4. Select public permissions (Permissions for rest of users/groups in FOSSology).
 5. Now select the group for which you wish to have the selected upload/folder of uploads. with what permissions.
 6. Once you select the permissions FOSSology will automatically set them without anything to submit.
+7. If the upload status is 'in progress' or 'closed', each level is also offered 'with reuse': this gives the permission and runs the reuser, so the other group gets the decisions of your current group.
 
-![screenShot53](https://user-images.githubusercontent.com/10155976/195004754-ff5d31d5-9a90-4f4f-9bb4-577e1bc7ee89.PNG)
+[[img/access/group-members.png|alt=screenShot53]]
 
 With reference to above screenshot.
 
@@ -175,9 +181,9 @@ FOSSology users can have one of following access level defined in the table belo
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | None | `PLUGIN_DB_NONE` | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | Read-only | `PLUGIN_DB_READ` | ✔️ | ❌ | ❌ | ❌ | ❌ | ❌ |
-| Read-write | `PLUGIN_DB_WRITE` | ✔️ | ✔️ | ❌ | ✔️ | ❌ | ❌ |
-| Clearing administrator | `PLUGIN_DB_WRITE` | ✔️ | ✔️ | ❌ | ✔️ | ❌ | ❌ |
-| Full administrator | `PLUGIN_DB_USERADMIN` | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ |
+| Read-write | `PLUGIN_DB_WRITE` | ✔️ | ✔️ | ❌ | ✔️ (as group Admin or Advisor) | ❌ | ❌ |
+| Clearing administrator | `PLUGIN_DB_CADMIN` | ✔️ | ✔️ | ❌ | ✔️ (as group Admin or Advisor) | ❌ | ❌ |
+| Full administrator | `PLUGIN_DB_ADMIN` | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ |
 
 **Note:** Only Clearing administrator and Full administrator can use the "Mark all the decisions for this upload as global" option under Conf tab of an upload. Otherwise, there is no difference between "Read-write" and "Clearing administrator".
 
@@ -219,7 +225,7 @@ See lib/php/common-perms.php for the complete list.
 
 ### Case 4: Edit upload permissions
 
-* user type = PLUGIN_DB_ADMIN or the user has admin permission for upload.
+* user type = PLUGIN_DB_ADMIN, or user type >= PLUGIN_DB_WRITE: the page lists the uploads the user can write to, and only groups the user administers can be added.
 
 ### Case 5: Tag an upload file
 
@@ -253,7 +259,7 @@ For permission to browse a file, you need three things:
 
 ### What happens to GlobalBrowse
 
-It goes away. If you want everyone to be able to access everyone else's upload, then you might as well have them all log in to the same account or have them not log in at all and give Default User PLUGIN_DB_WRITE. If you want to keep seperate users and only allow every user to view every other users uploads, but not write to them, you have to give this permission explicitly. For example, create a group "all users" and give PERM_READ to every other user group. Then add every user to "all users".
+It goes away. If you want everyone to be able to access everyone else's upload, then you might as well have them all log in to the same account or have them not log in at all and give Default User PLUGIN_DB_WRITE. If you want to keep separate users and only allow every user to view every other users uploads, but not write to them, you have to give this permission explicitly. For example, create a group "all users" and give PERM_READ to every other user group. Then add every user to "all users".
 
 ### How do we migrate users to this new permission scheme?
 
@@ -261,7 +267,7 @@ Create groups for each user. Set up upload defaults to give the user PERM_ADMIN 
 
 ### What about the current tag permissions?
 
-These are superceded by this new method. You must have PERM_WRITE to an upload to tag it.
+These are superseded by this new method. You must have PERM_WRITE to an upload to tag it.
 
 ### What about table group_group_member we don't currently use it and it wasn't mentioned in this plan.
 

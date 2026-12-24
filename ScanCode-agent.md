@@ -9,20 +9,20 @@ Checkout ScanCode toolkit: https://scancode-toolkit.readthedocs.io/
 
 ### Installation
 
-The ScanCode wrapper interacts with ScanCode toolkit on it's CLI interface. To use the agent in FOSSology, ScanCode needs to be installed on the system from [PyPi using pip](https://pypi.org/project/scancode-toolkit/).
+The ScanCode wrapper interacts with ScanCode toolkit on its CLI interface. To use the agent in FOSSology, ScanCode needs to be installed on the system from [PyPi using pip](https://pypi.org/project/scancode-toolkit/).
 
 To ease the installation of agent, all the installation steps required are automated using the postinstall script. The script (which is [essential step during source install](https://github.com/fossology/fossology/wiki/Install-from-Source#4-run-the-postinstall-script)) can be called from following location:
 ```shell
 sudo /usr/local/lib/fossology/fo-postinstall
 ```
 
-During the installation, the script will install following packages:
+For a source install, the postinstall script calls `fo-install-pythondeps`, which installs following packages:
 1. `python3` <- installed from APT
 2. `python3-pip` <- installed from APT
 3. `python3-dev` <- installed from APT
 4. `setuptools` <- installed from pip
 5. `wheel` <- installed from pip
-6. `scancode-toolkit` <- installed from pip
+6. `scancode-toolkit` <- installed from pip (version 32.5.0 in FOSSology 4.8.0)
 
 All the python dependencies are installed under fossy user's home directory (typically `/home/fossy/`) in a directory called `pythondeps`.
 It is done to keep dependencies from `scancode-toolkit` separate from system installed packages.
@@ -32,7 +32,7 @@ Therefore, before running the agent, the wrapper should set the `PYTHONPATH` to 
 The ScanCode agent can be scheduled as any other agent from the upload page or agent scheduler.
 While uploading a file, agent can be selected under the section of scan selection.
 
-![image](https://user-images.githubusercontent.com/18077542/195003295-729033df-ea14-4401-a41b-217d981aec95.png)
+[[img/upload/scancode.png|alt=image]]
 
 The ScanCode scanner is an advanced tool and can generate multiple useful information about a file.
 However, we limit the results to only following options:
@@ -53,7 +53,7 @@ However, we limit the results to only following options:
 ### Caveats
 The ScanCode toolkit itself is designed to scan the complete project at once. It is generally done by providing a source folder containing all files. Because FOSSology stores files in the file system in a different way, it cannot be processed like the ScanCode toolkit expects.
 
-FOSSology scans the upload by scanning one file at a time with the ScanCode toolkit. Therefore, the bootstraping time of the agent which is expected for the whole project gets accumulated for each file in the project. Because of that, an upload with huge number of files will need a very long time to be scanned. Better plan running this agent with a large component when the system is not busy. A general evaluation of scan times can be checked in the following comment: https://github.com/fossology/fossology/pull/2074#issuecomment-902057799
+FOSSology scans the upload by scanning one file at a time with the ScanCode toolkit. Therefore, the bootstrapping time of the agent which is expected for the whole project gets accumulated for each file in the project. Because of that, an upload with huge number of files will need a very long time to be scanned. Better plan running this agent with a large component when the system is not busy. A general evaluation of scan times can be checked in the following comment: https://github.com/fossology/fossology/pull/2074#issuecomment-902057799
 
 There are efforts to streamline the process and improving the scan times.
 

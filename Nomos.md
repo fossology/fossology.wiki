@@ -13,7 +13,19 @@ Nomos can be run from the command line:
 The output is in this format:
 
 ```
-File myfile.c contains license(s) AFL_v3.0, GPL_v2.1+
+File myfile.c contains license(s) AFL-3.0, GPL-2.0-or-later
+```
+
+Nomos reports SPDX-style license names. Other options:
+
+```
+  -J   :: output in JSON
+  -l   :: print full file path (command line only).
+  -d   :: specify a directory to scan.
+  -n   :: spawn n - 1 child processes (default 2) when -d is specified.
+  -c   :: specify the directory for the system configuration.
+  -v   :: verbose (-vv = more verbose)
+  -V   :: print the version info, then exit.
 ```
 
 The option ```-S``` is a mode where Nomos prints the highlighting information as a result of the call. In Fossology, it is used to make the color highlighting in the Nomos OneShot GUI. You could use it to write your own highlighting.
@@ -25,11 +37,11 @@ It returns keyword position, length and index. The index is used to determine wh
 
 ## Licenses
 
-The licenses that Nomos scans for are [here.](http://www.fossology.org/projects/fossology/wiki/Nomos_liclist_)
+The licenses that Nomos scans for are defined in `src/nomos/agent/generator/STRINGS.in` and `parse.c`. Every name Nomos reports needs a row in `install/db/licenseRef.json` (or a database migration).
 
 ## How to Add a New License Signature
 
-Adding a new license has three steps. In the first step you create a new license signature. In the second step you have to add the signature check to the scanner source code. The third step is to install the updated agent. The files are in the src/nomos/agent/.
+Adding a new license has three steps. In the first step you create a new license signature. In the second step you have to add the signature check to the scanner source code. The third step is to install the updated agent. The files are in src/nomos/agent/ (STRINGS.in is in src/nomos/agent/generator/).
 
 ### Step 1: Add the new signature - STRINGS.in
 
@@ -63,11 +75,13 @@ The second part of the license signature are the heuristics. These interpret whe
 
 ```
  else if (INFILE(_TITLE_XYZ-LICENSE1)) {
-    INTERESTING("XYZ_v1.0");
+    INTERESTING("XYZ-1.0");
   }
 ```
 
-Nomos agent has to be now recompiled (make). Before you install the new agent you should test it on the command line. 
+Use the SPDX identifier as the name, and do not add a second short name for a license that already exists: it splits the clearing decisions between two names. Add a test file to `src/nomos/agent_tests/testdata/NomosTestfiles/` and update the expected results in `LastGoodNomosTestfilesScan`.
+
+Nomos agent has to be now recompiled (in the CMake build directory: `cmake --build . --target nomos_exec`). Before you install the new agent you should test it on the command line. 
 
 ```
  ./nomos myfile.c
@@ -75,7 +89,7 @@ Nomos agent has to be now recompiled (make). Before you install the new agent yo
 
 Sample output:
 ```
-  File myfile.c contains license(s) XYZ_v1.0, LGPL_v2.1
+  File myfile.c contains license(s) XYZ-1.0, LGPL-2.1-only
 ```
 
 ### Install
@@ -83,9 +97,9 @@ Sample output:
 The updated agent can be installed from the nomos directory:
 
 ```Bash
-/etc/init.d/fossology stop
-sudo make install
-/etc/init.d/fossology start
+sudo systemctl stop fossology
+sudo ninja install   # or: sudo make install, in the build directory
+sudo systemctl start fossology
 ```
 
 ### Contribute or Fork?
@@ -100,7 +114,7 @@ After you've gone though the effort of creating license signatures, recompiling,
 
 ### Activating traces
 
-Activating the defines of PROC_TRACE and/or DOCTOR_DEBUG (see [line 31 of file parse.c](https://github.com/fossology/fossology/blob/master/src/nomos/agent/parse.c#L31)) Nomos generates lot of tracing information that is really helpful to debug it.
+Activating the defines of PROC_TRACE and/or DOCTOR_DEBUG (they are commented out near the top of [parse.c](https://github.com/fossology/fossology/blob/master/src/nomos/agent/parse.c#L20)) Nomos generates lot of tracing information that is really helpful to debug it.
 
 PROC_TRACE will show you, for example, which regex's were tried and which are successful. To see the successful matches, grep the output file for "addRef".
 
@@ -108,7 +122,7 @@ DOCTOR_DEBUG will show you the before and after versions of the buffer to be pro
 
 ## Rescanning
 
-Changes to the license phrase file STRINGS.in and/or the code in parse.c are not automatically applied to previous license results. To reiterate, files that are already processed will not be reprocessed with the updated license phrases/code unless you force them to. This bears repeating: **EVEN IF YOU RE-UPLOAD FILES AS A NEW UPLOAD** your scanner will not run on any which have been scanned before, and you will get old results. This can make it seem like your Nomos is not working, and lead to the tearing-out of hair. Files will be rescanned if you install a newer version of nomos or follow the options below.
+Changes to the license phrase file STRINGS.in and/or the code in parse.c are not automatically applied to previous license results. To reiterate, files that are already processed will not be reprocessed with the updated license phrases/code unless you force them to. This bears repeating: **EVEN IF YOU RE-UPLOAD FILES AS A NEW UPLOAD** your scanner will not run on any which have been scanned before, and you will get old results. This can make it seem like your Nomos is not working, and lead to the tearing-out of hair. Files will be rescanned if you install a newer version of nomos or follow the options below. The agent revision is the FOSSology version plus the git commit (for example `4.8.0.13-rc2.3c4682`), so a build from a new commit is a new version.
 
 ### New scan Option 1 - saving old and new results
 
@@ -126,29 +140,25 @@ If you want to rescan an upload:
 
 2. Navigate using the left navigation bar till you see your upload in the right hand window.
 
-3. Click on the "jobs" link to see the history of jobs run on your upload.
+3. Select "Jobs" → "Schedule Agents" from the top menu bar.
 
-4. On the right side of the window, locate the "Reset | Delete" actions for the agent you wish to rerun.
+4. Select the folder containing the upload you wish to analyze.
 
-5. Click on "Delete". The window will refresh and the job will be gone.
+5. Select the upload to analyze.
 
-6. Select "Jobs" → “Agents” from the top menu bar.
+6. A list of analyses available for the upload are listed in step 4.
 
-7. Select the folder containing the upload you wish to analyze.
+7. Select the nomos and Click on the "Analyze" button.
 
-8. Select the upload to analyze.
-
-9. A list of analyses available for the upload are listed in step 3.
-
-10. Select the nomos and Click on the "Analyze" button.
-
-11. The job is automatically queued up & run.
+8. The job is automatically queued up & run.
 
 Notice that this method didn't delete any of your own data. That data will still be in the database and you can see it by selecting the nomos version in the nomos license browser. Since you didn't delete any previous data, you also won't break bucket results that depended on it.
 
 I know we should make this easier for fossology system admins. If you feel the same, let us know in our public mailing list fossology@fossology.org.
 
 ### Rescan Option 2 - destroy old results, then rescan
+
+**Warning:** the following SQL deletes scanner results directly in the database. It cannot be undone, and decisions and bucket results that were based on these results lose their basis. Back up the database first (pg_dump).
 
 If you would like to remove your old nomos license results, and then rescan, this section is for you. You can either remove results for individual uploads, or remove all the nomos results for everything in the repository.
 

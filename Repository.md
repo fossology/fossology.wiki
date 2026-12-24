@@ -60,15 +60,15 @@ The hostname is prepended to the path, so there only needs to be one mount point
 
 ## Configuration
 
-The directory for storing the repository configuration files is /srv/fossology/repository/. If this does not exist, then "." is used. This can be changed (for testing) by specifying the environment variable "REPCONF". This should contain the path to the repository.
+The repository is configured in fossology.conf in the configuration directory (/usr/local/etc/fossology for source installs, /etc/fossology for packages). The library reads it when fo_RepOpen() is called.
 
 fossology.conf contains some information relevant to repository configuration. The group REPOSITORY and the fields depth and path under the group FOSSOLOGY. The fields of depth and path relate to the location of files on the file system.
 
-* **depth** of the file tree is a configurable parameter. As a result the desired depth is a parameter and if the parameter is not specified, default is 2.
+* **depth** of the file tree is a configurable parameter. As a result the desired depth is a parameter and if the parameter is not specified, default is 2. A default install sets `depth = 3`.
 
 * **path** is the path to the top of the repository. All repository mounts will happen under this directory.
 
-* **REPOSITORY** example: "localhost[] = * 00 0ff"
+* **REPOSITORY** example: "localhost[] = * 00 ff" (the default)
     * Hostname[]: the name of the host. Since the same host name can appear on multiple lines this must be followed by [] to identify this
     * Type: the type of files stored on the host. This is either a string or a "*" to denote "all types"
     * Start: A series of lowercase octets that denote the beginning range of filenames for the host. This can be any length (it does not need to be a multiple of two)
@@ -87,15 +87,15 @@ host4[] = * 00 ff
 
 In this example, the 'test' file (file type = "test") "b081cd8dd6b0b4c031262402ab0375ee876b17cb.732fe0681bc974f1075c4bee147c91f8.4232" would be stored on host4, but the same filename would be on host2's 'gold' repository.
 
-Some notes about using the Hosts.conf configuration file:
+Some notes about the [REPOSITORY] entries:
 
 * Two host entries can cover the same range. The first one listed wins. There is no "fallback" to the next entry if a file does not exist.
 
-* If no viable host is found in the Hosts.conf file, then it defaults to storing on the localhost with no hostname prepended.
+* If no viable host is found in the [REPOSITORY] entries, then it defaults to storing on the localhost with no hostname prepended.
 
 ## Repository Tools
 
-The following command-line tools exist for managing the repository:
+The following command-line tools exist for managing the repository. Their sources are in src/lib/c; only `reppath` is installed (in /usr/local/lib/fossology for source installs), the others must be built by hand:
 
 ### rephost type sha1.md5.length
 
@@ -141,84 +141,89 @@ The program displays the total number of files imported, duplicated (not importe
 
 ## Repository Library
 
-The repository is managed by a C library: librep.a and librep.h. This library contains the following common functions:
+The repository is managed by the C library libfossrepo (src/lib/c/libfossrepo.h). All functions have the prefix `fo_`. This library contains the following common functions:
 
-### REPCONF environment variable
-
-The environment variable REPCONF specifies the configuration directory for the repository. If this is not set, then /srv/fossology/repository/ is used. (And if that does not exist, then the current directory (".") is used.)
-
-### int RepOpen ();
+### int fo_RepOpen ();
 
 Since the repository configuration files may be accessed by every function call, we don't want to call fopen/fclose millions of times. This opens and sets up global variables. You should call this first -- but if you forget, then it is called anyways by all of the other repository functions. Returns 1 if it is configured, 0 if configuration failed.
 
-### void RepClose ();
+### void fo_RepClose ();
 
 This closes all global variables. It is proper to call this when you are done, but if you forget... shared memory will not be lost.
 
-NOTE: If you want to refresh the configuration, then call: RepClose(); RepOpen();
+NOTE: If you want to refresh the configuration, then call: fo_RepClose(); fo_RepOpen();
 
-### char * RepMkPath (char *Type, char *Filename);
+### int fo_RepOpenFull (fo_conf* config);
+
+Like fo_RepOpen(), but uses a configuration that is already loaded.
+
+### char * fo_RepValidate (fo_conf* config);
+
+Checks a repository configuration. Returns NULL if it is valid, otherwise the offending line or an error text (the caller frees it).
+
+### char * fo_RepMkPath (const char *Type, char *Filename);
 
 Allocate a string containing a path for the type and file. Returns a string, or NULL if the type/filename is invalid (or an allocation error occurs).
 
-The depth of the path is determined by the value in $REPCONF/Depth.conf. If this file does not exist, then the default is "2". The caller is responsible for calling free().
+The depth of the path is determined by `depth` in fossology.conf. If it is not set, then the default is "2". The caller is responsible for calling free().
 
-### char * RepGetRepPath ();
+### char * fo_RepGetRepPath ();
 
 Allocate a string containing the path to the top of the repository. Returns NULL if an error occurred. The caller is responsible for calling free().
 
-### char * RepGetHost (char *Path, char *Type, char *Filename);
+### char * fo_RepGetHost (char *Type, char *Filename);
 
-Allocate a string containing the hostname where the file is stored. The hostname is determined from the $REPPATH/Hosts.conf file. Returns a string if the hostname was found. Returns NULL if there is no hostname OR if an error occurred. The caller is responsible for calling free().
+Allocate a string containing the hostname where the file is stored. The hostname is determined from the [REPOSITORY] entries in fossology.conf. Returns a string if the hostname was found. Returns NULL if there is no hostname OR if an error occurred. The caller is responsible for calling free().
 
-### int RepExist (char *Type, char *Filename);
+### int fo_RepExist (char *Type, char *Filename);
 
 Determines if the type+file exists in the repository. Returns 1 if it exists. Returns 0 if it does not exist. Returns -1 if an error occurred.
 
-### int RepHostExist (char *Type, char *Host);
+### int fo_RepHostExist (char *Type, char *Host);
 
 Determines if the type+hostname exists in the repository. This is useful for determining of this particular host stores any files of the given type. Returns 1 if it exists. Returns 0 if it does not exist. Returns -1 if an error occurred.
 
-### int RepRemove (char *Type, char *Filename);
+### int fo_RepRemove (char *Type, char *Filename);
 
 Remove a file from the repository. Returns the result from unlink() -- 0 on success. If there is an error, then a non-zero value is returned.
 
-### FILE * RepFread (char *Type, char *Filename);
+### FILE * fo_RepFread (char *Type, char *Filename);
 
-This is a replacement for fopen(filename,"rb"). It returns a FILE pointer to the type+filename, or NULL on error. The caller should run RepFclose() when they are finished.
+This is a replacement for fopen(filename,"rb"). It returns a FILE pointer to the type+filename, or NULL on error. The caller should run fo_RepFclose() when they are finished.
 
-### FILE * RepFwrite (char *Type, char *Filename);
+### FILE * fo_RepFwrite (char *Type, char *Filename);
 
-This is a replacement for fopen(filename,"wb"). This function will also create the repository's directory if it is needed. It returns a FILE pointer to the type+filename, or NULL on error. The caller should run RepFclose() when they are finished.
+This is a replacement for fopen(filename,"wb"). This function will also create the repository's directory if it is needed. It returns a FILE pointer to the type+filename, or NULL on error. The caller should run fo_RepFclose() when they are finished.
 
-### int RepFclose (FILE *F);
+### int fo_RepFclose (FILE *F);
 
 This is a replacement for fclose(FilePointer). This returns the value from fclose().
 
-### int RepImport (char *Source, char *Type, char *Filename, int HardLink);
+### int fo_RepImport (char *Source, char *Type, char *Filename, int HardLink);
 
 This is a really fast file copy. If HardLink is set (not zero), then it will use a hard link before trying a regular file copy (making it REALLY fast). The contents from Source are copied into the repository. This returns 0 on success, non-zero on failure.
 
-### RepMmapStruct * RepMmap (char *Type, char *Filename);
+### RepMmapStruct * fo_RepMmap (char *Type, char *Filename);
 
 This is a replacement for mmap(). The file is opened for read-only access! Do not use this command to create a new file. It allocates and returns a structure containing the mmap handle:
 
 ```C
 struct RepMmapStruct
   {
-  int FileHandle; /* handle from open() */
-  unsigned char *Mmap; /* memory pointer from mmap */
-  int MmapSize; /* size of mmap */
+  int FileHandle;       /* handle from open() */
+  unsigned char *Mmap;  /* memory pointer from mmap */
+  uint32_t MmapSize;    /* size of file mmap */
+  uint32_t _MmapSize;   /* real size of mmap (set to page boundary) */
   };
-typedef **struct** RepMmapStruct RepMmapStruct;
+typedef struct RepMmapStruct RepMmapStruct;
 ```
 
-The caller must call RepMunmap() to free the structure.
+The caller must call fo_RepMunmap() to free the structure.
 
-### RepMmapStruct * RepMmapFile (char *Filename);
+### RepMmapStruct * fo_RepMmapFile (char *Filename);
 
-Similar to RepMmap(), but takes a full filename as a parameter rather than a repository entry. (Technically, this is used by the RepMmap() function.)
+Similar to fo_RepMmap(), but takes a full filename as a parameter rather than a repository entry. (Technically, this is used by the fo_RepMmap() function.)
 
-### void RepMunmap (RepMmapStruct *M);
+### void fo_RepMunmap (RepMmapStruct *M);
 
-This un-mmaps and deallocates the RepMmapStruct variable created by RepMmap() and RepMmapFile().
+This un-mmaps and deallocates the RepMmapStruct variable created by fo_RepMmap() and fo_RepMmapFile().

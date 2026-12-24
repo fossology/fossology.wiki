@@ -1,3 +1,7 @@
+The mimetype agent finds the MIME type of every file in an upload (for example text/x-c or application/zip). It is used by the upload option that skips files with particular MIME types (Admin > Customize > Skip MimeTypes from scanning). Run it with 'MIME-type Analysis' on the upload page.
+
+Options (`mimetype -h`): `-C` run from the command line, `-c` configuration directory, `-i` initialize the database and exit, `-v` verbose, `-V` print the version.
+
 <table>
   <tr>
     <td>Purpose</td>

@@ -1,6 +1,10 @@
+All dashboards are in the menu **Admin > Dashboards**.
+
 # 1. Status - all server jobs
 
-![image](https://github.com/fossology/fossology/assets/9692764/45617229-50d7-475e-94ca-a0e98d342684)
+Menu: **All Jobs**.
+
+[[img/dash/all-jobs.png|alt=image]]
 
 This status page gives you the information about all server jobs in a table. Mainly how many jobs that are currently running or in a queue to start and also approximate time to finish the job.
 
@@ -11,23 +15,27 @@ This status page gives you the information about all server jobs in a table. Mai
 
 # 2. Folder and Upload dashboard
 
-![image](https://github.com/fossology/fossology/assets/9692764/4bc465fe-f268-4664-9c39-52b9b074b434)
+Menu: **Folder/Upload Proportions**.
 
-In Folder and Upload dashboard you can see all uploads in the selected folder irrespective of group with the respective size of the upload and clearing duration.
+[[img/dash/folder-size.png|alt=image]]
+
+In Folder and Upload dashboard you can see all uploads in the selected folder irrespective of group with the id, size, clearing duration, date and status of the upload.
 
 Clearing duration is only available if the clearing management information (Calculated based on first assigned to a user and same user closes the clearing) otherwise it will be N/A.
 
 It is also possible to search for an upload or to sort it.
 
-In addition, the size of a specific folder shown next to folder selection.
+In addition, the size of a specific folder shown next to folder selection. **Export CSV** and **Export JSON** download the list.
 
 # 3. Overview Dashboard
 
-![overview-dashboard](https://github.com/fossology/fossology/assets/9692764/7cab63f0-e9f2-46e7-b2eb-acea7c5b9b70)
+Menu: **Overview**.
+
+[[img/dash/overview.png|alt=overview-dashboard]]
 
 ### 3.1 Database Contents
 
-For the given table Metric represent the type like user, upload etc, total represents count, Last Vacuum, Last Analyze are maintenance activity of a specific table/query when this information was extracted.
+For the given table Metric represent the type like user, upload etc, total represents count, Last Vacuum, Last Analyze are maintenance activity of a specific table/query when this information was extracted. They are red if the table was never vacuumed or analyzed.
 
 * Users: Number of users in the system
 * Uploads: Number of uploads or components
@@ -57,9 +65,10 @@ In note you can all see the filesystem, database and FOSSology conf file locatio
 
 # 4. Statistics
 
+Menu: **Statistics**.
+
 Overall statistics of all agent's schedules in current FOSSology server and count of it with description (if any else null).
 
-![image](https://github.com/fossology/fossology/assets/9692764/c5aa0115-2897-4757-ab12-cf633244030b)
+[[img/dash/statistics.png|alt=image]]
 
-![image](https://github.com/fossology/fossology/assets/9692764/3794bbde-c832-45a7-97e4-ff2164d46330)
 

@@ -6,7 +6,7 @@ As a first step, the implementation to pull information from ClearlyDefined is r
 
 ### Usage
 
-Since the information is pulled from ClearlyDefined server over [REST API](https://api.clearlydefined.io/api-docs/), an additional step to search the component on ClearlyDefined server is required.
+Since the information is pulled from ClearlyDefined server over [REST API](https://api.clearlydefined.io/api-docs/), an additional step to search the component on ClearlyDefined server is required. The server is set in Admin > Customize, 'URL of ClearlyDefined server' (default https://api.clearlydefined.io/).
 1. Upload a package on FOSSology.
 2. Select Spasht from top menu inside the package.
     ![Spasht View](https://i.imgur.com/V2YTOD7.png)

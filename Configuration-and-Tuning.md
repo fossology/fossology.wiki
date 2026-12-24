@@ -7,8 +7,7 @@ to use. Its intended audience is the system administrator who wants to
 quickly get a local FOSSology instance up and running, or a distribution
 developer looking to create packages.
 
-For other system administrator documentation, see:
-http://www.fossology.org/projects/fossology/wiki/Sysadmin_Documentation
+For other system administrator documentation, see [[General-Administration-Notes]].
 
 ### Disk Space
 
@@ -30,15 +29,15 @@ for more information about using multiple hosts.
 
 #### Optional Email Notifications
 
-Fossology can send email to users when their jobs finish.  To enable this 
-feature sendmail and a mail transport agent (MTA) must be installed.  The script
-fo-installdeps does NOT install a MTA as there is no easy way for fossology to
-determine which MTA your site uses.  All mail transport agents (MTA), such as 
-postfix, exim, sendmail, etc., provide a 'sendmail' command, and you probably
-already have it on your system, but you may need to configure the MTA to be 
-able to send the mail where you want it to go.
+Fossology can send email to users when their jobs finish. No local mail transport agent (MTA) is
+needed: the scheduler sends the mail with `mailx` (installed by fo-installdeps as `s-nail` on
+Debian/Ubuntu, `mailx` on RPM systems) through the SMTP server configured in Admin > Customize.
+See [[Email-notification-configuration]].
 
 #### Adjusting the Kernel
+
+**Note:** this step is only needed for PostgreSQL older than 9.3. Since 9.3 PostgreSQL does not
+use System V shared memory for its buffers, so current distributions need no kernel change.
 
 On modern large memory systems (4 GB or larger), the linux kernel needs to be
 adjusted to give PostgreSQL more shared memory.  This is an optimization step
@@ -101,7 +100,7 @@ values below are based on hypothetical system with *4GB* of RAM.
                                      # to do larger in-memory sorts
  maintenance_work_mem = 200MB        # roughly 50MB/GB of ram
  fsync = on                          # turns forced synchronization on or off
- full_page_writes = off	             # recover from partial page writes
+ full_page_writes = on              # keep on: off can corrupt the database after a crash
  log_line_prefix = '%t %h %c'        # prepend a time stamp to all log entries
  standard_conforming_strings = on
  autovacuum = on                     # Enable autovacuum subprocess?  'on'
@@ -109,7 +108,7 @@ values below are based on hypothetical system with *4GB* of RAM.
 
 #### Database authentication
 
-1. Make sure /etc/postgresql/8.4/main/pg_hba.conf is configured
+1. Make sure /etc/postgresql/<version>/main/pg_hba.conf is configured
    correctly to allow your connection.  This file controls: which hosts
    are allowed to connect, how clients are authenticated, which
    PostgreSQL user names they can use, which databases they can access.
@@ -123,7 +122,7 @@ See http://www.postgresql.org/docs/current/static/client-authentication.html
    for detailed information.
    If you do need to edit it then restart postgresql so the changes take
    effect:
-`/etc/init.d/postgresql-<version> restart`
+`sudo systemctl restart postgresql`
 
 2. Once the database is defined, verify connection with
 `psql -d fossology -U fossy`
@@ -141,10 +140,10 @@ use the default password "fossy".  You should connect and see the following:
 ```
       If so then you successfully connected. Type \q to quit.
 3. If any steps fail, check the postgres log file for errors:
-  /var/log/postgresql/postgresql-8.4-main.log
+  /var/log/postgresql/postgresql-<version>-main.log
 
 4. Change the default fossy password from "fossy" to something more secure.
-`alter role 'fossy' with password 'newpassword'`
+`ALTER ROLE fossy WITH PASSWORD 'newpassword';`
 
 5. Change Db.conf (in /usr/local/etc/fossology, or /etc/fossology) for the new password.
 
@@ -157,7 +156,7 @@ sudo fossology/install/scripts/php-conf-fix.sh --overwrite
 
 If you changed your particular php.ini file you may need to adjust these values manually.
 Edit your php.ini file for apache (location dependent on your install, but
-probably something like /etc/php5/apache2/php.ini) and make adjustments
+probably something like /etc/php/<version>/apache2/php.ini) and make adjustments
 that will work for your system and usage. Here are some things to
 consider:
 
@@ -190,6 +189,14 @@ Alias "/repo" "/usr/local/share/fossology/www/ui"
 <Directory "/usr/local/share/fossology/www/ui">
     AllowOverride None
     Options FollowSymLinks
+    # needed for the REST API (enable with: sudo a2enmod rewrite)
+    <IfModule mod_rewrite.c>
+        RewriteEngine on
+        RewriteCond %{REQUEST_FILENAME} !-d
+        RewriteCond %{REQUEST_FILENAME} !-f
+        RewriteRule "^api/(.*)" "/repo/api/index.php" [QSA,L]
+        RewriteRule .* - [env=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+    </IfModule>
     <IfVersion < 2.3>
         order allow,deny
         allow from all
@@ -203,7 +210,8 @@ Alias "/repo" "/usr/local/share/fossology/www/ui"
     #php_value error_reporting 2039
 </Directory>
 ```
-Enable the configuration using `sudo a2ensite fossology`.
+Enable the configuration using `sudo a2ensite fossology`. The same example ships as
+`install/src-install-apache-example.conf` (source install) and `install/fo-apache.conf` (packages).
 
 
 **NOTE**: included in the above example are some commented lines used for
@@ -251,7 +259,7 @@ files that contain reasonable defaults (where possible). You need to review and 
 where needed.
 1. /usr/local/etc/fossology/fossology.conf (or /etc/fossology/fossology.conf)  
 This file contains FOSSology configuration information and contains enough comments to make it self describing. Previous to version 2.0, there were four separate config files (Depth.conf, RepPath.conf, Proxy.conf, Hosts.conf).
- For a single server install, you will probably only need to look at the http_proxy and the section under EMAILNOTIFY.  For a detailed description of the new scheduler and config file, please see the [Scheduler Docs](http://www.fossology.org/projects/fossology/wiki/Scheduler_20)
+ For a single server install, you will probably only need to look at the http_proxy and the section under EMAILNOTIFY.  For a detailed description of the scheduler and config file, please see [[Job-Scheduler]].
 2. Individual module (agent) configuration files:
 With the introduction of FOSSology 2.0 and the new scheduler, each agent will come with its own configuration file.
 ```

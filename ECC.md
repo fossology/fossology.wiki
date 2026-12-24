@@ -1,5 +1,7 @@
 ## The ECC Agent
 
+These are the early design notes of the ECC agent. For how to use it, see [[ECC-‐-Export-Control]]; the patterns are in [src/copyright/agent/ecc.conf](https://github.com/fossology/fossology/blob/master/src/copyright/agent/ecc.conf).
+
 The ECC agent should scan for relevant phrases w.r.t. to export control and customs issues based on regular expressions. There could be separate agents that allow for finding results w.r.t. specific topic, if required.
 
 #### GUI Spec

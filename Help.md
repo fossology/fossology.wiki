@@ -1,6 +1,6 @@
 
 # 1. About
-Shows the Readme.OSS with all licenses and copyrights of the actual FOSSology Version.
+Shows the FOSSology version, revision and number of known licenses, the latest release, and the copyright notices of FOSSology.
 
 # 2. Debug
 ## 2.1 Debug Menus
@@ -16,15 +16,14 @@ Shows the summary of all debug plugins
 
 ## 2.3 Debug User
 Relevant debug information about the actual user is displayed.
-![debug-user](https://github.com/fossology/fossology/assets/9692764/6dbfb10d-0e90-4d0c-9468-eb27cc9d4214)
+[[img/help/debug-user.png|alt=debug-user]]
 
 ## 2.4 Flush Cache
-?? all cache pages have been removed??
-is that a general option, is it deactivated, or just the status of the cache???
+Opening this page removes all cached pages at once; the page then shows 'All cached pages have been removed.'
 
 ## 2.5 Global Variables
 
-![image](https://github.com/fossology/fossology/assets/9692764/28cbd9f7-78ff-4666-b5fc-a312fa078269)
+[[img/help/global-variables.png|alt=image]]
 
 For the user the max file size of an upload is relevant to know.
 
@@ -32,12 +31,12 @@ For the user the max file size of an upload is relevant to know.
 Links to the documentation on Github.
 
 # 4. Getting started
-Gives some general information about FOSSology
+Gives some general information about FOSSology: an Overview and how to use the License Browser.
 
 # 5. Support
-Opens your mail account to send an email to the support function, if it is configured.
+Opens your mail account to send an email to the support function. The menu is only shown if an administrator has set the support e-mail address in Admin > Customize.
 
 # 6. Third Party Licenses
-Shows all releases, licenses and copyrights of FOSSology in that specific versoin.
+Shows the licenses and copyrights of the third-party software included in this FOSSology version.
 
 
